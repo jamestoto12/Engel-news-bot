@@ -890,7 +890,10 @@
     "5c493a4c8dbf7b75361ef191d0d84f65",
     "635209bca5138f26a8e821f93ed3d129",
     "db378c2c66a2471f2e9450b12d3c2de6",
-    "36f69d6efd5d36327cfef7ed4f151c99"
+    "36f69d6efd5d36327cfef7ed4f151c99",
+    "82ad2412025aa64d9b94649ee965808b",
+    "35cfd73f59ff1f66ce4ab2716569b42b",
+    "23d449709cd0e16c943d7df54e710b0a"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1123,79 +1126,13 @@
     "독도 해상 어선서 다친 외국인 선원, 악천후 속 해경 긴급 이송",
     "풍랑주의보 속 독도 인근 해상서 외국인 선원 긴급 구조…경비함정 10시...",
     "동해해경, 풍랑주의보 속에 30대 외국인 선원 이송",
-    "【양평】양평군 캄보디아 계절근로자 본국 귀국"
+    "【양평】양평군 캄보디아 계절근로자 본국 귀국",
+    "해남군, 외국인 계절근로자 3대 의무보험 계도기간 내 가입 당부",
+    "\"내년에도 꼭 다시 올게요\"…진안군 공공형 계절근로자 '고향으로'"
   ],
-  "updated": "2026-11-28",
-  "last_run_kst": "2026-11-28 18:00",
+  "updated": "2026-11-29",
+  "last_run_kst": "2026-11-29 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1629
-      ],
-      "sent_at": "2026-11-18 18:00",
-      "items": [
-        {
-          "title": "“계절노동자 인신매매 피해 문제 살펴달라”",
-          "source": "한겨레",
-          "date": "11.18",
-          "links": [
-            "https://n.news.naver.com/mnews/article/036/0000054473?sid=102",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KeUlTcmlUNm4yLXNxUGJCN3kzMHVmMW0yTnRpQng0SW80eU44cXFQNnZUUTRMOWlpUnFRemlsa1RsdmpwSFUwbjNIdWRub2JqMTB5N09jZUhMQkJxUWNaUzFlT0l2dWpBcWV2M0xQVQ?oc=5"
-          ]
-        },
-        {
-          "title": "전북도 \"외국인 계절근로자, 임금체불 보증보험 가입 개선\" 건의",
-          "source": "nocutnews.co.kr",
-          "date": "11.18",
-          "links": [
-            "https://n.news.naver.com/mnews/article/079/0004211121?sid=102"
-          ]
-        },
-        {
-          "title": "제주 무사증 24년, 폐지법에 갈림길… 관광 성장과 불법체류의 딜레마",
-          "source": "파이낸셜뉴스",
-          "date": "11.18",
-          "links": [
-            "https://n.news.naver.com/mnews/article/014/0005606076?sid=102"
-          ]
-        },
-        {
-          "title": "여수시, 수산 분야 최초 ‘외국인 계절근로자 우수 지자체’ 선정",
-          "source": "seoul.co.kr",
-          "date": "11.18",
-          "links": [
-            "https://n.news.naver.com/mnews/article/081/0003700730?sid=100",
-            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GcURpdXhHME42OHg3RzZrVDFJZF9ISkxGd0JuazZOalFSQWRjQnpSUU5LbmlCVUZBMnpCZE9RRnlLS1E0Y01JQmxCZlhWdTEwVFNUT2RVbW15NHcyS0FySlRLbmxqUDBJTktfRlppX21UaUwy?oc=5",
-            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94RzBXYWstVkpzNEVyRWtzX2tGSC1UZlpLYVBYckxubEZHT1U5bTl4LWZkcEdFNHdxcDRnU1FDM2xPRzFxYUNSVlM0TFFsRWlpdllj?oc=5",
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qZ2k1NWVkOFBNTU9TZnhvVGFfUGpTWnRMRzJoU1czMHMzd1JRWFhWeG5EajFWUU5lelJCY21hbkZpc0Q2TG1LOTBrSFpybzVvR213ME9KWWhldkpVSGFyWVJ0MlVWYTQ?oc=5"
-          ]
-        },
-        {
-          "title": "[사설] 경북 외국인력, 확보 넘어 관리의 질 높여야",
-          "source": "dkilbo.com",
-          "date": "11.18",
-          "links": [
-            "https://www.dkilbo.com/news/articleView.html?idxno=561261"
-          ]
-        },
-        {
-          "title": "1,200명이 넘는 노동자들이 계절 노동을 위해 한국으로 향했습니다.",
-          "source": "Vietnam.vn",
-          "date": "11.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEV1SVhGOHZfd1pLcHpVbXI3OHVOUlo2MkhVYWxOLWJHU3Q2czgzVks4dWR3b1Z6emJEMUtOd05DWElucnFrV2hpMl85dHRVSEhxc1ZCWUlkX19hbms0c1E5OUJjcUZ2dW16Qzlfd2FyRzVSMWloMVY0LS1iM0RYVlBsOA?oc=5"
-          ]
-        },
-        {
-          "title": "고용노동부, 27일까지 올해 마지막 외국인노동자(E-9) 고용허가 접수",
-          "source": "weeklytrade.co.kr",
-          "date": "11.18",
-          "links": [
-            "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102301"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1637
@@ -2928,6 +2865,31 @@
           "date": "11.27",
           "links": [
             "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HM2Q2UnozZnJxcTdzSkFHT0IyX3dEQ0ZjN2xwNTFNLWZxa3A0eGo2VnNSaTZHZmg5dzhGdjM3VVpMMmQ3RGtROXFIWkxUdDE3TGluZ2VNVnBGVm8xUVJiOWdIcnY?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1666
+      ],
+      "sent_at": "2026-11-29 07:00",
+      "items": [
+        {
+          "title": "해남군, 외국인 계절근로자 3대 의무보험 계도기간 내 가입 당부",
+          "source": "서울뉴스통신",
+          "date": "11.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE84aGVtUHBVNHhxWEoyNHo0Mkh4ZzQ0UlJJWkd1Z0hoRHBpUEp0Z0FPdm9xOEtHdm9SZTQ3NWRyWjIxMkhMaDF5SlNxN2JvcFZPQnhTWUx1QlVFeHMzZWsyYW9tWjdUWmZRajh3?oc=5"
+          ]
+        },
+        {
+          "title": "\"내년에도 꼭 다시 올게요\"…진안군 공공형 계절근로자 '고향으로'",
+          "source": "ajunews.com",
+          "date": "11.28",
+          "links": [
+            "https://www.ajunews.com/view/20261128184158969",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VY3pOVW1ScWNhU1JfMnVSNVZGOWk4RDRRVldzdTk2dnF6T3J0TlZzZzRIUTQyV2tBU1BWZGxXTGxHeEdqMWxqNkk3bVdiYi15NHZzMndhaXoxZ9IBWEFVX3lxTE80SUJrb3E2eVRCMkR2NXpGeVJIejhnak5DbFFZT0pvcnRaN1pBUEJQUGc3RUhnUVlUS1V3REJjTGxiMlczc0RoZllMdjdQcW9mZjliaXZpSVg?oc=5"
           ]
         }
       ]
