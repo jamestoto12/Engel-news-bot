@@ -914,7 +914,10 @@
     "38a6d5e5c0fdc87ae2fb008fed2df54b",
     "e54ae083254b6f213b679f85c6b5e2f9",
     "288b0cc871312812f07d878809b1c3fa",
-    "16379f551e8c8c45e65f1aabae040db9"
+    "16379f551e8c8c45e65f1aabae040db9",
+    "7b4669bd1df6a342f39553764015a1e6",
+    "d9fa6a895ebaced69e75f8a15c163344",
+    "2e60015f84afb191226942b2eaa49d18"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1161,53 +1164,14 @@
     "[태백시] 2026년 외국인 계절근로자 395명 일정 성공적 마무리, 농촌 일손 부족 해소 ‘톡톡’",
     "풍랑주의보 속 독도 북동쪽 74㎞…외국인 선원 구조 해경 10시간 사투",
     "\"피해 입어도 참았다\" 87.5%… 경기도, 외국인 계절근로자 인권 해법 찾는다",
-    "[고령군 行政] 고령군 외국인 계절근로자 500명 시대…고령군 행정은 준비돼 있는가"
+    "[고령군 行政] 고령군 외국인 계절근로자 500명 시대…고령군 행정은 준비돼 있는가",
+    "트럼프 비자 규제에 보잉 항공기 판매까지 차질",
+    "양구군농업기술센터 외국인 계절근로자 협약",
+    "양구군, 캄보디아 현지서 내년 계절근로자 직접 뽑았다"
   ],
-  "updated": "2026-11-29",
-  "last_run_kst": "2026-11-29 18:00",
+  "updated": "2026-11-30",
+  "last_run_kst": "2026-11-30 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1640
-      ],
-      "sent_at": "2026-11-20 07:00",
-      "items": [
-        {
-          "title": "외국인 선원 55% 시대… 정부 개편에 어업현장 '반발'",
-          "source": "현대해양",
-          "date": "11.20",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YUmJQd25XenF3SWF0RFg0UnllWmh0MGR0ek9PM0JSeGV6SU1xT3VyNjZBSDVGUFlDQmRtS1ZLYVpTTngtaWpIYkxmRWRUVVJqaHBaNjhXcFh5ZFQzanV3RUx2aDcwaVU?oc=5"
-          ]
-        },
-        {
-          "title": "법무부 등 유관기관, 제주 무사증 불법체류 예방 및 국민안전 대책 논의",
-          "source": "한국사회복지저널",
-          "date": "11.19",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nRVJKT3g2NkZMT3RSVXZ1ZEJmSDRyQ1d1WGhKcTl0Y21vSng2MzVYUl9CRlVpSVQwYjdIY2JkYTQ4dXZJdGU5U1M1VTJyTHlSWENvNlBkaVh6dk5yekxHV0FQRUpSTlc3b1ZZ?oc=5",
-            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YNDJfYm5FYnAtOU03OV9FaTVBaV9PbVQtQjlETDYyN19fZHgzNXo0MDNvOGVzQUpVNW9oLWJxYzZCVWdtZlc4VWdqbjZJUzZZQUIyU0RvRENtb2hwaGc?oc=5",
-            "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYNHZWak01d05Semc0ZERUZ0gwS21SQWtIWmY1cUw0djNUdEc0Zk1ZOS16S2FqamR2MDlJN3VOd2gzSy0tLS1QcE43TW83MmVNWEdWWmhQQWFUMlJJTktGYk1B?oc=5"
-          ]
-        },
-        {
-          "title": "[사설] 계절노동자 노동권, 지자체가 침해해서는 안 돼",
-          "source": "idomin.com",
-          "date": "11.19",
-          "links": [
-            "https://www.idomin.com/news/articleView.html?idxno=2020085"
-          ]
-        },
-        {
-          "title": "밀양경찰서 '외국인 근로자 야간 교통사고 예방 캠페인' 개최",
-          "source": "gndomin.com",
-          "date": "11.19",
-          "links": [
-            "http://www.gndomin.com/news/articleView.html?idxno=497532"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1641
@@ -2905,6 +2869,38 @@
           "date": "11.28",
           "links": [
             "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VXJtSFJWUWdYUzdzNXN1bVFoQUxoTi1pUDJ2MWk1RldsQWFTWEc1bUF6YnpHQ1QtNy1iVFNSTFZPUHRJdFZN?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1670
+      ],
+      "sent_at": "2026-11-30 07:00",
+      "items": [
+        {
+          "title": "트럼프 비자 규제에 보잉 항공기 판매까지 차질",
+          "source": "g-enews.com",
+          "date": "11.30",
+          "links": [
+            "https://www.g-enews.com/view.php?ud=2026112922550176779a1f309431_1"
+          ]
+        },
+        {
+          "title": "양구군농업기술센터 외국인 계절근로자 협약",
+          "source": "kado.net",
+          "date": "11.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/654/0000214049?sid=102"
+          ]
+        },
+        {
+          "title": "양구군, 캄보디아 현지서 내년 계절근로자 직접 뽑았다",
+          "source": "프레시안",
+          "date": "11.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BZm5rdl90SU1PdFQ1NG5fanM4di1ENFdfeXpsczcwalVuTDUzN0dtS05RTlNlbzhpWGxubE9FVHI0Z1dyZk5qSWU4MEswZHA1VEg2dVhGZktzaGhxdWZUZnhtUUNpVGlXeTFB?oc=5"
           ]
         }
       ]
