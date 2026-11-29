@@ -893,7 +893,8 @@
     "36f69d6efd5d36327cfef7ed4f151c99",
     "82ad2412025aa64d9b94649ee965808b",
     "35cfd73f59ff1f66ce4ab2716569b42b",
-    "23d449709cd0e16c943d7df54e710b0a"
+    "23d449709cd0e16c943d7df54e710b0a",
+    "c3d2c9977043296ebeffb5974fb40848"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1128,45 +1129,12 @@
     "동해해경, 풍랑주의보 속에 30대 외국인 선원 이송",
     "【양평】양평군 캄보디아 계절근로자 본국 귀국",
     "해남군, 외국인 계절근로자 3대 의무보험 계도기간 내 가입 당부",
-    "\"내년에도 꼭 다시 올게요\"…진안군 공공형 계절근로자 '고향으로'"
+    "\"내년에도 꼭 다시 올게요\"…진안군 공공형 계절근로자 '고향으로'",
+    "계절근로자 인권 사각지대…경기도, 해법 찾는다"
   ],
   "updated": "2026-11-29",
   "last_run_kst": "2026-11-29 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1637
-      ],
-      "sent_at": "2026-11-19 07:00",
-      "items": [
-        {
-          "title": "[韓경제 아킬레스건](57) 외국인 근로자 의존도 심화 : 불법체류와 최저...",
-          "source": "newsfc.co.kr",
-          "date": "11.19",
-          "links": [
-            "http://www.newsfc.co.kr/news/articleView.html?idxno=82470"
-          ]
-        },
-        {
-          "title": "농협, 노후 농가 수리·외국인 노동자 인권 점검 나서",
-          "source": "polinews.co.kr",
-          "date": "11.18",
-          "links": [
-            "https://www.polinews.co.kr/news/articleView.html?idxno=748699",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE52R1BVZ3dsYU1nWVNQWmdBTFVRWm92ME9VbkY1Z21BeWRfTl9SdXRtWjQyR1NSOFdnUG15WUpmd2MzRWRnVFpfNVZsZ1NpTXNjSHh6M0cwbllhQl9pRTFDMThzQ1ktMFpJQWJSVlhB?oc=5"
-          ]
-        },
-        {
-          "title": "여수시, 전국 수산 유일 외국인 계절근로 우수사례 수상",
-          "source": "jnilbo.com",
-          "date": "11.19",
-          "links": [
-            "https://www.jnilbo.com/news/articleView.html?idxno=90000084084",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoZS1xbW95YldUaTYtQllYMGhPclJZSFhKQ1NQWU1oOXl6VnM1NkdHZE1JVXYzNm53Z1haNm9uYzhVdTZZbGl5ZXlZS2dsOHBHSVRqelZtVm1CRzhtSkRscU1JN29LX1BMaHpLVGpOaw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1638
@@ -2890,6 +2858,22 @@
           "links": [
             "https://www.ajunews.com/view/20261128184158969",
             "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VY3pOVW1ScWNhU1JfMnVSNVZGOWk4RDRRVldzdTk2dnF6T3J0TlZzZzRIUTQyV2tBU1BWZGxXTGxHeEdqMWxqNkk3bVdiYi15NHZzMndhaXoxZ9IBWEFVX3lxTE80SUJrb3E2eVRCMkR2NXpGeVJIejhnak5DbFFZT0pvcnRaN1pBUEJQUGc3RUhnUVlUS1V3REJjTGxiMlczc0RoZllMdjdQcW9mZjliaXZpSVg?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1667
+      ],
+      "sent_at": "2026-11-29 10:36",
+      "items": [
+        {
+          "title": "계절근로자 인권 사각지대…경기도, 해법 찾는다",
+          "source": "viva100.com",
+          "date": "11.29",
+          "links": [
+            "https://www.viva100.com/article/20261129500138"
           ]
         }
       ]
