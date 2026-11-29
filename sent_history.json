@@ -907,7 +907,14 @@
     "05bfe1dd50d4b34847d45d80cc89a4fe",
     "a3b69c8c39dc57f997e2b9ef5326abc4",
     "cd8b4a841d67948c25632ba9bceea2f6",
-    "7bef4ec1e0df2c4275cb632085e8f3e3"
+    "7bef4ec1e0df2c4275cb632085e8f3e3",
+    "6e6f130517c55052270f3d36a9a34f55",
+    "99872c497dfb408ff64a2409a1c26497",
+    "c3cef8b6d3d1e6328f6f7580149b28d9",
+    "38a6d5e5c0fdc87ae2fb008fed2df54b",
+    "e54ae083254b6f213b679f85c6b5e2f9",
+    "288b0cc871312812f07d878809b1c3fa",
+    "16379f551e8c8c45e65f1aabae040db9"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1148,98 +1155,17 @@
     "경기도, 12월9일 '경기인권포럼' 개최…외국인 계절근로자 인권보호 방...",
     "“내년에도 계절근로자 정상 입국한다”...양구군, 캄보디아 노동직업훈...",
     "계절노동자 장기근로 길 열려…정부, 숙련비자 시범도입 논의",
-    "경기도 외국인 근로자 인권 보호 나서…피해 구제 모색"
+    "경기도 외국인 근로자 인권 보호 나서…피해 구제 모색",
+    "인권침해 겪은 외국인 계절근로자 87.5% “참고 넘어갔다”",
+    "2026 경기인권포럼, 계절근로자 인권보호 논의",
+    "[태백시] 2026년 외국인 계절근로자 395명 일정 성공적 마무리, 농촌 일손 부족 해소 ‘톡톡’",
+    "풍랑주의보 속 독도 북동쪽 74㎞…외국인 선원 구조 해경 10시간 사투",
+    "\"피해 입어도 참았다\" 87.5%… 경기도, 외국인 계절근로자 인권 해법 찾는다",
+    "[고령군 行政] 고령군 외국인 계절근로자 500명 시대…고령군 행정은 준비돼 있는가"
   ],
   "updated": "2026-11-29",
-  "last_run_kst": "2026-11-29 11:30",
+  "last_run_kst": "2026-11-29 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1639
-      ],
-      "sent_at": "2026-11-19 18:00",
-      "items": [
-        {
-          "title": "'제주 무비자 불법체류 대책' 범정부 회의…\"부작용 최소화\"",
-          "source": "연합뉴스",
-          "date": "11.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/001/0016452999?sid=102"
-          ]
-        },
-        {
-          "title": "정부, 제주 무사증 불법체류 집중 단속…고용주·브로커 수사 강화",
-          "source": "뉴시스",
-          "date": "11.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014333986?sid=102",
-            "https://n.news.naver.com/mnews/article/277/0005845244?sid=102",
-            "https://n.news.naver.com/mnews/article/421/0009299714?sid=102",
-            "https://www.jejumaeil.net/news/articleView.html?idxno=406924"
-          ]
-        },
-        {
-          "title": "성달인터내셔날, 선주들과 머리 맞대…외국인 선원 인권·근로환경 논의",
-          "source": "polinews.co.kr",
-          "date": "11.19",
-          "links": [
-            "https://www.polinews.co.kr/news/articleView.html?idxno=748726",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE90ck9ocGZoSXU3WDdXbi1TVDFGUDFzSzJJRmgyeGZ1aWs3aHA3bklXM1RFVWN0cHpzMDRxRHZ1MjZRd09hX0VmcDFjWUlqQUdfbklVR05WdDJQMlpjZHhXcmFDTTZNc1RfQkcwOW93?oc=5"
-          ]
-        },
-        {
-          "title": "제주 무사증 입국심사·불법체류 단속 강화..관계부처 합동 회의",
-          "source": "jibs.co.kr",
-          "date": "11.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/661/0000086807?sid=100",
-            "https://n.news.naver.com/mnews/article/008/0005443658?sid=102"
-          ]
-        },
-        {
-          "title": "어촌어항공단, 양식장 실태조사 결과 공유… 기후변화·외국인 근로자 ...",
-          "source": "파이낸셜뉴스",
-          "date": "11.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/014/0005606996?sid=101",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ra25PZExOT0FvekM5TWpuSnJ3Tklpb1FyOVRkZF94U3pPcmc1dy1Uc0FIbjdZUjF1LXN5QXhsNVdaaWJlRGNYcFByN05aU0hHeFdjY0NWdHUyZw?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 계절근로자 600명 시대 앞둔 산청군···주거시설 확충이 관건",
-          "source": "pennmike.com",
-          "date": "11.19",
-          "links": [
-            "https://www.pennmike.com/news/articleView.html?idxno=132274"
-          ]
-        },
-        {
-          "title": "나주시, 필리핀 구아구아시와 계절근로 협력 이어간다",
-          "source": "전남인터넷신문",
-          "date": "11.19",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00MC1yZGxTS3RTS0xkemRMRnJTQXJNZzByN3Y3MHoxZmZ2ZXg3U28tVWJGT0M3R0hqMktTU0NJWHVhVzNqbFE3bkNGTVM5RE5DbUdDd0tzQVdmQzN2?oc=5"
-          ]
-        },
-        {
-          "title": "나주시, 필리핀 구아구아시와 계절근로 인력 수급 협력 강화",
-          "source": "newsworker.co.kr",
-          "date": "11.19",
-          "links": [
-            "https://www.newsworker.co.kr/news/articleView.html?idxno=515078"
-          ]
-        },
-        {
-          "title": "산청군 외국인 근로자 기숙사 내년 1월 준공…농촌 인력난 해소",
-          "source": "news1.kr",
-          "date": "11.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/421/0009299115?sid=102",
-            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlBFQUtLc0w5dUJKRFkyM2h1LVhvZWZCRDdzN1pnN3paR3dVUG5RV1RHNF9odFJkN29xWjRuNmZUdjlhSFY4UEVqVG5PTVVUX3h5UDN2R1otSUY1ZlE0?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1640
@@ -2922,6 +2848,63 @@
           "date": "11.29",
           "links": [
             "https://n.news.naver.com/mnews/article/014/0005611072?sid=102"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1669
+      ],
+      "sent_at": "2026-11-29 18:00",
+      "items": [
+        {
+          "title": "인권침해 겪은 외국인 계절근로자 87.5% “참고 넘어갔다”",
+          "source": "쓰담미디어",
+          "date": "11.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qWFZBNDE0dGFCUUpuVTRNR1ZyeEZfZ0xCenRUYjQyalFOVjRaenctYlFSRkluNFZiZkdkOEJsTUZWbldLdVZKNXVMUnZ1RENHaGVrSGI2UXNVakRqb0VJMzgxUTdkUXM?oc=5"
+          ]
+        },
+        {
+          "title": "\"피해 입어도 참았다\" 87.5%… 경기도, 외국인 계절근로자 인권 해법 찾는다",
+          "source": "경기타임스 e",
+          "date": "11.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XRV9Lbkk2WDQtN29rZkVocFNJTkxHaExQZjlHdWtyTG1HcEloVjZhTUJZdnlNWlhBTDF4VFhkUml1RlpkbjBMck42RzN5dFp6QU5zN2hPSk5mTVRuX1kyQ0hqdXFsMmk4cm1ybQ?oc=5"
+          ]
+        },
+        {
+          "title": "2026 경기인권포럼, 계절근로자 인권보호 논의",
+          "source": "서울일보",
+          "date": "11.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTzljNmJRWmp4OGg5T3ZzbHRhc2JiTVRrOEMzc3VlbnExWW4wZ0dPN3dHMERfYUIxSlVFeTdROE5DTWhHOWgtMDd5d0tjUC1IVVFlT1E5SG8yVlp5SVFGLVNFLUJ6TVZpN2lz0gFvQVVfeXFMTlhXYlA5cFlfbE5Kdmh0a1NMTmthTEo2WnlMaHJQMW9RUVh6M2k3dVFLcDBha2VoQjk3ZENvNnh4UTFqaHVKUkh5U01oMHFRZVdpLTVqVWEyNWhpQ1lFMHltOFQ5NkJvRmU5YW9yZHZN?oc=5"
+          ]
+        },
+        {
+          "title": "[태백시] 2026년 외국인 계절근로자 395명 일정 성공적 마무리, 농촌 일손 부족 해소 ‘톡톡’",
+          "source": "연리지TV",
+          "date": "11.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wTDVZcVZpQWEzLUlibFplUngwblZZbGxWWXpPSzI5TjlOakoyQ0NBLXhRbEF3VXZGa2lTdWFWSENsU1VnckRranFqUTRDU01WNEhZZFhycHVUWlktQVhuMloyQWRMR2Yz?oc=5"
+          ]
+        },
+        {
+          "title": "풍랑주의보 속 독도 북동쪽 74㎞…외국인 선원 구조 해경 10시간 사투",
+          "source": "kbsm.net",
+          "date": "11.29",
+          "links": [
+            "https://www.kbsm.net/news/view.php?idx=543765",
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oRk5GdF9jQzNGTlRYZzNFa3ZwSnFVWnNRbWxQc0dHbkt6bUZ3Rm9HSjFidWtCdHUyY2ZHbTJpWmtXV3JOMU1GQlhSTzMycUc0ZGNTYW5QTmY?oc=5"
+          ]
+        },
+        {
+          "title": "[고령군 行政] 고령군 외국인 계절근로자 500명 시대…고령군 행정은 준비돼 있는가",
+          "source": "코리아투데이뉴스",
+          "date": "11.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VXJtSFJWUWdYUzdzNXN1bVFoQUxoTi1pUDJ2MWk1RldsQWFTWEc1bUF6YnpHQ1QtNy1iVFNSTFZPUHRJdFZN?oc=5"
           ]
         }
       ]
