@@ -894,7 +894,20 @@
     "82ad2412025aa64d9b94649ee965808b",
     "35cfd73f59ff1f66ce4ab2716569b42b",
     "23d449709cd0e16c943d7df54e710b0a",
-    "c3d2c9977043296ebeffb5974fb40848"
+    "c3d2c9977043296ebeffb5974fb40848",
+    "e897e37f5cf4d1ae6f4cb74fb4c2e3ff",
+    "1e47d6ff6c28a2826d9b4cdae3d87577",
+    "77e96c03bbba2ba9f15fd5a1fc3336d2",
+    "557e7e9ddcb471842a7412011c9c6986",
+    "da411d5dbf72f0e41c71ca1eda905846",
+    "b041f79ed6d9db82e52215a78c762217",
+    "43055b46628edcb3763a0664527cb620",
+    "127249b518542dd3b126f08580da5e5c",
+    "74a9b2322a5b8bd1bf571f7af54e0fc9",
+    "05bfe1dd50d4b34847d45d80cc89a4fe",
+    "a3b69c8c39dc57f997e2b9ef5326abc4",
+    "cd8b4a841d67948c25632ba9bceea2f6",
+    "7bef4ec1e0df2c4275cb632085e8f3e3"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1130,36 +1143,16 @@
     "【양평】양평군 캄보디아 계절근로자 본국 귀국",
     "해남군, 외국인 계절근로자 3대 의무보험 계도기간 내 가입 당부",
     "\"내년에도 꼭 다시 올게요\"…진안군 공공형 계절근로자 '고향으로'",
-    "계절근로자 인권 사각지대…경기도, 해법 찾는다"
+    "계절근로자 인권 사각지대…경기도, 해법 찾는다",
+    "양구군, 캄보디아 계절근로자 도입 협약 갱신…내년 농촌 인력 확보 나...",
+    "경기도, 12월9일 '경기인권포럼' 개최…외국인 계절근로자 인권보호 방...",
+    "“내년에도 계절근로자 정상 입국한다”...양구군, 캄보디아 노동직업훈...",
+    "계절노동자 장기근로 길 열려…정부, 숙련비자 시범도입 논의",
+    "경기도 외국인 근로자 인권 보호 나서…피해 구제 모색"
   ],
   "updated": "2026-11-29",
-  "last_run_kst": "2026-11-29 07:00",
+  "last_run_kst": "2026-11-29 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1638
-      ],
-      "sent_at": "2026-11-19 11:30",
-      "items": [
-        {
-          "title": "정선 예미농협, 공공형 계절근로사업으로 농가 일손 걱정 덜어",
-          "source": "nongmin.com",
-          "date": "11.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000108826?sid=102",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUnpNclNBS25Vc1pxNTBZZlROeW9HSkcxOGhUWUxqNmNkN1FIUlZZLTdUSFBoWVdNMUdxamxXQ0JFWVlWOGVXX0tJZzdUcWVrUmx1c0JYS0tqQQ?oc=5"
-          ]
-        },
-        {
-          "title": "트럼프·시진핑은 포옹하는데…中 로봇 기술자 줄줄이 美 비자 퇴짜 [차...",
-          "source": "한국경제",
-          "date": "11.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/015/0005355698?sid=101"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1639
@@ -2874,6 +2867,61 @@
           "date": "11.29",
           "links": [
             "https://www.viva100.com/article/20261129500138"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1668
+      ],
+      "sent_at": "2026-11-29 11:30",
+      "items": [
+        {
+          "title": "양구군, 캄보디아 계절근로자 도입 협약 갱신…내년 농촌 인력 확보 나...",
+          "source": "kwnews.co.kr",
+          "date": "11.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/087/0001234082?sid=102",
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBUXRLUXNYSWRfcjYwakhoYlprU2hQemxFUkZrWFNzb0xES2ZkeHhIVVV4b25tZ2IweUxHWG5JNVJGVmRwNEtyV0lXYmQwTlZQTndPU28tYWk?oc=5"
+          ]
+        },
+        {
+          "title": "경기도, 12월9일 '경기인권포럼' 개최…외국인 계절근로자 인권보호 방...",
+          "source": "econonews.co.kr",
+          "date": "11.29",
+          "links": [
+            "http://www.econonews.co.kr/news/articleView.html?idxno=447878",
+            "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuV0IwQjlDWmhBTUU1WmFwd3IwZWhSZmhxaXhCMEZRNHY0TEFjRjhBampjbWExSXVRdkZnNzJYdGE0WkRJMFo5MHNJRG4xZll5?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE93ajRXNW5lUC1YSHJ1T3VPN0swX090YjI0azlEZWlxMTl4ODNtN040MWUxMjNSVVNXRmV5TktDNGFnYUZQVnpsME1JV1lTZzVYcjh6SlBOTHNZTkVQSzN1TEZ2SF9XT2tCelRB?oc=5",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VbWdKTE42MTBUb0lfeW5Xc0Q2SjlKNHZIVzcycHcxN3lmMFpac3JLZjJQZ1BLMzdHbEhPVzNIc3FiUktSYjNSdGxjS0I5MTFOc05NUGh4WG9pUENHR3R3UlpPV1RuQUx2TnczakF0RQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yLXcyRGVrTXFMZ0d3ajFnWnVoLWF5Q0wxSlN3S2wwc3g0UEpLX2FoanZNek5ES0tMZ0RaVWNUMm5JcnZ1WXlOWllfMFhuVzlIdTNxQ0t6NXFJTlVvWWdQVNIBYEFVX3lxTE1yLXcyRGVrTXFMZ0d3ajFnWnVoLWF5Q0wxSlN3S2wwc3g0UEpLX2FoanZNek5ES0tMZ0RaVWNUMm5JcnZ1WXlOWllfMFhuVzlIdTNxQ0t6NXFJTlVvWWdQVA?oc=5",
+            "https://n.news.naver.com/mnews/article/001/0016469146?sid=102"
+          ]
+        },
+        {
+          "title": "“내년에도 계절근로자 정상 입국한다”...양구군, 캄보디아 노동직업훈...",
+          "source": "sportsseoul.com",
+          "date": "11.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/468/0001284058?sid=102"
+          ]
+        },
+        {
+          "title": "계절노동자 장기근로 길 열려…정부, 숙련비자 시범도입 논의",
+          "source": "nongmin.com",
+          "date": "11.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/662/0000109522?sid=102",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lRVU3RHJBanNfclhVQlhZSXFuVXV2YnRjQ2tpN0JsUFdiRDJTYlZrYWRjWnd3QUdEdmVFVTJUVzZDTEVsTkRQMENVbWxlbkV2c3ZDclNDSUtmQQ?oc=5"
+          ]
+        },
+        {
+          "title": "경기도 외국인 근로자 인권 보호 나서…피해 구제 모색",
+          "source": "파이낸셜뉴스",
+          "date": "11.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/014/0005611072?sid=102"
           ]
         }
       ]
