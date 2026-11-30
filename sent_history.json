@@ -917,7 +917,22 @@
     "16379f551e8c8c45e65f1aabae040db9",
     "7b4669bd1df6a342f39553764015a1e6",
     "d9fa6a895ebaced69e75f8a15c163344",
-    "2e60015f84afb191226942b2eaa49d18"
+    "2e60015f84afb191226942b2eaa49d18",
+    "0f8d6f7fc2bc9789c757551b48469fd9",
+    "f92f2310dc14a1cb0b851878970c6aae",
+    "fb33e0f09635a7e0c1d5f5393982fb09",
+    "b7607d116ba3c32c5a8913dcc0ccadb6",
+    "473cb4deaf997c27fad1236e26f523a6",
+    "91d9e0a4a65feb8336fccb3a1f55aaba",
+    "6bae3f14a1ea5f0ae123326148fd46e1",
+    "ba6d0bec11dca2583523af93182e17e9",
+    "496c584a00e6e3f9bf7be224ad41c1d1",
+    "3aa076f557a4afc814254d5ae0c19c28",
+    "675dd08c47020b0f6d3c8470f07e603a",
+    "2702284e51a7b6f92b80223d806d55ce",
+    "e39e4ab9d2a7e9f6ee1fb8fd04e996f7",
+    "1462a1c645d1810ff3cdeccf2c074894",
+    "ba1ebbaedb78253119170668e28be803"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1167,43 +1182,17 @@
     "[고령군 行政] 고령군 외국인 계절근로자 500명 시대…고령군 행정은 준비돼 있는가",
     "트럼프 비자 규제에 보잉 항공기 판매까지 차질",
     "양구군농업기술센터 외국인 계절근로자 협약",
-    "양구군, 캄보디아 현지서 내년 계절근로자 직접 뽑았다"
+    "양구군, 캄보디아 현지서 내년 계절근로자 직접 뽑았다",
+    "봉화군 외국인 계절근로자 1336명 유치…전년보다 46% 늘어",
+    "연천군, 계절근로자 46명 환송…올해 412명 농가 배치",
+    "[단독] 정읍시에 여권 빼앗겼던 외국인 노동자, 인신매매 피해 판정",
+    "농촌 일손 보탠 외국인 계절근로자 38명 귀국길",
+    "진안군 공공형 계절근로자 출국… ‘다시 돌아올것’",
+    "[진안군] 공공형 계절근로자 78명 출국"
   ],
   "updated": "2026-11-30",
-  "last_run_kst": "2026-11-30 07:00",
+  "last_run_kst": "2026-11-30 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1641
-      ],
-      "sent_at": "2026-11-20 11:30",
-      "items": [
-        {
-          "title": "무사증 폐지 논란에...제주 불법체류·외국인범죄 대응 강화한다",
-          "source": "headlinejeju.co.kr",
-          "date": "11.20",
-          "links": [
-            "https://www.headlinejeju.co.kr/news/articleView.html?idxno=602467"
-          ]
-        },
-        {
-          "title": "밀양경찰서, 외국인 근로자 밤길 안전위해 자전거 LED등 배부",
-          "source": "hansbiz.co.kr",
-          "date": "11.20",
-          "links": [
-            "http://www.hansbiz.co.kr/news/articleView.html?idxno=885426"
-          ]
-        },
-        {
-          "title": "농어촌 계절근로자 1만 6천 명 추가 배정",
-          "source": "안동MBC",
-          "date": "11.19",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTHdpSy1hSzJYaGpwZDZ0MXc4NmFKUy1PYTRMUi10elNINUh3YVp0Y2lUQmpURzVuQ2NRdG9reTRLTTJBM2loQ2pEai1fOVdPU3poNlVBQUJYdEZINVFjM043NzdSZEFYcS1uZW1pUHFMNFNDWDF6OXIyYWZUYXlidEI4WUZpaHgyYTRaUEpZTEpEazVfeFdWNWhvRF9OX05jaEEyZ3pReXlMUE0?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1642
@@ -2901,6 +2890,69 @@
           "date": "11.29",
           "links": [
             "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BZm5rdl90SU1PdFQ1NG5fanM4di1ENFdfeXpsczcwalVuTDUzN0dtS05RTlNlbzhpWGxubE9FVHI0Z1dyZk5qSWU4MEswZHA1VEg2dVhGZktzaGhxdWZUZnhtUUNpVGlXeTFB?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1671
+      ],
+      "sent_at": "2026-11-30 11:30",
+      "items": [
+        {
+          "title": "[단독] 정읍시에 여권 빼앗겼던 외국인 노동자, 인신매매 피해 판정",
+          "source": "SBS",
+          "date": "11.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/055/0001406814?sid=102",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3MndfRDNHNTJvRngyRTdfc0RrX09QdUswNjJra3ZfXzUyYmpMeno4NV9FT2UwUHFicVpGZG9uemZCdzNZTjZZNzBydXI3bGtNSTh6NjlfZ25iMDJCQ2JzTzQxLTFLMEs4R2c?oc=5"
+          ]
+        },
+        {
+          "title": "봉화군 외국인 계절근로자 1336명 유치…전년보다 46% 늘어",
+          "source": "etoday.co.kr",
+          "date": "11.30",
+          "links": [
+            "https://www.etoday.co.kr/news/view/2654649",
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ra2JMVENxakpHWWFqYVVZS1UyanZxWGgwVGtXMXVMQWtvYk1WZWhqNDVpaDE5UUVIbkxfZUlSVEZFX2xmczYtemhjTXVJUFYxRnZXWEpFWkZnNktCMk92MURHb25xcXpNUkpOY1Fza0xlcE9Y?oc=5",
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53NldiS2tsZnd5N00wMkFVRU9hU1lxSnk3UWVpdTNFeXNvZWo0X1FGbDJFNjZBbWh3ZHBvcjJwZjdkSmh4MDZtalpMamxBbGg2a2J4M3RTMWk?oc=5",
+            "https://www.kbsm.net/news/view.php?idx=543833",
+            "https://www.kbmaeil.com/article/20261130500033",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTlQ5ZDU4Zl9EOS1yRUk5S19fMEQ0dVE0dmhKaGlqdUlwbnV4RDdaYUt3TWYwS29aRGJrZDFMRl9tbnY5cExrb0tmUHFVYU95bEZpdnpkX3V2UQ?oc=5"
+          ]
+        },
+        {
+          "title": "연천군, 계절근로자 46명 환송…올해 412명 농가 배치",
+          "source": "gukjenews.com",
+          "date": "11.30",
+          "links": [
+            "https://www.gukjenews.com/news/articleView.html?idxno=3767086",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVWdLbkdSd0Fld0ZRa2t5VUtxQ0diRmQ4S0F1dzJhekhwZVlkTXZvdTVtaDBHQnlBX1kxRjNPRVJESmVuM0xUanlrRDRxLXdWLTRrUHAxQm00SjlwODNGczA4UzRaYVlaZEhRaWVn?oc=5"
+          ]
+        },
+        {
+          "title": "농촌 일손 보탠 외국인 계절근로자 38명 귀국길",
+          "source": "영주시민신문",
+          "date": "11.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82U3dLbHBFSV9aM2RyOE9tNnpjMk92Sk0wM2tvQkxFRlprNjNoeFlHWGV2N25tZXNlRjFtRENhQ2R3YTI1aFFVOHpJbDE2YnRMMHk5RnhxS3BFaEV5MzRpMW5YWmlIYXBZ?oc=5"
+          ]
+        },
+        {
+          "title": "진안군 공공형 계절근로자 출국… ‘다시 돌아올것’",
+          "source": "전북중앙",
+          "date": "11.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nMXlhbWtkVy1fYmhIQmFTcXEzV0tXYl9SZG93ZlBROVJTZVdKSkxVNzVDQlpjX0kxTWc2Tkc5RTJJMHBvZ0MwRXZQRm4zSi1VNUlrdjhmSDRHY0VQSUFFdHdaN2swTmEtSkVn0gFrQVVfeXFMTmcxeWFta2RXLV9iaEhCYVNxcTNXS1diX1Jkb3dmUFE5UlNlV0pKTFU3NUNCWmNfSTFNZzZORzlFMkkwcG9nQzBFdlBGbjNKLVU1SWt2OGZINEdjRVBJQUV0d1o3azBOYS1KRWc?oc=5"
+          ]
+        },
+        {
+          "title": "[진안군] 공공형 계절근로자 78명 출국",
+          "source": "투데이안",
+          "date": "11.27",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ycEkwQkFFOVhmZzRsY0tqaENfalJqU0xuNHRJWG11bm1LbGZxNjdqU2xDZGhLUkVhRTU1RW1CQkJRUmpFUFQ1T1k3YUdBbVRpcUo4Q3UxdVRjS0oyTTJBOGZzLVR2LWhuaHc?oc=5"
           ]
         }
       ]
