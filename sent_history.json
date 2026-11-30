@@ -932,7 +932,21 @@
     "2702284e51a7b6f92b80223d806d55ce",
     "e39e4ab9d2a7e9f6ee1fb8fd04e996f7",
     "1462a1c645d1810ff3cdeccf2c074894",
-    "ba1ebbaedb78253119170668e28be803"
+    "ba1ebbaedb78253119170668e28be803",
+    "60cff9fc5239f169c53019c5406715f2",
+    "6227282560497fff1d3fb5c99e9fe719",
+    "2bbb258ebc7f2c46d3c17debcff1b577",
+    "8153e5fa26d12611f0b9143eea5e4597",
+    "a057c3353e31ca3d7057b3fb94ae0781",
+    "8b11923d5d7a185546583c02ceae91a3",
+    "e45d352c57760d79fcf8364bfde86445",
+    "619ab77178aeaed503e30d1ad7258d8a",
+    "45d94113cba7add158671ea3e2ffa1de",
+    "55e9512e84cbf3d40c512482fd25f99b",
+    "c37da6ab3e1481e2186efe8f0dff3e87",
+    "7bbfa80cd745ccb16c233d2a77c06b2e",
+    "5e7db8a055f650c875312cb96a83bb4f",
+    "bbc4a37083746db3253be9c1b4ae9f6a"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1188,114 +1202,19 @@
     "[단독] 정읍시에 여권 빼앗겼던 외국인 노동자, 인신매매 피해 판정",
     "농촌 일손 보탠 외국인 계절근로자 38명 귀국길",
     "진안군 공공형 계절근로자 출국… ‘다시 돌아올것’",
-    "[진안군] 공공형 계절근로자 78명 출국"
+    "[진안군] 공공형 계절근로자 78명 출국",
+    "고성군, 수확기 일손 위한 공공형 계절근로 준비",
+    "영주시 농촌 인력난 해결사 '공공형 계절근로자', 한 해 일 마치고 귀국",
+    "보성군의회, 농축산과 행감...\"외국인 계절근로자 합리적 운영\" 요구",
+    "[고성 소식] 50명 수용 외국인 농업 계절노동자 기숙사 건립추진",
+    "강진 외국인 계절근로자 4년 새 9명서 253명",
+    "계절근로자 11만명 배정한 법무부…“해외선발부터 고용관리까지 총체...",
+    "고성군, 농업 노동자 기숙사 건립 사업 선정…2029년 공공형 계절근로 준비",
+    "문체부, 정상회의 주간 7개국 방송사가 8개 프로그램(12회) 방송… 인공지능·돌봄·계절근로·전통문화 현장 소개"
   ],
   "updated": "2026-11-30",
-  "last_run_kst": "2026-11-30 11:30",
+  "last_run_kst": "2026-11-30 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1642
-      ],
-      "sent_at": "2026-11-20 18:00",
-      "items": [
-        {
-          "title": "진도군, 외국인 계절근로자 결핵 검진...303명 중 1명 조기 발견",
-          "source": "discoverynews.kr",
-          "date": "11.20",
-          "links": [
-            "https://www.discoverynews.kr/news/articleView.html?idxno=1107430",
-            "https://www.cbci.co.kr/news/articleView.html?idxno=629128",
-            "https://www.newsworker.co.kr/news/articleView.html?idxno=515295"
-          ]
-        },
-        {
-          "title": "자동차정비 전문 외국인력 20명 한국에 입국",
-          "source": "enewstoday.co.kr",
-          "date": "11.20",
-          "links": [
-            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2495281"
-          ]
-        },
-        {
-          "title": "고흥군, 필리핀 대사관과 계절근로자 교육...상시 소통 핫라인 구축",
-          "source": "discoverynews.kr",
-          "date": "11.20",
-          "links": [
-            "https://www.discoverynews.kr/news/articleView.html?idxno=1107429",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9yOTZBLXJKY242NG0yZEk2SE5ZQkQ0czJwdS1taUd5NDFJajctV1NCWHZsLV9oVS1kaGZ2X3JaNnZBd24zMXFPcnJ5b1ZrZjVKWWxzaWFrdkZjNGFvLUxGcmFZTmdkSGVHMGFWOVUwVlVVUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90cGhPRE4tRUpxeG81NTNKdDZQZ2psSlRiMVQ0YXppN2U0YnpPWWRIdlFxQUNmWWpjYUdNOVZ0NkwtQTlrMl9ZYmpsbw?oc=5",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BdEc4YmlHZU1KN1I2QUdKQy1PZDJibHFPQktzN0pmWHNPUFlQMzNaZXJGU0w5NkZlRlZGZmJaT3VJbmU2Ykc0OTNQMXVRZjRVWWJzWVdvLWxGZ3llZXdyT0lIWU94WldUaTNwYzRDVQ?oc=5"
-          ]
-        },
-        {
-          "title": "경북 청도군, 첫 외국인 계절근로자 사업 성공적 평가",
-          "source": "news.tf.co.kr",
-          "date": "11.20",
-          "links": [
-            "https://n.news.naver.com/mnews/article/629/0000554184?sid=102",
-            "https://n.news.naver.com/mnews/article/662/0000108965?sid=102",
-            "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xU3VLTjZvY25SdndXcTVKUnIwQnBpQXJtd3Q5czcyNV9rOTY0ci1RYVpvNGdJTnFRRGlvVVlrODhtRklDTkNTQW1XWmU?oc=5"
-          ]
-        },
-        {
-          "title": "나주시, 구아구아시장과 계절근로자 입국·현장 배치 논의",
-          "source": "newsmaker.or.kr",
-          "date": "11.20",
-          "links": [
-            "http://www.newsmaker.or.kr/news/articleView.html?idxno=186170"
-          ]
-        },
-        {
-          "title": "[전남광주소식]전남농협, 계절근로자 안전 '구급함 비치' 등",
-          "source": "뉴시스",
-          "date": "11.20",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014336540?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xX1NZUHI1YUk4eUhzTzg4eUl5bm80SmUzcThzYnA0bEpuMU1SNnNmcXhkbGxoMVpBSmk3a1FFWDJZQWVmc3JYRllGaThrOFdSZ1B1VS0wQWpZWFBCRS1aN9IBeEFVX3lxTE5zcmJZajRrQWFxTlp3ZlZUTkJVMUt6ZzMzUHJDbGhFdXpDWi1WNjZ4MEtGbTY1cTVHQlc3bzJ2SlY3UE1NYWY5SFhLdUpONHpDX2t6ek5wQWwzZjRITVh6MWp5MkQzNjZxQkhydVBuTmxUSGlJVUgzcg?oc=5",
-            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9idFF4ZTlaUEM1MlRuU084eFh6ajlXM0EzMWVuRExSQkR6RVVCVlVQejQzNWxtMFFHRWxodDA2SGs2bml2RURKS3pzckYwbFlGcktZaWIwS2Uta0JOdTR3?oc=5",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRkhSN1ltQV91bTNPWjMxMjNCVzViZTV4aFpVaFZvWExrQWNfVWM4bGxMSFhabFlyLTVMSk1lcklIUmp1bzdmYThCd05XS2VFeTV2SE1MbVAyOVXSAWBBVV95cUxNX1drWUVWZzFtRVBwNElzQ3dEUE01VTRSaDRGQkd0cVBPOXdoTUp0TkxCcW5YdkNMdzB0WG5QRGRYU2dXYjFEQUItdDhVUTNEQmg3ZV95dEp5cFN2Nlgyc08?oc=5",
-            "https://n.news.naver.com/mnews/article/001/0016454769?sid=102",
-            "https://www.jnilbo.com/news/articleView.html?idxno=90000084962"
-          ]
-        },
-        {
-          "title": "연천군, 외국인 계절근로자 고용주 교육 실시… 농업인 118명 참석",
-          "source": "뉴스핌",
-          "date": "11.20",
-          "links": [
-            "https://www.newspim.com/news/view/20261120000727",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdEFHWncyQnphaUEzdWVFbEZtS3ZiMlhpX0o1SHpQbUItTWZOWTFfMEJLYjItTFMteF9leVZhZWZwQXcxSXNGWGxFdFgxYVZlckpSa3ZFZk5ZaFR6SGFvM25CRTJKY0NWZThJ?oc=5",
-            "https://www.gukjenews.com/news/articleView.html?idxno=3758167",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nTlBsZGlaSmJ1a1dlRXp1Y2lJcVZvT2o2emU2R3lPYm5QR242a3EyQ3lsT2t0aXBMTnlpaFNXUEJscWF2a2RhX1h2cGNoaEVQUEpwbDNjajQ0ZnY5QlFUQjNvblV1SjRySl9ackZn?oc=5"
-          ]
-        },
-        {
-          "title": "속초해경 고성해역서 물에 빠진 외국인 선원 구조",
-          "source": "kado.net",
-          "date": "11.20",
-          "links": [
-            "https://n.news.naver.com/mnews/article/654/0000212493?sid=102"
-          ]
-        },
-        {
-          "title": "나주시-필리핀 구아구아시, 농촌 인력난 해소 위한 계절근로 협력 지속",
-          "source": "뉴스21 통신",
-          "date": "11.20",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oSTFuUTBjak05Qk5KY3BTckJydmxraENHNDQ3U2pfeVV5UlZraUtXTVlDT0ZOQWluT2thYXVQa2FPXzc1aGFUSGQxa0d1bk1uczl5Q1BR?oc=5"
-          ]
-        },
-        {
-          "title": "나주시, 외국인 계절근로자 확보 필리핀 지방정부 협력",
-          "source": "스마트비즈",
-          "date": "11.20",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zalpITnF1WEdrblVzTmQtSUhZcG9tdFEtbzZIZFlKNWtCOUtib0tlRFF4UzRFcTY4MWNvNkVCQXpKRkt3UWs0YTlveTlxVFVKN1ZTTE1Rb2tINTFveGdacUdtejVteElwYVdGbw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1643
@@ -2953,6 +2872,84 @@
           "date": "11.27",
           "links": [
             "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ycEkwQkFFOVhmZzRsY0tqaENfalJqU0xuNHRJWG11bm1LbGZxNjdqU2xDZGhLUkVhRTU1RW1CQkJRUmpFUFQ1T1k3YUdBbVRpcUo4Q3UxdVRjS0oyTTJBOGZzLVR2LWhuaHc?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1672
+      ],
+      "sent_at": "2026-11-30 18:00",
+      "items": [
+        {
+          "title": "고성군, 수확기 일손 위한 공공형 계절근로 준비",
+          "source": "joongdo.co.kr",
+          "date": "11.30",
+          "links": [
+            "https://www.joongdo.co.kr/web/view.php?key=20261130010010362",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWHl4NFUwQ1ZEWFdDcVg5ak1ucTZZYUthdVdwTUJ0ZjNZV0xuclREbVZDeHhNZ3UzbE1sTk1rUk41VnlvRlNCRTFES2JfR2VOZ0podTZzVFZybE5yN1FZdHVuWjgxVEo4eWJzUw?oc=5"
+          ]
+        },
+        {
+          "title": "영주시 농촌 인력난 해결사 '공공형 계절근로자', 한 해 일 마치고 귀국",
+          "source": "news.tf.co.kr",
+          "date": "11.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/629/0000556958?sid=102",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SNEZEZ3lMZWNSU2hsS2hDM2hqLTBkdlpLcUZrZFRwa2g2QjRteVB2eWhIMVFVRzVMUldJZTZuVDdkZ0ZjWDlva1J3ZjQ0RmRFZUYzUjZB0gFWQVVfeXFMT1I0RkRneUxlY1JTaGxLaEMzaGotMGR2WktxRmtkVHBraDZCNG15UHZ5aEgxUVVHNUxSV0llNm5UN2RnRmNYOW9rUndmNDRGZEVlRjNSNkE?oc=5"
+          ]
+        },
+        {
+          "title": "보성군의회, 농축산과 행감...\"외국인 계절근로자 합리적 운영\" 요구",
+          "source": "투데이광주전남",
+          "date": "11.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zR21lM2dtWEJROXV1RVllZnVIcnpTM2ExQ0VzOVpLNVA2NS1KVjFMblhSRXpTMkhyN2JzMW9vUXZwTWRHTTVWUXdLRmdRS0FiUE5WOS1tcDZVR1FqQU90d2pEbFh6MUxNQlNxaUR3QzI?oc=5"
+          ]
+        },
+        {
+          "title": "[고성 소식] 50명 수용 외국인 농업 계절노동자 기숙사 건립추진",
+          "source": "sidae.com",
+          "date": "11.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/417/0001166114?sid=102",
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oRmdjd3lZZ25FMDJUcV9wVU9GMjlORHE5VHIwQnVydlVBWjctNmtKNGFYbG9aanlzbmZDclN5VW5HNDNkZ3c0MnZaRFFYbmJqWHEyUEY0dTlPTFZVVEE?oc=5"
+          ]
+        },
+        {
+          "title": "강진 외국인 계절근로자 4년 새 9명서 253명",
+          "source": "gukjenews.com",
+          "date": "11.30",
+          "links": [
+            "https://www.gukjenews.com/news/articleView.html?idxno=3767291",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vQWNNVXVvNHdDODdTVHlULW5yWEJnOXhSWmZvMG5ZZHVORDVITlVHWTgtX1k3dzJtWTZDMGtuYVhtZTNtMVY0RFcwdTNHb3hkbGxYMXJ5ZzdfX1FPT3hDZnVmeFUxdjVwVXNhN2NR?oc=5"
+          ]
+        },
+        {
+          "title": "계절근로자 11만명 배정한 법무부…“해외선발부터 고용관리까지 총체...",
+          "source": "헤럴드경제",
+          "date": "11.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/016/0002730413?sid=101",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rSnlXUVpfYngyWEVmLXE2MUVsbVhVbFo2ZVZqRU9GVHhRY0tjWml4aS1fNGUxM1N3SnhhcGktTWJCNjZZSldSbWNicVFxcmpoSEpJUGpn?oc=5",
+            "https://n.news.naver.com/mnews/article/016/0002730358?sid=101"
+          ]
+        },
+        {
+          "title": "고성군, 농업 노동자 기숙사 건립 사업 선정…2029년 공공형 계절근로 준비",
+          "source": "한국사회복지저널",
+          "date": "11.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE03VnZpd1lwaWxqeG1qUjBnQkpRSnMtN0w0eG1xNldBMDlzcFctTy1CMTRZMkhldFIwa2hYVTlwSlcwVkc2UjZGSGNWS3Itb0R4eGhNSWdSNVRjSUx5cmlESUV4bC1ITG4teWhN?oc=5"
+          ]
+        },
+        {
+          "title": "문체부, 정상회의 주간 7개국 방송사가 8개 프로그램(12회) 방송… 인공지능·돌봄·계절근로·전통문화 현장 소개",
+          "source": "자유방송",
+          "date": "11.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tZTZ6QnlOX2VRaHNBZng2Nk80cEZtbFpRdmdkVXVmZHpOeTl4aTZQdFFLVDBhNkdQZFFOWFMxY3llbVhfeXhXdURUTU90Tmdkbmt1ajVDQ1M2amNWeE82UjN3QXlSUQ?oc=5"
           ]
         }
       ]
