@@ -946,7 +946,15 @@
     "c37da6ab3e1481e2186efe8f0dff3e87",
     "7bbfa80cd745ccb16c233d2a77c06b2e",
     "5e7db8a055f650c875312cb96a83bb4f",
-    "bbc4a37083746db3253be9c1b4ae9f6a"
+    "bbc4a37083746db3253be9c1b4ae9f6a",
+    "68c76d51dbee5f8059aa38186d062ddb",
+    "239cf6725a3d8169e7808e1700510ba1",
+    "cf2931f3af2cfb809efa2117c51b7e76",
+    "c00f2a01f4e4783b97ad1fb292522955",
+    "e66efdf401086b0bbb34856adc4dea3d",
+    "384c7867894025b9556af30b42cc8dca",
+    "344fee8e42ecf068f15e4595153474ff",
+    "44b44169d5396a04170d6c24156960b3"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1210,76 +1218,17 @@
     "강진 외국인 계절근로자 4년 새 9명서 253명",
     "계절근로자 11만명 배정한 법무부…“해외선발부터 고용관리까지 총체...",
     "고성군, 농업 노동자 기숙사 건립 사업 선정…2029년 공공형 계절근로 준비",
-    "문체부, 정상회의 주간 7개국 방송사가 8개 프로그램(12회) 방송… 인공지능·돌봄·계절근로·전통문화 현장 소개"
+    "문체부, 정상회의 주간 7개국 방송사가 8개 프로그램(12회) 방송… 인공지능·돌봄·계절근로·전통문화 현장 소개",
+    "정읍시·필리핀, 계절근로자 협약에 ‘가족 재산 압류’…인권 보호 뒷...",
+    "봉화군, 외국인 계절근로자 사업 성료…전년비 46% 급증 농촌 일손 해결",
+    "영주시, 공공형 외국인 계절근로 사업 성공적 마무리...영농철 일손 돕기 기여",
+    "\"계절근로자 인신매매까지 낳는 브로커 개입, 언제 근절하나\"",
+    "‘농촌 인력난’ 해소…강진 외국인 근로자 ‘활약 빛나다’",
+    "삼우선박㈜, 외국인 선원 대상 해상안전교육 실시"
   ],
-  "updated": "2026-11-30",
-  "last_run_kst": "2026-11-30 18:00",
+  "updated": "2026-12-01",
+  "last_run_kst": "2026-12-01 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1643
-      ],
-      "sent_at": "2026-11-21 18:00",
-      "items": [
-        {
-          "title": "보령 앞바다서 그물 끌어올리던 외국인 선원 장비에 끼어 숨져",
-          "source": "imnews.imbc.com",
-          "date": "11.21",
-          "links": [
-            "https://n.news.naver.com/mnews/article/214/0001537135?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yUXVkN3FLdUNoQXQwTG5aUGJMeDBaSmJPSlk3a25peW5tRU9adFIwSnAwV2dhMmtJSW41dUozN015SWNkNzEtMUNPMTJFNUlOalZvQjlPYjlMbnBDeTZqUg?oc=5",
-            "https://n.news.naver.com/mnews/article/421/0009302687?sid=102",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE91WWtMaktlVVdGaTVzZWlFS08wTVZMRUhsd21lTkNpeUFnOFBHMDhkSk5UdVJVTVo0ejhGZTFpWGZLV2ttTDFHSXJBRGRuSFJxT0Ezak9ucGoxV3dLalNkMm8yUHFUMTlFaFdN?oc=5",
-            "https://n.news.naver.com/mnews/article/055/0001404765?sid=102",
-            "https://n.news.naver.com/mnews/article/023/0004010962?sid=102"
-          ]
-        },
-        {
-          "title": "보령 앞바다서 조업 중 양망기에 끼어…외국인 선원 사망",
-          "source": "매일경제",
-          "date": "11.21",
-          "links": [
-            "https://n.news.naver.com/mnews/article/057/0001979243?sid=102",
-            "https://n.news.naver.com/mnews/article/422/0000928528?sid=102",
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxUC1pTXBrZUZtMVZ2NE1rcEFyQWNCUjVySlBwVzU3ZnlWUm5TM0o5eW11aWVYSE9VbENUY3NNN3kzSy1tOU43QWt5YVFKX3JnaVduVkFXRm5yZm4ySVB4VEI0S3ZvZW8?oc=5"
-          ]
-        },
-        {
-          "title": "보령 해상서 그물 걷던 외국인 선원, 양망기에 끼어 사망",
-          "source": "daejonilbo.com",
-          "date": "11.21",
-          "links": [
-            "https://n.news.naver.com/mnews/article/656/0000193132?sid=102",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuLXlESEswUjFtT3RRUXhuZW0yVTFjR2xIYkJZaklKTk0wQ1ZZNDExOVFpOTQ2YzhCRkZ5QmVYRUtGcFdhSVNPSWxpTVBYSnNyNjB5NERZWjNuZ29qejhwTkoyVGRpWFhSNFhWZkNxMNIBc0FVX3lxTE5vbjc5OGhwUW1DM2pPcmU2VEZ6eF9PeVJRek5oZ05qS3RMTHo3UGNRR1llNnNhaEJsWmZZT3RCSFo1UF96eFlHZ1pPWmp0Zm1Vb0lxNTJIUEJheFRIb2JkYmpmZXZNRkFVTktsUTliSmY2V3M?oc=5"
-          ]
-        },
-        {
-          "title": "충남 보령 해상서 양망기 끼임 사고...외국인 선원 1명 숨져",
-          "source": "YTN",
-          "date": "11.21",
-          "links": [
-            "https://n.news.naver.com/mnews/article/052/0002436111?sid=102"
-          ]
-        },
-        {
-          "title": "부산 동오교역, 제주 선주 대상 외국인 선원 인권교육",
-          "source": "busan.com",
-          "date": "11.21",
-          "links": [
-            "https://n.news.naver.com/mnews/article/082/0001408281?sid=102",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KN00yVEZZRmtlMHIwcTB2NzlSVDZkYmowb3FKTDFMcHd1UU9UVk1aWXAyaENHR09BOTVWZEVnOWhYQncwNXRlTEVpSkt0MEFMQm8ySjExRlYtSFhiYmo3c3NZcnJ2X1FmTzJ3dzVrUm82OEJXdGZRdg?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 선원 관리체계 시급성…실무자들 제도 정비 촉구",
-          "source": "시사1",
-          "date": "11.21",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnU2xENXpMelJQNmZqV1RSakRndjlTYjhld3kwODRYZldvQ1dsMUZRS1VpeWJhRWltcUFiWmVQanYzNWx4UjRfX3BBTURCc2V1UGlKdXpURXJDQ3psd2Uybw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1644
@@ -2950,6 +2899,64 @@
           "date": "11.30",
           "links": [
             "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tZTZ6QnlOX2VRaHNBZng2Nk80cEZtbFpRdmdkVXVmZHpOeTl4aTZQdFFLVDBhNkdQZFFOWFMxY3llbVhfeXhXdURUTU90Tmdkbmt1ajVDQ1M2amNWeE82UjN3QXlSUQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1673
+      ],
+      "sent_at": "2026-12-01 07:00",
+      "items": [
+        {
+          "title": "\"계절근로자 인신매매까지 낳는 브로커 개입, 언제 근절하나\"",
+          "source": "ikpnews.net",
+          "date": "11.30",
+          "links": [
+            "http://www.ikpnews.net/news/articleView.html?idxno=72144"
+          ]
+        },
+        {
+          "title": "정읍시·필리핀, 계절근로자 협약에 ‘가족 재산 압류’…인권 보호 뒷...",
+          "source": "segye.com",
+          "date": "11.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/022/0004179347?sid=102"
+          ]
+        },
+        {
+          "title": "봉화군, 외국인 계절근로자 사업 성료…전년비 46% 급증 농촌 일손 해결",
+          "source": "eroun.net",
+          "date": "11.30",
+          "links": [
+            "https://www.eroun.net/news/articleView.html?idxno=96892",
+            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mN3o3eEFYOWppX2wzNm4yN1NHWUdkRC1ZT3ZWR25OSldSQjBEUjR6aTZjaF9GUU5ycUN2OUtSaUJIR0N5ZDBGMVNxamxfSm15ckl3SUlodmFXQWJicEFYcjEyNGt0Zw?oc=5"
+          ]
+        },
+        {
+          "title": "영주시, 공공형 외국인 계절근로 사업 성공적 마무리...영농철 일손 돕기 기여",
+          "source": "이로운넷",
+          "date": "11.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xSGUxS1QxeUFUQmpHM1FnT3NDdWJBWDRTY0dUaDlpWDBEaktEUzlicEJrTm5WR0FHX3BPcU9jYnM3Z3RNOVV6amtiWkl2ejJLaENJNGNpdGtqVzd0WUNEX21NNkVVUQ?oc=5"
+          ]
+        },
+        {
+          "title": "‘농촌 인력난’ 해소…강진 외국인 근로자 ‘활약 빛나다’",
+          "source": "전남타임스",
+          "date": "11.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuVEQ1VVFYVUZLSjQtaHViNXpxMXlHaWlseng0NVpxNG1oMjk3Z2MzM0FnMDl5NnBVWThvX29zNjJWVWM1MGY1RVRJWEtydlhmbUlURDFzdldkRFF0aTc0NUxCYkdCUQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rNlVXb3hGbmZNRHF4b1ZhVmlQaHNmOHhiXzRJM29hbG1WWHZZVmpVdVcwN3B5MmRFc1U2N3BQQmtabzByNUUySFNLbWtLWHBFMFYySTd6U0FiWjdhTnZQSHdlY1VYbkE?oc=5"
+          ]
+        },
+        {
+          "title": "삼우선박㈜, 외국인 선원 대상 해상안전교육 실시",
+          "source": "통영신문",
+          "date": "11.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iekdmTllJc1R5bGY5UXRENWJCLWhzbHZfOVlONG5aNGp1YVp1cWlNWHZzN3VoVHlEQU1CTEd1c1VHZ2pJRGMwV2pzU3JZMWRIN1o3Z0sxUGF3Z0Vmd3k2RXI1SUkwXzZrX2JyUlRlUlFLRFHSAXNBVV95cUxNYnpHZk5ZSXNUeWxmOVF0RDViQi1oc2x2XzlZTjRuWjRqdWFadXFpTVh2czd1aFR5REFNQkxHdXNVR2dqSURjMFdqc1NyWTFkSDdaN2dLMVBhd2dFZnd5NkVyNUlJMF82a19iclJUZVJRS0RR?oc=5"
           ]
         }
       ]
