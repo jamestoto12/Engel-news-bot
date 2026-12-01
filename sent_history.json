@@ -954,7 +954,15 @@
     "e66efdf401086b0bbb34856adc4dea3d",
     "384c7867894025b9556af30b42cc8dca",
     "344fee8e42ecf068f15e4595153474ff",
-    "44b44169d5396a04170d6c24156960b3"
+    "44b44169d5396a04170d6c24156960b3",
+    "418a58aa95a6ec17d3cab4941b3b1e10",
+    "3c2a428f255944eeb41bc54d20e62a6e",
+    "5126811c9e4fdfa689838280e07ab695",
+    "0002a80aa0ec5e649e940e34f88d0e39",
+    "ffb87b28a28ff31f7786a9c5a5cb95d9",
+    "5c083eab0f8938350becc9e61a660008",
+    "d053901caa5d0d29cba5f670d7913b28",
+    "7e92e7dd7e66d0cde52b4b0327c5a6f5"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1224,51 +1232,15 @@
     "영주시, 공공형 외국인 계절근로 사업 성공적 마무리...영농철 일손 돕기 기여",
     "\"계절근로자 인신매매까지 낳는 브로커 개입, 언제 근절하나\"",
     "‘농촌 인력난’ 해소…강진 외국인 근로자 ‘활약 빛나다’",
-    "삼우선박㈜, 외국인 선원 대상 해상안전교육 실시"
+    "삼우선박㈜, 외국인 선원 대상 해상안전교육 실시",
+    "[고창소식]군, 외국인계절근로자 기숙사 건립 공모 선정 등",
+    "[익산시] 농촌, 외국인 계절근로자 556명이 채웠다",
+    "벼랑 끝 내몰린 '농어촌 계절노동자' 제도 개편 시급",
+    "괴산군, 라오스와 외국인 계절근로자 업무협약 갱신, 농촌 인력 수급 안정 기반 강화"
   ],
   "updated": "2026-12-01",
-  "last_run_kst": "2026-12-01 07:00",
+  "last_run_kst": "2026-12-01 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1644
-      ],
-      "sent_at": "2026-11-22 07:00",
-      "items": [
-        {
-          "title": "캄보디아와 계절근로자 등 협력 확대 추진",
-          "source": "뉴스파이어",
-          "date": "11.22",
-          "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xa0tMSHEtVGR2TVluMnppNm1XUnN6Tmc1MzVON0gzNEM2WG1aQUQyVjBDR1hNcEUySDBXSGM4dEQxU29mc2FYU0Y4REpDcy1Cai02THFRNTVOdVZlSkRncm44SnZQbUVfNmRYTUhnSQ?oc=5"
-          ]
-        },
-        {
-          "title": "베트남 노동자들을 한국으로 계절 노동에 파견하는 프로그램이 조속히 재개되어야 합니다.",
-          "source": "Vietnam.vn",
-          "date": "11.21",
-          "links": [
-            "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUJaMzRaOWRPSEFqM1l5NTFYSVU4LVliZ3hyalA5ak83ejJKYXl0cm1BNkY3SUlHTmFqM0ZneC04b2xSQWV0Z29ES04ydWZNdXV2aGZaS1RNVUF0Rk0wRjF3Q2RmQVdhanY3LUswWnlVV1VITFhzUnJGSThId2NscUVyclBtczktdVBUOG8wZmdUOWU2cGg1MGJoNmNTM1NQbGRCakotaEJPYzla?oc=5"
-          ]
-        },
-        {
-          "title": "2026년 E-9 비자 마지막 접수, 교육 이수 사업장이 배정 경쟁에서 앞선다",
-          "source": "패트론타임스",
-          "date": "11.21",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wSndvVDNWdEtVR1h2Yjl6U2ZhQVVDajVlTzVCYWJGcUcyY09ZMnJ1STRCN1NOMnFpdFNhVGVqMm1tUDZTOTVXMzJNTWlCVXJZbWhj?oc=5"
-          ]
-        },
-        {
-          "title": "청도군 공공형 계절근로자 첫 시행, 농가 인건비 2억 원 절감·28명 전원 무사 귀국",
-          "source": "뉴스N연합",
-          "date": "11.20",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXQzJfUG56RGxDaTVTYWdiYkwxcFJ5MTlTcWRLSGJ5Q0trQlFJV0t4eDNvR00tMjRCb1lEWXJveERhSUVtaFZxU29WX05keVE?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1645
@@ -2957,6 +2929,50 @@
           "date": "11.30",
           "links": [
             "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iekdmTllJc1R5bGY5UXRENWJCLWhzbHZfOVlONG5aNGp1YVp1cWlNWHZzN3VoVHlEQU1CTEd1c1VHZ2pJRGMwV2pzU3JZMWRIN1o3Z0sxUGF3Z0Vmd3k2RXI1SUkwXzZrX2JyUlRlUlFLRFHSAXNBVV95cUxNYnpHZk5ZSXNUeWxmOVF0RDViQi1oc2x2XzlZTjRuWjRqdWFadXFpTVh2czd1aFR5REFNQkxHdXNVR2dqSURjMFdqc1NyWTFkSDdaN2dLMVBhd2dFZnd5NkVyNUlJMF82a19iclJUZVJRS0RR?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1676
+      ],
+      "sent_at": "2026-12-01 11:30",
+      "items": [
+        {
+          "title": "[고창소식]군, 외국인계절근로자 기숙사 건립 공모 선정 등",
+          "source": "뉴시스",
+          "date": "12.01",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014355578?sid=102",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UZjZXOWxKcVkxbm1tdWFzVTJWQnNJYjctMUVGOFEzVDA0WDF3TVl0ZzQyWjVqZkp4Vjl0Wmw0X2txVHpRMl9aQ0VINUhVRFlBM2R0eDc3blBzVDNKLWt1cdIBeEFVX3lxTE5LWldjcklaajJiRmRONnBRcGtzS3BVcm5KRjgzaGx5R2s1ZWNjTElqaXd2XzZFdnJEUGhhTGgwcndGUk9tSDNoWFZqc1l2WkYzR09vR1dvV0s1VDhOVG50NTBnS1UzNFYtZC1LWjRsOW50TGVVNTVQUQ?oc=5",
+            "http://www.breaknews.com/1255498",
+            "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GSGhvUWoyMkZjZFpKUXBUMzdTNU95YklpZDdweFZFOS1BZzVEMEF0NnU3U0NTN0Vlbk40MHhoMlhvRExwaXpn?oc=5"
+          ]
+        },
+        {
+          "title": "[익산시] 농촌, 외국인 계절근로자 556명이 채웠다",
+          "source": "투데이안",
+          "date": "12.01",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56VlV3WWphTUpXYUJ4d3lUcmtFeFBkVW9oRUN3d2hidXpJZlJ1dkR3amkwSmdPbmsxVW5BSTlTVWh4ZFBYZ2RFSjRJMWNuVXVZUTNNQU1Jb3JXdTN0bU9ndHpGWWxRZ05Q?oc=5"
+          ]
+        },
+        {
+          "title": "벼랑 끝 내몰린 '농어촌 계절노동자' 제도 개편 시급",
+          "source": "amnews.co.kr",
+          "date": "12.01",
+          "links": [
+            "http://www.amnews.co.kr/news/articleView.html?idxno=75912",
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kTThpUTA0NkUzNFI4N203UE9EQ1VZRFVIX3dKbGxZeE9MWjVtNktmTWF4WGZnZlVmMlpLekxla3RlNGh3ZFFZRW9iS3BoYkthc050YlNfa01lRjJaUmFtX3JBWjJUQkZn?oc=5"
+          ]
+        },
+        {
+          "title": "괴산군, 라오스와 외국인 계절근로자 업무협약 갱신, 농촌 인력 수급 안정 기반 강화",
+          "source": "대전일보",
+          "date": "12.01",
+          "links": [
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MYzZmY3NYb1NJSVFjVFkyaV8xczNoVDBzMTRLTWNrcFo5Q1I5dHVHVkVxOW9vUkk5VkhEWmZJbDc1LUZac2cxUTA2TEhsQ1VGLXo1eF9WMzM3dmRKZmtYQUxrMmpxM003Z0pPdHdEZ9IBc0FVX3lxTE4wUlZXbUlkSV9odFdPaXh5cTJ1eXBrY2xtMm5GUGdlRmZBd1BfLUtQT1FGaXBqaFF0cWc5cXBhN3lMS2twdHpoRFZuVG1OLVF1M29sUGQwbXZUV0JveVpoa0ViTTEzZTJ2dkpHREpfYmh4R3M?oc=5"
           ]
         }
       ]
