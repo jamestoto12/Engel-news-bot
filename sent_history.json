@@ -1023,7 +1023,11 @@
     "1109d9a4953f544a094ce035a76db73c",
     "855022b07919d94993ef13c742019322",
     "38b05db0f8aa252feed8a9fd49dba577",
-    "d00d630906d9b417c99f0e2ad9ad92cc"
+    "d00d630906d9b417c99f0e2ad9ad92cc",
+    "310a9a7de857d7cb15276bb6df436580",
+    "618f60253d9de54156af6db986be748b",
+    "4172c1f5066b3ea2647de74e4fff56db",
+    "39fcb466b364b935fb52fa4eb3af87ec"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1323,96 +1327,15 @@
     "외국인 선원 노조의견제 유지 번복 논란",
     "한국의 계절 노동자들은 월 4500만~6000만 VND를 번다 | 인테리어와 사회",
     "[기자수첩] 외국인 계절근로자, 데려오는 것만이 능사는 아니다",
-    "남원서 인월파출소, 외국인 계절근로자 범죄예방 홍보"
+    "남원서 인월파출소, 외국인 계절근로자 범죄예방 홍보",
+    "\"한국인들 더 많이 오세요\"…중국이 2년 더 비자 면제한 이유 [차이나 워...",
+    "[뉴스팜리포트] 계절근로자 12만명 시대…인력만 늘리고 책임은 떠넘긴...",
+    "[속보] 11월 소비자물가 상승률 2.7%…넉달째 하락",
+    "까마우에서는 계절 노동이 집을 짓고 사업 자본을 마련하는 데 도움이 되는 수단이 되었습니다."
   ],
   "updated": "2026-12-02",
-  "last_run_kst": "2026-12-02 07:00",
+  "last_run_kst": "2026-12-02 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1647
-      ],
-      "sent_at": "2026-11-22 18:00",
-      "items": [
-        {
-          "title": "충남도, 캄보디아와 계절근로자 도입 협력 논의…방문단 파견",
-          "source": "gukjenews.com",
-          "date": "11.22",
-          "links": [
-            "https://www.gukjenews.com/news/articleView.html?idxno=3759572",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZVEZZb0RrSVB1ZFlLMmw5WHdENEJrUEZYZW1RTDNlSWdCSnV2c1VTUTFjaU1TNE9sMGJsUERfNzRaT19yenFzQy03RXhlMi1LNGRNOEhNSHI5ZU5HVDZLazhydmV4R19qaGFQTXJ3?oc=5"
-          ]
-        },
-        {
-          "title": "전남농협, 계절근로자 안전한 근로환경 조성 노력",
-          "source": "jndn.com",
-          "date": "11.22",
-          "links": [
-            "http://www.jndn.com/article.php?aid=1795335298443471098",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1TTZram9TY3J4NE5tc05hSFU3Q3JMRHY0Wi1HWXRTM1pWWVhXSThXczNjWlhsTWxtLUQ5cHZpdHBzb0VMck5SM2RfZW1MWFNIdEpHTGE4T0pQeGZnWERMbA?oc=5"
-          ]
-        },
-        {
-          "title": "박수현 충남지사 특임 방문단, 캄보디아 계절근로자 도입 협의…농촌 인력난 해소 속도",
-          "source": "뉴스홈(newshome)",
-          "date": "11.22",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zYUhKakcxNVVKYjRQTW1YdDlVMzB6Vk4xZDM3RWxQb2s5Rmg0R0JhR2lyLVpxOTY5WVliY09JR1dGbmNRZDVQclpKMFkyM1dWamxUTzdiX0F3LXQ0dWR0THNZdExocEFURTBOWUNB?oc=5"
-          ]
-        },
-        {
-          "title": "영광중앙교회, 외국인 계절근로자 초청 행사 개최",
-          "source": "jnilbo.com",
-          "date": "11.22",
-          "links": [
-            "https://www.jnilbo.com/news/articleView.html?idxno=90000085331",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE55RHJ4MVNHVVR0VmlqUU4ySDBuVkk3LUx1Tjh5ZHAzbmpLVFo3S3BacUtTZ0RrMkxmMDNOa2VFVHppM3A5djdVeHdrQ2JiZmxPVDVkNWV6ZUdIdFd6b2ZYdjNyc1doQkxNUWQ1dWlvYw?oc=5"
-          ]
-        },
-        {
-          "title": "청도군, 공공형 계절근로자 사업 첫 시행 '실효성' 입증",
-          "source": "dkilbo.com",
-          "date": "11.22",
-          "links": [
-            "https://www.dkilbo.com/news/articleView.html?idxno=561571"
-          ]
-        },
-        {
-          "title": "충남도, 농촌 인력난 해소 '캄보디아 계절근로자' 확보 나서",
-          "source": "asiatoday.co.kr",
-          "date": "11.22",
-          "links": [
-            "https://www.asiatoday.co.kr/kn/view.php?key=20261122010008231",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNNUVkaFFDYzdMZHpuTjZpdUFNLWZHWEl5N1RFeEd2a0U5VUN0cW1heUtpRFRZV24xeGV6QndCWHBvZGtXTmZrNDF6ZEtIT1VtNUhueGsxejJCRXl4TC1LaldhMXQ5X0lzWHZCZXpB?oc=5"
-          ]
-        },
-        {
-          "title": "농촌 일손 부족에… 충남도, 캄보디아서 계절근로자 도입 협력 나섰다",
-          "source": "shinailbo.co.kr",
-          "date": "11.22",
-          "links": [
-            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5086198",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ESUpHOFRDZzdza2VZa1RBWE5tTHE5M1NScUFPNW9CSkNVMGEzcldnRHJBSzBsdUh4Z0Qzb1BmRWlHa3JtcElubU5DdWxKSUdrVTd6aVZfOUU4U3VVOTc5R096OTZXOU40ejZpRVVVeWw?oc=5"
-          ]
-        },
-        {
-          "title": "충남도, 캄보디아와 계절근로자 협력 확대…농촌 인력난 해소 모색",
-          "source": "메가충청뉴스",
-          "date": "11.22",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lSWNNTmNPRWtKWVlxcU43TTlkM3RrN3R3VFlLRy1DaVh4azYwZmNZWFh1Sks5N3RVeExZd2VCREN5cWs3WnctMHEwYk40N3FhZm9sYmJkQkVJLTRrV3ZyMXRwcmxOdE9SaVBrZg?oc=5"
-          ]
-        },
-        {
-          "title": "공공형 계절근로 확대…농촌 인력난 ‘단비’",
-          "source": "농민신문",
-          "date": "11.20",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IOWxVQi1qRTEydVZXeWtIMTRxN3gwemZaNXdnZkdDUnJESGlMQ0gtaDF4YWdubGRGYW5nUjNadm9pLUczUGVlQnZ3emhLSEgwaDNkZjlYSkkyZw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1648
@@ -3247,6 +3170,46 @@
           "date": "12.01",
           "links": [
             "https://sjbnews.com/news/news.php?number=894170"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1679
+      ],
+      "sent_at": "2026-12-02 11:30",
+      "items": [
+        {
+          "title": "\"한국인들 더 많이 오세요\"…중국이 2년 더 비자 면제한 이유 [차이나 워...",
+          "source": "한국경제",
+          "date": "12.02",
+          "links": [
+            "https://n.news.naver.com/mnews/article/015/0005360882?sid=101"
+          ]
+        },
+        {
+          "title": "[뉴스팜리포트] 계절근로자 12만명 시대…인력만 늘리고 책임은 떠넘긴...",
+          "source": "newsfarm.co.kr",
+          "date": "12.02",
+          "links": [
+            "http://www.newsfarm.co.kr/news/articleView.html?idxno=103182"
+          ]
+        },
+        {
+          "title": "[속보] 11월 소비자물가 상승률 2.7%…넉달째 하락",
+          "source": "한겨레",
+          "date": "12.02",
+          "links": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE1RVlNtekk1UkE3N3lSN2FnMDZqMjhHVlZwcUJQZkNjLWFzaEF5TjBra2FWemFoSFl5U1FZbDJBS0hQY0pnUlNqUmRFS2NDYmtDS0FzUEpxUHlhVDUtWW81UFRxSXB6bmE4ZE92LWt5ZWRKdw?oc=5"
+          ]
+        },
+        {
+          "title": "까마우에서는 계절 노동이 집을 짓고 사업 자본을 마련하는 데 도움이 되는 수단이 되었습니다.",
+          "source": "Vietnam.vn",
+          "date": "12.02",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGVHYnQweHV5c3YxWkFRTWlqUFhOVEpmSTRoWk90c0xpREIzdzVCU2JYM1dlS0dsOVE0cldMbnEzRmtZb2RQY1BBQ0M5THBiZ0ctTHJMazB3QVRxMXdMcXp1bm5EQklPb0hTd3R1Z1JaQjNyZUdWdEFabEdRMkRrT0ZkWEJEYm80VklvTFk5SkUxMEo4NTdSVU5wSm1SSjNkeTZleXFZM2M?oc=5"
           ]
         }
       ]
