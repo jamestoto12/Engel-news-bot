@@ -1035,7 +1035,13 @@
     "bc7fc1d43caf0e0d48f8bcb5a220adc0",
     "b06465f764db11fba745fd80115bf908",
     "c570ae82904adf5b55749468e4334dc0",
-    "e187f9fb241a17090f4b78d43f9abd7b"
+    "e187f9fb241a17090f4b78d43f9abd7b",
+    "ef89d84ff3160b940ba28085f6cf032b",
+    "761c94aaa1caa9386f96c8c753258e66",
+    "6f42928efd8f93683c6d6eacdf7179df",
+    "fe52c68cd73c91c819091c8bc49d9bf9",
+    "a2bb48729c3bf6b686da42da1051dc53",
+    "5c8992646c4053bc304dc3a10c5eaca2"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1344,158 +1350,15 @@
     "논산시, 외국인 계절근로자 결핵 조기검진...감염병 예방 강화",
     "트럼프 '강경 이민 정책' 탓에... 美 인구 건국 이후 첫 감소 전망",
     "한국생활개선회 경주시연합회, 외국인 계절근로자에 방한 의류 200여 점...",
-    "외국인 선원 관리, 새해부턴 정부가 직접 맡는다"
+    "외국인 선원 관리, 새해부턴 정부가 직접 맡는다",
+    "성주군, 라오스 계절근로자 전세기로 입국",
+    "\"환전부터 외국인 근로자 월급도 테더로…원화 스테이블코인 도입 시급...",
+    "괴산군, 계절근로자 '현지 맞춤 육성' 시동",
+    "용접 작업 하던 외국인 노동자 감전…병원 이송"
   ],
   "updated": "2026-12-03",
-  "last_run_kst": "2026-12-03 11:30",
+  "last_run_kst": "2026-12-03 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1650
-      ],
-      "sent_at": "2026-11-23 18:00",
-      "items": [
-        {
-          "title": "“외국인 선원도 함께 땀 흘리는 동료” 경남 선원단체 인권·노동환경...",
-          "source": "busan.com",
-          "date": "11.23",
-          "links": [
-            "https://n.news.naver.com/mnews/article/082/0001408525?sid=102",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEMmN3MDdUeTZsZDRnTGxNWDFpWnQxVEtnbFB1MVdJWENXQU41WWN6S1FMa2g1cXYwVmpXdjd1dFpjZ1ZrMHBiNi1yc3ZKUzhVNEFFa21PYzJCXzM4aVZXTHRMRTNGa2VJd2FsWngzOTYtSDNLREtB?oc=5"
-          ]
-        },
-        {
-          "title": "영주시, 필리핀서 내년 농번기 계절근로자 확보 나서",
-          "source": "kyongbuk.co.kr",
-          "date": "11.23",
-          "links": [
-            "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091748",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sRmlDWFJQdEo0QlNzYVlPYU96YkJ3RGhmemU4Tmh2TUZQRmJfYWF1UUpFSDY0U1pwRU9fdy1OaUdzN19qUVFqLWd3Zkdza3pyZW1ua1Q5bG5JWktXVmVKSUFPSEdaWnlkSVNPRFgzZw?oc=5",
-            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sS0JFbGoySmVmUkF2dExicGlUMmlDTUJkeXFGcGlITmlsQTdOWTNzLVYxcnFJMldUSjltV3QwblNkbU52TzRJa2JIY0FoTVc4Njk3dTJhM3c?oc=5"
-          ]
-        },
-        {
-          "title": "베트남 계절근로자 올 들어서만 9200여명 한국행…이미 작년 한해 규모...",
-          "source": "파이낸셜뉴스",
-          "date": "11.23",
-          "links": [
-            "https://n.news.naver.com/mnews/article/014/0005608419?sid=104",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkU0tDTTR3NkxyMXozMHNlWks3WnhkOVBxWXFWbW9xTHV4dEpra3ZjQnVKN3poRjhudmJZM2R6eDhESUtmZU5MMW8yZWd6eW8xbnZ3SEQ4UWRpdw?oc=5"
-          ]
-        },
-        {
-          "title": "정대원 진주시의원, 외국인 계절근로자 수급 다변화 촉구",
-          "source": "경남미디어",
-          "date": "11.23",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aaXYtdmpYeGEwTnd1S2FCeFVodExGNUhfTWJRUnVLNjZmaktRMm5KdDZnYlZLR2NkX1BxcFZHal82WlVVZDVFZjJYdzJjSE8wZFVKbC1qU25oUmc4cFc1QUVEOUdoQ2VKaWNZ?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wWDZVWllpZzNsVTkyb1I3Q09oX19UbUVTMUFxZkxnTFpreWdURm5pMVRiUEZxSGhRRkdIZHl6VHlpOWtDSHlZX0tzUnVmMnI5QTg5YTA0Wk5zNElJUndDSDllbHp5VFdXTFHSAW5BVV95cUxNd25KZVRLV2dLdGplSzQwQXFOZFgzbEZZZ3QteXc2TUVad3QwalBhakJxV1k5eWxUUV83V2JOZllqYURFalZfSnFfaTZmQm5qVmp5WklSbllVWUw4c3hNczY3WGNFM3d3TGlYZkU2UQ?oc=5",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE1laTVpTmUtRG5QcjNDWFpDY3hZdVNCeGN2ajIwbUFIZ0xOeF9ISkhuU1F1YXlrMkdNb2o2cGRfakxXOUpzdzV4akxlSG1pRV9qbW5veDFqaFoxbFhWZmhiczJLMjV4RXFHcGQ3bUZMTkZnZw?oc=5"
-          ]
-        },
-        {
-          "title": "[JOB현장에선] 외국인력 배정에 ‘인권교육 가점’…사업장 변화로 이어...",
-          "source": "news2day.co.kr",
-          "date": "11.23",
-          "links": [
-            "https://www.news2day.co.kr/article/20261123500093",
-            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LREFKR2NIdkc2THk0eWg3dHU4eGNtZGo4WTZ0Z1hhYjJXM0ZfdjFyRVU4a0hlYnRpT090QXRPUGh2VV9YOGE3bmttelBKb2ZvVFhWWGF1TExDNVVIeVE?oc=5"
-          ]
-        },
-        {
-          "title": "한국의 계절 노동: 베트남 노동자들의 삶의 질 향상을 위한 더 많은 기회 제공.",
-          "source": "Vietnam.vn",
-          "date": "11.23",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjB2X0RpRTdwZGI4QW9BeUpBX3lpVmFXSm5kb2xTcG5vS2VrRGpCYlIyMzBacktlZC1YVEZVaXd0NUUxZlA3WVpSTEo3bW53VWU5WGxIcWVkOTY2SjFXeUlqZG9CSHkxUXp3S1RRZmNNbmtpcEtpdU9XMXhLREwxS2FsZGFwSjBtczFvY3FoMnpTa18xNVEtQUplNUdGVnFBeE12bTBrcks?oc=5",
-            "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTW0yT0x2R05mMGlXVndJdEFsVjBXUERpRXJYdFVzNGFUNmZJZHFzV3QydVdMNm5qMG5rdnhoVjZ0dERsTFRPWk5ISUJuakNtenQ5TnVoS2p5dTB5V3RBZzh5bzNBSG1nXzNmQS1JdE9HS24zSmx2TjFTemlndVE4QWdZYVFtOWJUbFp6TGVPaGl6ZXc?oc=5"
-          ]
-        },
-        {
-          "title": "독일 농업 계절근로자 최저임금 면제 폐지 논의, 한국 농촌 인력시장에 던지는 질문",
-          "source": "한국공공정책신문",
-          "date": "11.23",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1oMXhtV29vVU94U1dPVVFwVHRjQlIwVW5FX2s0cWtJY2JLVjZIZXBFeGFWSzBxb09RVUZJTTQxeWZWX2M?oc=5",
-            "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oYzVwb3pvQ3pHamlCMWJ3NHdTUFp0bVJtVUVyY1FPNHRzUFZuT0J5dlVzdTF0M2lCMGhFZ1BRRXdldzA2VlRVNThR?oc=5"
-          ]
-        },
-        {
-          "title": "농촌은 일손 부족에 신음하는데···진주시 계절근로자 정책 전환 시급",
-          "source": "펜앤마이크",
-          "date": "11.23",
-          "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SWWhiVGtLcDhWdV9JbGxiMmtZdFdrcTBXVVJqTGxpTFRkQUF1THZlc2ViWDVRdFF2Q2FqeEh6QjRQUnpickhvUGxaWGc1Um1rLUNZdGIwR2p0R3FQX1lPME96UGtKOEFLbFNzZGdiMNIBb0FVX3lxTE5SWWhiVGtLcDhWdV9JbGxiMmtZdFdrcTBXVVJqTGxpTFRkQUF1THZlc2ViWDVRdFF2Q2FqeEh6QjRQUnpickhvUGxaWGc1Um1rLUNZdGIwR2p0R3FQX1lPME96UGtKOEFLbFNzZGdiMA?oc=5"
-          ]
-        },
-        {
-          "title": "통영 찾은 인도네시아 대사관 방문단… 외국인 선원 권익 증진 협력 약...",
-          "source": "newsgn.com",
-          "date": "11.23",
-          "links": [
-            "https://www.newsgn.com/news/articleView.html?idxno=587381"
-          ]
-        },
-        {
-          "title": "거창군, 외국인 근로자 지원 정책 상생 모델로 전국이 주목",
-          "source": "pk.newdaily.co.kr",
-          "date": "11.23",
-          "links": [
-            "https://pk.newdaily.co.kr/site/data/html/2026/11/23/2026112350207.html"
-          ]
-        },
-        {
-          "title": "'공구리' 통역하는 AI…외국인 근로자도 척척 알아듣는다",
-          "source": "zdnet.co.kr",
-          "date": "11.23",
-          "links": [
-            "https://n.news.naver.com/mnews/article/092/0002446478?sid=105"
-          ]
-        },
-        {
-          "title": "[영주 소식] 필리핀서 계절근로자 지원자 480명 면접 실시",
-          "source": "sidae.com",
-          "date": "11.23",
-          "links": [
-            "https://n.news.naver.com/mnews/article/417/0001165279?sid=102"
-          ]
-        },
-        {
-          "title": "김광규·서울검사정비組, 車 판금·도장 외국인력 첫 입국 서울의 종합·소형정비 조합원 업체 현장에 투입",
-          "source": "오토투데이",
-          "date": "11.23",
-          "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Vc2NsRnBmM01ha29IWUJROHNvTEhvYVl3ejJHWXpGZVV4T19QUllINFRYR25YVUg5S0dRdXhYcmQ3cFVWZThaUDNXc3BHeUJ5cFR3bl96XzNVZWhxak1DU24yOFcwNUJVcnNHY3k5OA?oc=5"
-          ]
-        },
-        {
-          "title": "영주시 필리핀 로살레스시 방문, 외국인 계절근로자 신규 선발 면접",
-          "source": "kbmaeil.com",
-          "date": "11.23",
-          "links": [
-            "https://www.kbmaeil.com/article/20261123500246",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wa1FfTVNPWlY0TFhSeF9qNVlXbV9VQkhnbzNXc2hELU9Cb01RTjRjWndXYnoycVFtSkNzckhTLUlNWXBYVzZGX2Z6am1lNlcyZE9EcEFmb2U3dw?oc=5"
-          ]
-        },
-        {
-          "title": "김민수 충남도지사 비서실장 , 캄보디아와 '계절근로자 도입' 협력 급파",
-          "source": "bzeronews.com",
-          "date": "11.23",
-          "links": [
-            "https://www.bzeronews.com/news/articleView.html?idxno=825692",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTFBENmp5NWFxYmVNeG9kaVRRN1E2R1E3Z0xaNzZBblI0YzNOZHV5TGx0UXpqQlBENVdnZ1NBQ0NMZUhndTFOaHZaRWd6Q29CYkFlYlB3Z3VMbVQ2VXM4R1BxNks2SW1NOVFwbldXeg?oc=5"
-          ]
-        },
-        {
-          "title": "충남도, 라오스 이어 캄보디아로…농촌 계절근로자 확보 속도전",
-          "source": "뉴스피릿",
-          "date": "11.23",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kWmo3NWhYZ0dXc21sZWRnQ0d1TUFpNDdpWFBKai1IdzFCaTZya2QwZjlrUUtLeTFoRnc4UVEzSGlHQ3JGNV9kdXBlWWN4NUhnTzNraTVEQUpfMnBSa2ZCaE1WU3BjbU9rLWN3?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1651
@@ -3116,6 +2979,48 @@
           "links": [
             "https://n.news.naver.com/mnews/article/082/0001410123?sid=101",
             "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtMlV3VW9TNTZTWXBlMlN0bS1CbmpwY3p0WU45WEw1NXdDcUpadW43YzhsQm04aGU3cU1BR2U0eFhKR2luck9ud1owRk5IQjdyemc3U2RVazRFZWt5cmtObmNmZXdxd1JGX0FoSnFRZlZjNUxB?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1682
+      ],
+      "sent_at": "2026-12-03 18:00",
+      "items": [
+        {
+          "title": "성주군, 라오스 계절근로자 전세기로 입국",
+          "source": "tk.newdaily.co.kr",
+          "date": "12.03",
+          "links": [
+            "https://tk.newdaily.co.kr/site/data/html/2026/12/03/2026120350321.html",
+            "https://daily.hankooki.com/news/articleView.html?idxno=1431858"
+          ]
+        },
+        {
+          "title": "\"환전부터 외국인 근로자 월급도 테더로…원화 스테이블코인 도입 시급...",
+          "source": "news1.kr",
+          "date": "12.03",
+          "links": [
+            "https://n.news.naver.com/mnews/article/421/0009325425?sid=101"
+          ]
+        },
+        {
+          "title": "괴산군, 계절근로자 '현지 맞춤 육성' 시동",
+          "source": "ccdn.co.kr",
+          "date": "12.03",
+          "links": [
+            "https://www.ccdn.co.kr/news/articleView.html?idxno=1115334"
+          ]
+        },
+        {
+          "title": "용접 작업 하던 외국인 노동자 감전…병원 이송",
+          "source": "뉴시스",
+          "date": "12.03",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014361464?sid=102",
+            "https://news.google.com/rss/articles/CBMieEFVX3lxTE5naDZxSXMzM2NDY2stLThiaGFtbW5NeGlBT3FqUGdMa2U0RUpiakg4cHdDRlFyZWJyclNpN1NzTHpfZHRqQlJ1ME5CZVRYeFFCeXdReVJ6aEp0M2VqRDd1T1p1bmw1R1FlQlFRbW1NMXZhSzZ6TzNwNdIBeEFVX3lxTE5naDZxSXMzM2NDY2stLThiaGFtbW5NeGlBT3FqUGdMa2U0RUpiakg4cHdDRlFyZWJyclNpN1NzTHpfZHRqQlJ1ME5CZVRYeFFCeXdReVJ6aEp0M2VqRDd1T1p1bmw1R1FlQlFRbW1NMXZhSzZ6TzNwNQ?oc=5"
           ]
         }
       ]
