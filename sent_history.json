@@ -1112,7 +1112,9 @@
     "df5f56a85388bf61c2d57b00ec5797ee",
     "9b0e28716c9b199702ac8367eb2154d4",
     "d267c1a82056f24c66f29519270f8050",
-    "b6c97403c9556d105d70e87aef83029e"
+    "b6c97403c9556d105d70e87aef83029e",
+    "a097061cbfa38307c28aea88de3595bf",
+    "bf0f266fe0f28af3cb323d64952dde78"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1456,44 +1458,13 @@
     "中企 95% \"내년 외국인력, 올해 이상 필요\"…적정 체류 기간은 6.3년",
     "경영계 \"내년 외국인력 쿼터, 올해 수준 이상 필요\"",
     "중소기업 95% “내년 외국인력, 올해보다 줄이면 안 돼”",
-    "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승"
+    "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승",
+    "\"외국인력 도입 올해 이상 원해\"…중기 94.5% '적정 체류 6.3년'",
+    "1시간 멈추지 않은 코피…군산해양경찰서, 외국인 선원 긴급 이송"
   ],
-  "updated": "2026-12-04",
-  "last_run_kst": "2026-12-04 18:00",
+  "updated": "2026-12-05",
+  "last_run_kst": "2026-12-05 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1654
-      ],
-      "sent_at": "2026-11-25 07:01",
-      "items": [
-        {
-          "title": "고흥군, 의류 나눔으로 외국인 근로자 겨울나기 지원",
-          "source": "jnilbo.com",
-          "date": "11.25",
-          "links": [
-            "https://www.jnilbo.com/news/articleView.html?idxno=90000086040",
-            "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85ekRaQ0YzbW03bU91b3NGSGZIYkxpWEc3Vml4SDBaRDYxSWlqdE9mR3FSbTVsb0RQVldxdk0xRnVhTzhyN2lxakpXSQ?oc=5"
-          ]
-        },
-        {
-          "title": "성주 첫 외국인 근로자 숙소···건물주 민원 무마용?",
-          "source": "dgmbc.com",
-          "date": "11.24",
-          "links": [
-            "https://n.news.naver.com/mnews/article/657/0000057814?sid=102"
-          ]
-        },
-        {
-          "title": "전북자치도, 계절근로자 인권·한파 안전 점검…군산항 활성화 추진",
-          "source": "newsmaker.or.kr",
-          "date": "11.24",
-          "links": [
-            "http://www.newsmaker.or.kr/news/articleView.html?idxno=186363"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1655
@@ -3242,6 +3213,30 @@
           "date": "12.04",
           "links": [
             "https://www.thebigdata.co.kr/view.php?ud=202612041118247899df3c2a17b7_23"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1686
+      ],
+      "sent_at": "2026-12-05 07:00",
+      "items": [
+        {
+          "title": "\"외국인력 도입 올해 이상 원해\"…중기 94.5% '적정 체류 6.3년'",
+          "source": "jeonmin.co.kr",
+          "date": "12.05",
+          "links": [
+            "http://www.jeonmin.co.kr/news/articleView.html?idxno=451718"
+          ]
+        },
+        {
+          "title": "1시간 멈추지 않은 코피…군산해양경찰서, 외국인 선원 긴급 이송",
+          "source": "타파인",
+          "date": "12.04",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BV1pYVXRNUWtLYkpwSVpVQnZMenJheG1NRENucnY4bmxLV0RfVXRwc0tjdVU0X3FsazlxalBKX3hwYTJPbXRpbDZXdTY2U3BHdUROdTcyOUM?oc=5"
           ]
         }
       ]
