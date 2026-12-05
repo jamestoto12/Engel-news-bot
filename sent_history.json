@@ -1114,7 +1114,12 @@
     "d267c1a82056f24c66f29519270f8050",
     "b6c97403c9556d105d70e87aef83029e",
     "a097061cbfa38307c28aea88de3595bf",
-    "bf0f266fe0f28af3cb323d64952dde78"
+    "bf0f266fe0f28af3cb323d64952dde78",
+    "8f4a2b29bdd02c0abad5ea1f55420973",
+    "45a18c245a6ff69c286f3ea1e7ffde0e",
+    "58fb3399cc4201bf3dfabbfea85d65a1",
+    "4ab1bc550fee5a851d5c3ec405f567a5",
+    "883412118f6f2d568319ba6600a10ea7"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1460,95 +1465,14 @@
     "중소기업 95% “내년 외국인력, 올해보다 줄이면 안 돼”",
     "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승",
     "\"외국인력 도입 올해 이상 원해\"…중기 94.5% '적정 체류 6.3년'",
-    "1시간 멈추지 않은 코피…군산해양경찰서, 외국인 선원 긴급 이송"
+    "1시간 멈추지 않은 코피…군산해양경찰서, 외국인 선원 긴급 이송",
+    "외국인 근로자 모집 브로커 인권침해 대응…법무부 관계기관 협의체 첫...",
+    "남외항서 급유 작업 외국인 선원 '다리 부상'…해경 이송",
+    "부산해경, 남외항 선박서 다리 다친 외국인 선원 긴급 이송"
   ],
   "updated": "2026-12-05",
-  "last_run_kst": "2026-12-05 11:30",
+  "last_run_kst": "2026-12-05 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1655
-      ],
-      "sent_at": "2026-11-25 11:30",
-      "items": [
-        {
-          "title": "서귀포 중문농협, 베트남 계절근로자 30명 입국…농촌 인력난 해소 본격...",
-          "source": "nongmin.com",
-          "date": "11.25",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000109269?sid=102"
-          ]
-        },
-        {
-          "title": "영월군 “외국인 계절 근로자 결혼이민자 가족 초청”···2촌 이내 친척...",
-          "source": "경향신문",
-          "date": "11.25",
-          "links": [
-            "https://n.news.naver.com/mnews/article/032/0003484917?sid=102"
-          ]
-        },
-        {
-          "title": "제주서 심정지 외국인 선원, 동료 CPR로 19분 만에 호흡 회복",
-          "source": "연합뉴스",
-          "date": "11.25",
-          "links": [
-            "https://n.news.naver.com/mnews/article/001/0016462366?sid=102"
-          ]
-        },
-        {
-          "title": "사천 '외국인 계절근로자' 3년새 6배↑…\"조기적응 교육\"",
-          "source": "뉴시스",
-          "date": "11.25",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014343862?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dGozZG95bThPQkdOTnF5WXlxT3RrVjU3Qi1jOU9EN2RBb0Z5R0VEWkVUMllOLUw1TW5oNzdIX3hTeWJGcnlCa1VGX3BVMXZ5MkI3dXlpamRheFhWdGZvYdIBeEFVX3lxTE5KT3Ywd2RRYk5aZUhrVWUzcEdzSmx3V2psRnFWZ0c0OGxYVWU2dnBJdExpYk9QSU14eUdEOVhXWnpCcW1oeXJJNGVqRDdoemRqM2FQOFMtcWZmclg4TndoM1hic0cybWw5MWtwLURnNFMwbGZULTRYcQ?oc=5"
-          ]
-        },
-        {
-          "title": "제주시 한림항서 외국인 선원 작업 중 심정지…병원 이송",
-          "source": "news1.kr",
-          "date": "11.25",
-          "links": [
-            "https://n.news.naver.com/mnews/article/421/0009308805?sid=102",
-            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HSVNwRzNla25ZazBWQTctQWZhRTR5OTlvNk1WNHpaYk1qZjhVNEtBQlhXSzZ6Rk9CQjJVVXpDbVpRTjllclQ2XzFiNUVURnUw?oc=5",
-            "https://www.headlinejeju.co.kr/news/articleView.html?idxno=602691"
-          ]
-        },
-        {
-          "title": "구인난 메우는 외국인력, 이제는 숙련인력으로…교육·근속 지원 과제",
-          "source": "산업종합저널",
-          "date": "11.25",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56dUN4R0x1UlZOOVRYYnhDZmUySERCc29UNzFXS3oyX29PUlo1LWp3M2sya1FYd1V1OFM1V3A4Tm5qaTBiTnhsbnJ0UzdJMWpDaG5n?oc=5"
-          ]
-        },
-        {
-          "title": "한·인도네시아 외국인 선원 권익 보호 논의",
-          "source": "klnews.co.kr",
-          "date": "11.25",
-          "links": [
-            "https://www.klnews.co.kr/news/articleView.html?idxno=323692",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPcHYyaWMwQ1ZYRWhwU25PdkdWbHk5OHZFenYtc2VmUk5WdUdtZmpUT283M3hhNmxxSWZoNWhKWkFIQnk0T1lVOGMzc0ktZWpIbHV4SjhuQzlfMUV3R0Q5WC02RWgxTDJvRXJR?oc=5"
-          ]
-        },
-        {
-          "title": "베트남, '디지털노마드' 시범비자 도입 추진…관광업 개발 촉진",
-          "source": "insidevina.com",
-          "date": "11.25",
-          "links": [
-            "https://www.insidevina.com/news/articleView.html?idxno=44584"
-          ]
-        },
-        {
-          "title": "고삼농협 4년차 외국인(라오스) 공공형계절노동자 환송식 열어...3억원 이상 생산비 절감 효과",
-          "source": "시사안성",
-          "date": "11.25",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LeW5iTW5nYTVVZDU3cUlCQnFESnVfOVdzdWdHUWJ1WmxHX2F1SWdPcl8tWWJvZDBhdXFiRzRSc3lLZnU0djhyZURYemJpVTkweW9QekM5OE9JM2RNOWYzYlhuVVdjRFlia3Nqdw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1656
@@ -3237,6 +3161,40 @@
           "date": "12.04",
           "links": [
             "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BV1pYVXRNUWtLYkpwSVpVQnZMenJheG1NRENucnY4bmxLV0RfVXRwc0tjdVU0X3FsazlxalBKX3hwYTJPbXRpbDZXdTY2U3BHdUROdTcyOUM?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1687
+      ],
+      "sent_at": "2026-12-05 18:00",
+      "items": [
+        {
+          "title": "외국인 근로자 모집 브로커 인권침해 대응…법무부 관계기관 협의체 첫...",
+          "source": "jemin.com",
+          "date": "12.05",
+          "links": [
+            "https://www.jemin.com/news/articleView.html?idxno=850116"
+          ]
+        },
+        {
+          "title": "남외항서 급유 작업 외국인 선원 '다리 부상'…해경 이송",
+          "source": "뉴시스",
+          "date": "12.05",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014365291?sid=102",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mNWZ3Rnp0ZjVQNHQ4Um9KTGhqZlg2akpvSXZzTUlmamJLWERUMUJhME03WHI4S2FBeVA0ZFlSck5vUUIyUzMtSGI2WnZ2ci1zVkp0WnNNM1NIMVBDZkE3NNIBeEFVX3lxTFA5ZEFKU29TcFVMMThqOWtXSC12cXNJMTBXcHVFSVFYZ0oxREtoU0dIZHpIcnlzWERVbzJhc1ZYbmtDbFVPV2lRVjRRTjBOb0lta2gwSDlYWElQMTVSYVQyamwwMjg0UWNLSlI3UDJDNklXYWExUEpsdg?oc=5"
+          ]
+        },
+        {
+          "title": "부산해경, 남외항 선박서 다리 다친 외국인 선원 긴급 이송",
+          "source": "lawissue.co.kr",
+          "date": "12.05",
+          "links": [
+            "https://www.lawissue.co.kr/view.php?ud=2026120513142932669a8c8bf58f_12",
+            "https://news.google.com/rss/articles/CBMiekFVX3lxTE52anZadWk0ZzZ2WldiSS02S3A4bnE1a0hXTjR5RzNPOXJPT3JITmduSUdCV2pjYV9OdloxWG9ZaDRpX0NHU3dFalRfcE1WbzNFeVBxUFNMdDlDQXhBMG1KRU5pdVJnNlVUSnNFMzllWXlIUzhyYU5Ua1pB?oc=5"
           ]
         }
       ]
