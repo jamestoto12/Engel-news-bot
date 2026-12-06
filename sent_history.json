@@ -1120,7 +1120,9 @@
     "58fb3399cc4201bf3dfabbfea85d65a1",
     "4ab1bc550fee5a851d5c3ec405f567a5",
     "883412118f6f2d568319ba6600a10ea7",
-    "71d50b35aba2ede3b8db5d372aa206a4"
+    "71d50b35aba2ede3b8db5d372aa206a4",
+    "9bc0b1d68979e560aa6406d49518520f",
+    "ada67de542ab01fc5e2d30b54e9d0db8"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1470,69 +1472,12 @@
     "외국인 근로자 모집 브로커 인권침해 대응…법무부 관계기관 협의체 첫...",
     "남외항서 급유 작업 외국인 선원 '다리 부상'…해경 이송",
     "부산해경, 남외항 선박서 다리 다친 외국인 선원 긴급 이송",
-    "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건"
+    "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
+    "성주군, 참외 영농철 앞두고 라오스 계절근로자 180명 도입"
   ],
   "updated": "2026-12-06",
-  "last_run_kst": "2026-12-06 11:30",
+  "last_run_kst": "2026-12-06 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1657
-      ],
-      "sent_at": "2026-11-26 07:00",
-      "items": [
-        {
-          "title": "중소기업중앙회, 외국인력 고용제도 개선·에너지경비 연동제 대응",
-          "source": "webeconomy.co.kr",
-          "date": "11.25",
-          "links": [
-            "https://www.webeconomy.co.kr/news/articleView.html?idxno=2391447",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9HcXRLTThkMG5Za1VYYnI4ZU9oVTdTMlJwOEJQc0ZTUk9ZVWhNSzNOMWt6bndnZkNZWkVtVmpSU0VFVURIS3UzTDJhbzNsM1pZU0FMOWRhYnc1ZWh4X0o1cjY2bWFYQm9LUVphZjhWSHY0QQ?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 선원 심정지...응급처치로 자발순환 회복",
-          "source": "jibs.co.kr",
-          "date": "11.25",
-          "links": [
-            "https://n.news.naver.com/mnews/article/661/0000087088?sid=102"
-          ]
-        },
-        {
-          "title": "나주시, '안심 주거환경 조성'... 30일까지 계절근로자 숙소 특별 점검",
-          "source": "newsworker.co.kr",
-          "date": "11.25",
-          "links": [
-            "https://www.newsworker.co.kr/news/articleView.html?idxno=516220"
-          ]
-        },
-        {
-          "title": "“고향의 맛과 정을 나눕니다” 지스코선박, 외국인 선원 위안의 날",
-          "source": "busan.com",
-          "date": "11.25",
-          "links": [
-            "https://n.news.naver.com/mnews/article/082/0001409018?sid=102",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTE92RmtxTUFNeWMwZGJIbE5QVkRobzN3Z0V6N2hxT2ZGRXlNY005S2NYeElRQTc3emxSUnRZZDZhT0tIOHJOckpwcS01dEdmcTVEeUttZU5vejdjZFh1LVg3Vzd2X0FRRkVtVkMwNWVrTnlPWkt1clNWYg?oc=5"
-          ]
-        },
-        {
-          "title": "사천, 외국인 계절근로자 안정적 정착 돕는다",
-          "source": "서울일보",
-          "date": "11.25",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE56YWhXNEtSSXAxYWg2Z0RnOE1RNk11cFB1N09Lc3N0NWlsUDVxdEJsYnZhaVJXMG1GWElTaEdKWEV0YTJoeXBiU0E0SnNWVEhZeTVvV2VDNmxaV3hnU040MVJiRkgtOXE5dVk00gFvQVVfeXFMTnpQa3JQLTV3S1NDQm1BUy1iMzBvdmkySGJNUnp1RUFzNUtkWlktUDByNUxnRF9UbEJCTVJucjV2UUI1ZG5oUF9SZ1d2U0U3Zm43eElkWnowLXFhWlpENTY5YnFEWHNvNTlKX05yeW9n?oc=5"
-          ]
-        },
-        {
-          "title": "인력확보부터 정착까지, 계절근로자 상생모델 주목",
-          "source": "전주일보",
-          "date": "11.25",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JMXBRM1VWZ2NFeGo5cFV6S0ZnajdZR1ptUTRrUnNWRUxfQTI5cUkwaXMwbEJfVFhoSmhrQmlOdXR6Rlk2RXRUOVdKUUxVU05YWk5idHhCcGxvcTgtU2hCZlVzQzBtQm00OHBN?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1658
@@ -3078,6 +3023,23 @@
           "date": "12.06",
           "links": [
             "https://www.g-enews.com/view.php?ud=2026120519115480649a1f309431_1"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1689
+      ],
+      "sent_at": "2026-12-06 18:00",
+      "items": [
+        {
+          "title": "성주군, 참외 영농철 앞두고 라오스 계절근로자 180명 도입",
+          "source": "kyongbuk.co.kr",
+          "date": "12.06",
+          "links": [
+            "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093222",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZ1hScGNuMm0tblNqWE5YaDlKdGJ0ZWZ3dFI4d2h4MkVOS25wcHMxektleFhpRGc1UVUxUVIwNzFHR0hDdFBMbDYyUVgzMU4takhya1libVFyRlRraGNhTXk4a09aajBDY25VQWpYOA?oc=5"
           ]
         }
       ]
