@@ -1122,7 +1122,11 @@
     "883412118f6f2d568319ba6600a10ea7",
     "71d50b35aba2ede3b8db5d372aa206a4",
     "9bc0b1d68979e560aa6406d49518520f",
-    "ada67de542ab01fc5e2d30b54e9d0db8"
+    "ada67de542ab01fc5e2d30b54e9d0db8",
+    "fa79a4613d5bd9e8c68f655b17b975fd",
+    "a67b931ea9607fed68d7d9799b3e42f3",
+    "fb71f85aa9374d7e9bc8da29fa518eb1",
+    "553a2a966b9cffff9d7450d84e28df49"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1473,27 +1477,14 @@
     "남외항서 급유 작업 외국인 선원 '다리 부상'…해경 이송",
     "부산해경, 남외항 선박서 다리 다친 외국인 선원 긴급 이송",
     "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
-    "성주군, 참외 영농철 앞두고 라오스 계절근로자 180명 도입"
+    "성주군, 참외 영농철 앞두고 라오스 계절근로자 180명 도입",
+    "유휴공간 ‘계절노동자 숙소’ 조성",
+    "미국 11월 소비자물가 10일 밤 발표…10월엔 전월 대비 0.4% 상승",
+    "전국고용서비스협회, 방글라데시와 계절근로·직업훈련 협력 논의"
   ],
-  "updated": "2026-12-06",
-  "last_run_kst": "2026-12-06 18:00",
+  "updated": "2026-12-07",
+  "last_run_kst": "2026-12-07 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1658
-      ],
-      "sent_at": "2026-11-26 11:30",
-      "items": [
-        {
-          "title": "부산 앞바다 화물선서 외국인 선원 2명 복통 호소…1명 숨져",
-          "source": "nocutnews.co.kr",
-          "date": "11.26",
-          "links": [
-            "https://n.news.naver.com/mnews/article/079/0004214101?sid=102"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1659
@@ -3040,6 +3031,39 @@
           "links": [
             "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093222",
             "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZ1hScGNuMm0tblNqWE5YaDlKdGJ0ZWZ3dFI4d2h4MkVOS25wcHMxektleFhpRGc1UVUxUVIwNzFHR0hDdFBMbDYyUVgzMU4takhya1libVFyRlRraGNhTXk4a09aajBDY25VQWpYOA?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1690
+      ],
+      "sent_at": "2026-12-07 07:00",
+      "items": [
+        {
+          "title": "유휴공간 ‘계절노동자 숙소’ 조성",
+          "source": "nongmin.com",
+          "date": "12.07",
+          "links": [
+            "https://n.news.naver.com/mnews/article/662/0000110095?sid=102",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uQmlOWWQtM2hmNS00MndIcFZaeGM4Vm9TeXlVUnNIalB0XzlOV2VTQmFHdEdhejdGQ21QUmJmeUl5N091aFVpWGFGRkNBZ1Btc0tIQTBJdE5yUQ?oc=5"
+          ]
+        },
+        {
+          "title": "미국 11월 소비자물가 10일 밤 발표…10월엔 전월 대비 0.4% 상승",
+          "source": "jemin.com",
+          "date": "12.06",
+          "links": [
+            "https://www.jemin.com/news/articleView.html?idxno=850457"
+          ]
+        },
+        {
+          "title": "전국고용서비스협회, 방글라데시와 계절근로·직업훈련 협력 논의",
+          "source": "K뉴스통신",
+          "date": "12.04",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zd3NESTdVNUpsWllkeDhrSkgtVXZZVFJlcXdDLXRDbDVCdklpNXU1YWxQc1dPRDhFTFdzeGZab3BfOTF5SkJkb2gtaHd2WlRBNUY0S3huN2ZJYkF3a2lmSjVPbFNOc0nSAWtBVV95cUxOMHZ1LWtuUkREaUhRa1l4bS1hWkg5M1VwZi1JSmZZYi1LX1VVc3owTXFVaVl3LXJ0eXVXclFQa1dWeEctUDlvNTE1QVlzSVRSLV9sa240eFg1dmFoRWpHeFJNSTRNdDU1LU5HNA?oc=5"
           ]
         }
       ]
