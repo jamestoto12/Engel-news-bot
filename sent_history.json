@@ -1151,7 +1151,12 @@
     "0a3c99fb851dabf965d952777d6b181e",
     "04e3b1e806663c93708ff0636c737ac7",
     "346d84d83536a91fedd57dcff1d42b4c",
-    "5dee806e14d7a48e8dff229e09af2f04"
+    "5dee806e14d7a48e8dff229e09af2f04",
+    "362f82d67ac5149e7ee7eec6ae7f72b2",
+    "6b32e1460e1c0e1029ea45e906f841d6",
+    "44aa1f892dc1426e8bc6a140c4dff99b",
+    "d4972099d808c1e9f25b15625f2e5e94",
+    "6c97d5e1cecc4905a4a90d73d81162a6"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1520,45 +1525,14 @@
     "이용철 법무장관 \"관광객 3000만 시대 위해 비자 발급 간소화\"",
     "영주시, 외국인 계절근로자 693명 배치…농촌 인력난 해소 기여",
     "사업주 실수에 불법체류자 전락…외국인 노동정책의 민낯",
-    "사업주 착오 신고로 외국인 어선원 체류기간 20개월 줄어…권익위 “퇴사 신고 취소·체류기간 회복해야”"
+    "사업주 착오 신고로 외국인 어선원 체류기간 20개월 줄어…권익위 “퇴사 신고 취소·체류기간 회복해야”",
+    "농협, 농정 대전환 속도… 스마트팜 보급·계절근로자 지원",
+    "법무장관, '비자 발급 간소화' 약속…\"불필요한 서류 요구 않게\"(종합)",
+    "[기고] '외국인 계절근로자' 전담기관 설립으로 농촌 노동력 부족 해결"
   ],
-  "updated": "2026-12-07",
-  "last_run_kst": "2026-12-07 18:00",
+  "updated": "2026-12-08",
+  "last_run_kst": "2026-12-08 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1662
-      ],
-      "sent_at": "2026-11-27 18:00",
-      "items": [
-        {
-          "title": "괴산군, 외국인 계절근로자 도입 규모 17% 확대…동남아 공식 방문길 올...",
-          "source": "breaknews.com",
-          "date": "11.27",
-          "links": [
-            "http://www.breaknews.com/1254824"
-          ]
-        },
-        {
-          "title": "양평 인력난 해소 주역, 캄보디아 계절근로자 316명 성실 근무 마치고 귀국",
-          "source": "뉴스후플러스",
-          "date": "11.27",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MVGQ0eWFSVXE5V2l5eXpnajhYY2JCc0oxSkZEQ0FnNUtfeWQtbDV4Z2hGb2c0STlfTENyMTdtdTlDNG9PV2NKVERNbm1GR1ZUa2FNLTI4SlItcXh4dE8xR0hwTFA4ZVZzbVZzVGZn?oc=5",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE5yZjBqTjFXWlhZTDFZNUQxZlhhc0JneFFjX255QkIwOFZoaTc2d3o2VTNFdHlyQ3o5Yl85bEZoSExkV29kalN0aHVRdGNVWEhnTHZGa21ucGNTMTVnYkN4RlZQd1FhYy1KZzM2TENCNS1xQQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LWRHWm1tYnRBdEVUd2ZGaGpTbGdIT2p3Znd0QzA3RVJKRXJkTnpWSjhZQmdsUVhRTDZuSF9xVFBrcVoyZ2NQbzQ2VUVTXy1aczVKVjQzeUQ4WUdpUVVNYk9RUWFoVmUxTnc?oc=5"
-          ]
-        },
-        {
-          "title": "진안군 공공형 계절근로자 78명, 고국 필리핀으로 귀국",
-          "source": "news1.kr",
-          "date": "11.27",
-          "links": [
-            "https://n.news.naver.com/mnews/article/421/0009314561?sid=102"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1663
@@ -3048,6 +3022,40 @@
           "date": "12.07",
           "links": [
             "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wY3BEZFhHbGc4M0xTb0U3V0ZzYlRzT3VQYTV6LTlLYXF4bDhYUWdQV1JFMS1PMGs5WENiZEdhU1NJaUtwM295cGhRS1F5REc2RldtbElJNzRSU1VrYlRTV3B3RC11OTdsNFN5YzdPSQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1694
+      ],
+      "sent_at": "2026-12-08 07:00",
+      "items": [
+        {
+          "title": "농협, 농정 대전환 속도… 스마트팜 보급·계절근로자 지원",
+          "source": "youngnong.co.kr",
+          "date": "12.07",
+          "links": [
+            "https://www.youngnong.co.kr/news/articleView.html?idxno=72516",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnUEtKRERCZDhobXF5dTUtNXlPR1FTcFRMMkJSSU9WaVBXX24zZ0FpVDgwZXJBaGphdm1YOFF0emZrZUp4WjAzWU9NTUhuMEtSUVdxUlFiMXYwSmZCNGRtRDhfa0JtbzVzY3A1N05B?oc=5"
+          ]
+        },
+        {
+          "title": "법무장관, '비자 발급 간소화' 약속…\"불필요한 서류 요구 않게\"(종합)",
+          "source": "news1.kr",
+          "date": "12.07",
+          "links": [
+            "https://n.news.naver.com/mnews/article/421/0009331578?sid=102"
+          ]
+        },
+        {
+          "title": "[기고] '외국인 계절근로자' 전담기관 설립으로 농촌 노동력 부족 해결",
+          "source": "cctimes.kr",
+          "date": "12.07",
+          "links": [
+            "http://www.cctimes.kr/news/articleView.html?idxno=941062",
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SQXE2VDFCVURZNTZlNU4xaXN6Z3JwSkFpRkgxT21DUWNpMURsaHFLQUkwQUhlSmRnWEtKRFhMck1NYjJiQnd0X0pNRWdpT0IxZF9WMi0wZ1RnZ2RRdWxzZFR5UUkxUU93?oc=5"
           ]
         }
       ]
