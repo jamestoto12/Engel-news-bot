@@ -1126,7 +1126,9 @@
     "fa79a4613d5bd9e8c68f655b17b975fd",
     "a67b931ea9607fed68d7d9799b3e42f3",
     "fb71f85aa9374d7e9bc8da29fa518eb1",
-    "553a2a966b9cffff9d7450d84e28df49"
+    "553a2a966b9cffff9d7450d84e28df49",
+    "9e46bd07460bcce147aa25fd0689f898",
+    "5ca02d8c922b1b9482f25ec24ff3403e"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1480,55 +1482,13 @@
     "성주군, 참외 영농철 앞두고 라오스 계절근로자 180명 도입",
     "유휴공간 ‘계절노동자 숙소’ 조성",
     "미국 11월 소비자물가 10일 밤 발표…10월엔 전월 대비 0.4% 상승",
-    "전국고용서비스협회, 방글라데시와 계절근로·직업훈련 협력 논의"
+    "전국고용서비스협회, 방글라데시와 계절근로·직업훈련 협력 논의",
+    "권익위 \"외국인 어선원, 사업주 착오로 불법체류…계속 일할 수 있게 해...",
+    "휴어기 쉬었다고 불법체류? 외국인 어선원 구제한 권익위"
   ],
   "updated": "2026-12-07",
   "last_run_kst": "2026-12-07 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1659
-      ],
-      "sent_at": "2026-11-26 11:30",
-      "items": [
-        {
-          "title": "외국인 어선원 급증…동해해경청 '5개 국어 구명조끼 영상' 제작",
-          "source": "연합뉴스",
-          "date": "11.26",
-          "links": [
-            "https://n.news.naver.com/mnews/article/001/0016464851?sid=101"
-          ]
-        },
-        {
-          "title": "태백시, 외국인 계절근로자 395명 출국 완료… 내년 513명 확대",
-          "source": "한국사회복지저널",
-          "date": "11.26",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzR2RDbWJaRHZYWEkwZEMtZVVaeXNZQ3pHRGJsd3RUVGd4NFJ0aVhxX0VuLTBmUXJsS0t4OU5yNHRSTkNRaTVRU2lXUzNUNHdubVZzRldwa01ENmJFSGNNeUhWU0NyU21KT3hZ?oc=5",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE8xUVg2WGx6eGl5STU1WjRhcXdZNWpXQnlIdmtjZTVONWxTV3NkNTZvUWpVa2F4WWEweWdRRjJxdk1vUFNUbVlCLURjNndsenRvdnRPaFdGd2xKY1JfQnZGRVFNdXJGUElvVTNHWHFFdWVYdw?oc=5",
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45djl1M3hPT0Z4Qm90bHotczRhclZhQWlQVnhkYkNRNUdoQkVYemszY3drY0d6Y2tJT2NEaG01WlBNc3VDYXlNdEtLVGN1QVI0RUNIbXg4bzhOcWJmRGJzX3FyVQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tOUxMMnVtUmdCN3hhREV3RTFwQ2tqZUZOM1UwaEVUOWVldXIzMmNEeWFUak9ycUhOU1J3dDlDUHhQdVZUTkNHd0k2MDVzdmZVRjU4ZjRJTW5qRkpGVUNJd3RZbHFEZw?oc=5",
-            "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XdV9WanUxd0o0a3c2UlphSTFJSzlKUmotQ3ZGdVNvYU1qVkhLVWhaTmV4NFdubGFRci0zUXFKUkF3bHdsRWVPc3BkeVBFSU9rVkN4Tkg1SQ?oc=5"
-          ]
-        },
-        {
-          "title": "동해해경청, 외국 공관과 '외국인 어선원 구명조끼 착용 생활화' 협력",
-          "source": "뉴스핌",
-          "date": "11.26",
-          "links": [
-            "https://www.newspim.com/news/view/20261126000489"
-          ]
-        },
-        {
-          "title": "라오스 계절근로자 사업 마무리... 농촌 일손 부족 해소에 큰 힘",
-          "source": "aflnews.co.kr",
-          "date": "11.26",
-          "links": [
-            "https://www.aflnews.co.kr/news/articleView.html?idxno=332501"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1660
@@ -3064,6 +3024,30 @@
           "date": "12.04",
           "links": [
             "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zd3NESTdVNUpsWllkeDhrSkgtVXZZVFJlcXdDLXRDbDVCdklpNXU1YWxQc1dPRDhFTFdzeGZab3BfOTF5SkJkb2gtaHd2WlRBNUY0S3huN2ZJYkF3a2lmSjVPbFNOc0nSAWtBVV95cUxOMHZ1LWtuUkREaUhRa1l4bS1hWkg5M1VwZi1JSmZZYi1LX1VVc3owTXFVaVl3LXJ0eXVXclFQa1dWeEctUDlvNTE1QVlzSVRSLV9sa240eFg1dmFoRWpHeFJNSTRNdDU1LU5HNA?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1691
+      ],
+      "sent_at": "2026-12-07 10:28",
+      "items": [
+        {
+          "title": "권익위 \"외국인 어선원, 사업주 착오로 불법체류…계속 일할 수 있게 해...",
+          "source": "뉴시스",
+          "date": "12.07",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014366717?sid=100"
+          ]
+        },
+        {
+          "title": "휴어기 쉬었다고 불법체류? 외국인 어선원 구제한 권익위",
+          "source": "nocutnews.co.kr",
+          "date": "12.07",
+          "links": [
+            "https://n.news.naver.com/mnews/article/079/0004217440?sid=103"
           ]
         }
       ]
