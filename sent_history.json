@@ -1164,7 +1164,17 @@
     "2a72e4b420cb116319178e439ea77b8e",
     "53fbd0573d5425f5d81ff8b2f993f26f",
     "25ea56f843dc5ee422d9a6855fd7fc30",
-    "8436d526ea5bc0667b340ef40afe2c54"
+    "8436d526ea5bc0667b340ef40afe2c54",
+    "5208f59a21fe2b705c7db70385adce5f",
+    "8527fc61214664d63c7bd03b63376448",
+    "73cef4312de663464ed61dcecf6d4ad3",
+    "df7e6c366b98d93a4aa02258a0883415",
+    "7471819567286cef4a24c733be7c6d58",
+    "add0b6eba5b3adc0a325470982fb9a32",
+    "97a6bf5d91bf1948f349f3e175ed5899",
+    "17fae9f37d947843cc1868fe13bb5eb5",
+    "c19e8c051e30fcc9783f7eb150b64db6",
+    "8e08c52fbe77ea4fa03fe5556cb50f30"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1541,27 +1551,19 @@
     "화성특례시의회 최태양 의원,“청소년 이용시설 안전관리 강화 및 외국인 근로자 주거환경 개선 촉구”",
     "해양산업 종사자 마약 단속 7년새 4배↑…외국인 선원 급증 관련",
     "홍성군, 외국인 계절근로자 고용주 대상 교육 및 특별점검 실시",
-    "취업비자·영주권 신청 샅샅이 뒤진다"
+    "취업비자·영주권 신청 샅샅이 뒤진다",
+    "[‘경남형 외국인력’ 도입 1년] 현지서 실력 검증 후 신속 배치… 근로...",
+    "반도건설, 외국인 근로자 소통 강화…협력사 안전교육 실시",
+    "전건협, 제2차 고용정책위원회·제3차 외국인력정책자문단 연석회의",
+    "농촌 일손 가뭄 씻어낸 단비… 영주시, 외국인 계절근로자 사업 성료",
+    "농림수산식품교육문화정보원, 계절근로 파트너십 데이",
+    "포천 농가 내년 계절근로자 수요 606명…라오스·캄보디아와 협약",
+    "[산업계 11월 동향] CJ, ESG경영·국내외 소비자 접점 확대로 기업 경쟁...",
+    "반도건설, 협력사 임직원 안전문화체험교육·외국인 근로자 간담회"
   ],
   "updated": "2026-12-08",
-  "last_run_kst": "2026-12-08 11:30",
+  "last_run_kst": "2026-12-08 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1664
-      ],
-      "sent_at": "2026-11-28 11:30",
-      "items": [
-        {
-          "title": "“외국인 계절근로자 전담팀 신설해야”",
-          "source": "의령신문",
-          "date": "11.27",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZb0J2ZWk0b1p5R2UyMmk3dXItbndsR2R1V21FX1BtRFczMW56SUZMZ1BVZUVxd1NXYnlDVm5pdTdUT2E1OTFNZEIxNGRFOHdQdk1v?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1665
@@ -3095,6 +3097,80 @@
           "date": "12.08",
           "links": [
             "https://www.koreadaily.com/article/20261207144602548"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1696
+      ],
+      "sent_at": "2026-12-08 18:00",
+      "items": [
+        {
+          "title": "[‘경남형 외국인력’ 도입 1년] 현지서 실력 검증 후 신속 배치… 근로...",
+          "source": "knnews.co.kr",
+          "date": "12.08",
+          "links": [
+            "https://www.knnews.co.kr/news/articleView.php?idxno=1556990",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yY0o2RVI0aXRCYkU0ZUZWYVVXbVJmUl92ZG1FWmJOYkZzTmRUbC1XWWppTTBRV3RzQjl1Z201cGNDX1YtSklCMktzUFA3T1J6eDltbFB2eWcwQQ?oc=5"
+          ]
+        },
+        {
+          "title": "반도건설, 외국인 근로자 소통 강화…협력사 안전교육 실시",
+          "source": "cbci.co.kr",
+          "date": "12.08",
+          "links": [
+            "https://www.cbci.co.kr/news/articleView.html?idxno=634471"
+          ]
+        },
+        {
+          "title": "전건협, 제2차 고용정책위원회·제3차 외국인력정책자문단 연석회의",
+          "source": "koscaj.com",
+          "date": "12.08",
+          "links": [
+            "https://www.koscaj.com/news/articleView.html?idxno=327890"
+          ]
+        },
+        {
+          "title": "농촌 일손 가뭄 씻어낸 단비… 영주시, 외국인 계절근로자 사업 성료",
+          "source": "enewstoday.co.kr",
+          "date": "12.08",
+          "links": [
+            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501573"
+          ]
+        },
+        {
+          "title": "농림수산식품교육문화정보원, 계절근로 파트너십 데이",
+          "source": "충청뉴스",
+          "date": "12.08",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JNkM3ZzNNWWVZMGE2UTMwRUZNQXprNnkwY0FGOURXRUNzZTdGOVRuU3ZJZHZ3cURCalVxTW1uSDdpQ2pMV0RybG9pZTZiQkxrZTlRRWNyVHg2a1B1S0FZd2RJSEhaUlpkdW03RQ?oc=5"
+          ]
+        },
+        {
+          "title": "포천 농가 내년 계절근로자 수요 606명…라오스·캄보디아와 협약",
+          "source": "kyeonggi.com",
+          "date": "12.08",
+          "links": [
+            "https://n.news.naver.com/mnews/article/666/0000135626?sid=102",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kWkZ2V2JSZHEtTEhkS3pSWkZmRDUtUEFxemxRRzYyS1pwWDRJRUlyQmZyZWp3MmhqSTdIekxrWEFmVjY4TjNzSnVpRlM0cTA4amJTM2c2Q0FpOVk?oc=5"
+          ]
+        },
+        {
+          "title": "[산업계 11월 동향] CJ, ESG경영·국내외 소비자 접점 확대로 기업 경쟁...",
+          "source": "wsobi.com",
+          "date": "12.08",
+          "links": [
+            "https://www.wsobi.com/news/articleView.html?idxno=400267"
+          ]
+        },
+        {
+          "title": "반도건설, 협력사 임직원 안전문화체험교육·외국인 근로자 간담회",
+          "source": "ttlnews.com",
+          "date": "12.08",
+          "links": [
+            "http://www.ttlnews.com/news/articleView.html?idxno=3170386"
           ]
         }
       ]
