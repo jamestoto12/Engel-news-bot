@@ -1156,7 +1156,15 @@
     "6b32e1460e1c0e1029ea45e906f841d6",
     "44aa1f892dc1426e8bc6a140c4dff99b",
     "d4972099d808c1e9f25b15625f2e5e94",
-    "6c97d5e1cecc4905a4a90d73d81162a6"
+    "6c97d5e1cecc4905a4a90d73d81162a6",
+    "f1ba9b3b284d1b042856e9f1c6fdd3b1",
+    "4031886e75a803788f723e863987ea3d",
+    "02b066d199ef161b6b05da3cfcb6ad7a",
+    "039e198ced5d3a9d2f4dcf5fa6235164",
+    "2a72e4b420cb116319178e439ea77b8e",
+    "53fbd0573d5425f5d81ff8b2f993f26f",
+    "25ea56f843dc5ee422d9a6855fd7fc30",
+    "8436d526ea5bc0667b340ef40afe2c54"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1528,36 +1536,16 @@
     "사업주 착오 신고로 외국인 어선원 체류기간 20개월 줄어…권익위 “퇴사 신고 취소·체류기간 회복해야”",
     "농협, 농정 대전환 속도… 스마트팜 보급·계절근로자 지원",
     "법무장관, '비자 발급 간소화' 약속…\"불필요한 서류 요구 않게\"(종합)",
-    "[기고] '외국인 계절근로자' 전담기관 설립으로 농촌 노동력 부족 해결"
+    "[기고] '외국인 계절근로자' 전담기관 설립으로 농촌 노동력 부족 해결",
+    "포천시, 라오스·캄보디아와 계절근로자 도입 협약…관리·권익 보호 협...",
+    "화성특례시의회 최태양 의원,“청소년 이용시설 안전관리 강화 및 외국인 근로자 주거환경 개선 촉구”",
+    "해양산업 종사자 마약 단속 7년새 4배↑…외국인 선원 급증 관련",
+    "홍성군, 외국인 계절근로자 고용주 대상 교육 및 특별점검 실시",
+    "취업비자·영주권 신청 샅샅이 뒤진다"
   ],
   "updated": "2026-12-08",
-  "last_run_kst": "2026-12-08 07:00",
+  "last_run_kst": "2026-12-08 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1663
-      ],
-      "sent_at": "2026-11-28 07:00",
-      "items": [
-        {
-          "title": "선원노련 \"연근해 외국인 선원 혼승 기준 완화 말라\"",
-          "source": "뉴시스",
-          "date": "11.27",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014350191?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LMllnTVlMVHhSTmNENFBCS25UanlCZTBVaHgweWp0SkZHdFJaZDRMZXg3VVdHWUpVMGpyT2xuUl9fTG1HSVVsUlJzOGpweWV4RXhndlVMWkJnSjA3bWozbdIBeEFVX3lxTE5xVWpNN21mWXZrTkxXbHFTUi00Rlk3NE43bXFnRXU0WWxmMzB5c21ZUEJ1aVFWeFNYOC1JQll4YWtxY1k3QktCSDBYMjMzQm5xd0xFLVVndmhGeVBwQm56VUtnYUFqaUZWejRsd3l6YnNfNmFOd0EyeA?oc=5"
-          ]
-        },
-        {
-          "title": "해외 계절 노동은 산간 지역 사람들에게 빈곤에서 벗어날 수 있는 길을 열어줍니다.",
-          "source": "Vietnam.vn",
-          "date": "11.27",
-          "links": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUpUaHVEMmZLTi1KVHowbFIyZV9qb1NJQmw3UDZSUzNEMTMxcDVrREttX3BDeE4yYlhpR1dmdFFGaTdEblE5YnRNSm9TRlBaRVNfUlFVS0ktdUJ3eHd6UXdZQjBSV2xwSWR3ZXhVYW5VTTlURGk2ejZBZG1EcV96RDN4a2k0RTRkNXV3U2lCcXNzY214cWJ6bmk4VFdPaERx?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1664
@@ -3056,6 +3044,57 @@
           "links": [
             "http://www.cctimes.kr/news/articleView.html?idxno=941062",
             "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SQXE2VDFCVURZNTZlNU4xaXN6Z3JwSkFpRkgxT21DUWNpMURsaHFLQUkwQUhlSmRnWEtKRFhMck1NYjJiQnd0X0pNRWdpT0IxZF9WMi0wZ1RnZ2RRdWxzZFR5UUkxUU93?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1695
+      ],
+      "sent_at": "2026-12-08 11:30",
+      "items": [
+        {
+          "title": "해양산업 종사자 마약 단속 7년새 4배↑…외국인 선원 급증 관련",
+          "source": "한겨레",
+          "date": "12.08",
+          "links": [
+            "https://n.news.naver.com/mnews/article/028/0002835836?sid=102",
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wT3JfWkNHNDh0dWx1ZWFMYzM0RVY5WUVhS1lvb2JuUmdkaXZGaFpRdGllUUVVbWxZRVRDa01ZNTdyR05wNnhUU1BSS25jSWQydjUxVDdIcHJObzBjMnVCWDZwMA?oc=5"
+          ]
+        },
+        {
+          "title": "포천시, 라오스·캄보디아와 계절근로자 도입 협약…관리·권익 보호 협...",
+          "source": "gukjenews.com",
+          "date": "12.08",
+          "links": [
+            "https://www.gukjenews.com/news/articleView.html?idxno=3775382",
+            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pdnFSUDVLX0k0alpxSU9BcWhMY1BzdEZ2RVk5Mm8wRGZMXzFRT25WSUtFQ3JKVkNiem1neXZ4cmZ0NnZTdjdwRjJRVGtfSDlKSVRicGthVlZWbDhSR2ZTSUZnYS13QQ?oc=5"
+          ]
+        },
+        {
+          "title": "화성특례시의회 최태양 의원,“청소년 이용시설 안전관리 강화 및 외국인 근로자 주거환경 개선 촉구”",
+          "source": "뉴스잡",
+          "date": "12.08",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82Z3dYUjBfUnRlYjF5R0VKTmlnemNLRjlObzRXbGxJRV9rUFVxZ3JEYVhPWTgzN29HYTZFVE1Melpvb19qd3Faa2FwQjBJakUwU3ZMVURlekY2dWpnUXhKR2JXZGZYbWPSAWtBVV95cUxPTGhfYUxjSmVlR19Pbl9XaG1SNDQ3a2VNM3RWcmNObWdRMllnTFdOZ3YtRXlnb1VZWTZESWdwYVpFM0x2RHBqQ1hJX3hrRVpxRW1vVHE0VDZnR21FX0lHa0hJNTFFVFJZaHl3dw?oc=5"
+          ]
+        },
+        {
+          "title": "홍성군, 외국인 계절근로자 고용주 대상 교육 및 특별점검 실시",
+          "source": "웹이코노미",
+          "date": "12.08",
+          "links": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9RS2JrUnJSS1FoY1RkbUU4X2dNNHN3eXVuV1dMdWZxUzY3bjFObkgyd3NrbkVnMVZucmdxZmtQQW1Cc0JGQXJMeWRmejdQQkhEQ0gwN1UwMmJDNVhQVmY0WmFCWGdfY2d3Y0FTek5nSi13QQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PdmFWb1YxdWRMd3h0d2l2a0kyTzNweTNKck83NUtkcUt4MWhOMVpObXc5OEJnX09udUVkSlplNy1TRTFweG1wZmh0S1lNVWla?oc=5"
+          ]
+        },
+        {
+          "title": "취업비자·영주권 신청 샅샅이 뒤진다",
+          "source": "koreadaily.com",
+          "date": "12.08",
+          "links": [
+            "https://www.koreadaily.com/article/20261207144602548"
           ]
         }
       ]
