@@ -1189,7 +1189,25 @@
     "3f99d014e841c6c227fc32da69a93638",
     "9fc6c51cc610b7958eff9d00409bdb6c",
     "501fddb1b060822aa6346d70a34ff451",
-    "c2f6c68d90690fa37ece85e5b06472c5"
+    "c2f6c68d90690fa37ece85e5b06472c5",
+    "500712e976109597e7f95ccf9b26917e",
+    "6dee88b5efc77f6874383c1cf7950e7f",
+    "e483a043ee375c76a526b3fbf4753bb3",
+    "8cd18b7d6811320d610b00f03abc07f6",
+    "e027587e649b434ec88b9ff20f6a0c34",
+    "07697f1ccf8abf262b2ae9ab358c146e",
+    "bee40c42462da0c40ac35ebfe6395de6",
+    "9ccae6d6bad677f3adf32aadd864d902",
+    "a7aa24cfe27c2e50310b3d83f9cf44f4",
+    "5219dea93e09be321b0eb757ba5cb117",
+    "459864d37abfe4748bff0305d4fa23a6",
+    "8e4a5ac10a705fe27a132f175a6c36dc",
+    "390a8e6beb86b916d0d1cd80c1b2794e",
+    "65634d17e522e93c744c55d166d68fb6",
+    "0e555e0af0171c97e4c49c333a8a6b5a",
+    "ab63a6f3e9804761382142e119bd797f",
+    "c4326fcee1e1343fa0912ab8e0ca571e",
+    "3ce4785ac3b4e459844d4ce438e7de76"
   ],
   "titles": [
     "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
@@ -1584,36 +1602,18 @@
     "군산시, 외국인 계절근로자 우수기관 선정",
     "강원 외국인 계절근로자, 금융 편의 확대",
     "통장 만들기 어려웠던 외국인 근로자들…강원도, 원스톱 금융지원 나선다",
-    "강원자치도, 외국인 계절근로자 금융지원 강화...입국 초기 계좌 개설부..."
+    "강원자치도, 외국인 계절근로자 금융지원 강화...입국 초기 계좌 개설부...",
+    "여주시, 라오스 정부 대표단과 외국인 계절근로자 협력 강화 논의",
+    "5년 전 1명에서 135명으로…군산시 외국인 계절근로자 정책 빛났다",
+    "여주시, 내년에 라오스 계절 근로자 1천600명 농촌 투입",
+    "강원도, 외국인 계절근로자 금융지원 강화",
+    "군산시, 지역복지·외국인 계절근로자 운영 평가 잇단 우수상",
+    "강원도, 농협은행과 외국인 계절근로자 금융지원 협력",
+    "市, 외국인 계절근로자 안정적인 운영 성과 인정 법무부 우수상 수상"
   ],
   "updated": "2026-12-09",
-  "last_run_kst": "2026-12-09 11:30",
+  "last_run_kst": "2026-12-09 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1666
-      ],
-      "sent_at": "2026-11-29 07:00",
-      "items": [
-        {
-          "title": "해남군, 외국인 계절근로자 3대 의무보험 계도기간 내 가입 당부",
-          "source": "서울뉴스통신",
-          "date": "11.28",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE84aGVtUHBVNHhxWEoyNHo0Mkh4ZzQ0UlJJWkd1Z0hoRHBpUEp0Z0FPdm9xOEtHdm9SZTQ3NWRyWjIxMkhMaDF5SlNxN2JvcFZPQnhTWUx1QlVFeHMzZWsyYW9tWjdUWmZRajh3?oc=5"
-          ]
-        },
-        {
-          "title": "\"내년에도 꼭 다시 올게요\"…진안군 공공형 계절근로자 '고향으로'",
-          "source": "ajunews.com",
-          "date": "11.28",
-          "links": [
-            "https://www.ajunews.com/view/20261128184158969",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VY3pOVW1ScWNhU1JfMnVSNVZGOWk4RDRRVldzdTk2dnF6T3J0TlZzZzRIUTQyV2tBU1BWZGxXTGxHeEdqMWxqNkk3bVdiYi15NHZzMndhaXoxZ9IBWEFVX3lxTE80SUJrb3E2eVRCMkR2NXpGeVJIejhnak5DbFFZT0pvcnRaN1pBUEJQUGc3RUhnUVlUS1V3REJjTGxiMlczc0RoZllMdjdQcW9mZjliaXZpSVg?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1667
@@ -3237,6 +3237,77 @@
           "links": [
             "https://n.news.naver.com/mnews/article/468/0001286491?sid=102",
             "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HR09wQjJIeEhQajFVTjJaOE8zUHJvbFd4LVB0Ym5qbTRKSXE3LWF1R2xGWmhYcm80eHg4Rk9RcDdUekRSQnZEZ01rcHRDR3dyR0lzeF9mQ0JzbmgwMFZDWTZDM2VCRmRuT1JiSWlR?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1698
+      ],
+      "sent_at": "2026-12-09 18:00",
+      "items": [
+        {
+          "title": "여주시, 라오스 정부 대표단과 외국인 계절근로자 협력 강화 논의",
+          "source": "fntoday.co.kr",
+          "date": "12.09",
+          "links": [
+            "https://www.fntoday.co.kr/news/articleView.html?idxno=405146",
+            "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBVWs3em0xZUJBOFVvTTlKNk9COGEyMVBIeV96bnh4NkFIV3h3LThNcGFRX2hfak1XU3pTcnNNc2lKeG43YTlfSnlwV2ZXbjJWMDY3bEdObXNSSG9FOVNHT0lB?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xbktTU1hVTUVJQjZocE94NFRvZmhUYTduSUNRZEZRTXk3X1h3c2VYMHBfNzFmQllJazNiOFRpeFd1Q3Fyb01ydTdkZVZHSzY2SHpqOFlBWnl3MGl3YzN4cFluVjNBczdPMjRz?oc=5",
+            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PRHZUZnBuRVVNOW1yVm1URmtaVU5UdHhyeDZqWkVRbGFLYl9nWGxCTkFZUF9hSVpnT3hzN2F5Q0UyRFZWTklLVTB0LUc0em1zd2hfc3BoaW5lZWVwMWg00gFfQVVfeXFMTk9EdlRmcG5FVU05bXJWbVRGa1pVTlR0eHJ4NmpaRVFsYUtiX2dYbEJOQVlQX2FJWmdPeHM3YXlDRTJEVlZOSUtVMHQtRzR6bXN3aF9zcGhpbmVlZXAxaDQ?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tdklwcUhwMzVuVjNSNzNGME4tcXpBTnZSQUZiRF85MWFVSDYyZi1EMGcyLU9IMFBWREVYUjMxb2NSSHQ5VkZxc1lTV2pYaDZPV2VYU29rQ2tYYWVULWl2YlQtYzdTeU9kaEJZ?oc=5",
+            "https://www.m-i.kr/news/articleView.html?idxno=2028939"
+          ]
+        },
+        {
+          "title": "5년 전 1명에서 135명으로…군산시 외국인 계절근로자 정책 빛났다",
+          "source": "hansbiz.co.kr",
+          "date": "12.09",
+          "links": [
+            "http://www.hansbiz.co.kr/news/articleView.html?idxno=892199",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IS192RnJ6Y01NNWQ5X25IRUFLci0xSFIzUjJxQUh5X2lHZHpXWjNLTUU5NDBLQ2htRHRDeGhnV2RXcWJLRmlBRGoyVjhKWFV2STRUMHBadUVSQlVraVNPaEJyY182TDBsTE1r0gFvQVVfeXFMTmIxeGo4OThVbi1aQkFrNnNZT0lwN2dwSHhFUHJrZ2VOUUdTUEwyMGVRRjlLamhUN2ZocXBONWZRUkhxSExraEljSVltalBIeHBsVGYxSjZ2dnZIbW9XMXp5Z1BzWUI5cmUwRTR1YUNr?oc=5"
+          ]
+        },
+        {
+          "title": "여주시, 내년에 라오스 계절 근로자 1천600명 농촌 투입",
+          "source": "kihoilbo.co.kr",
+          "date": "12.09",
+          "links": [
+            "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043632",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE51YWNZRmE5dndFM2JCYzR0anZIQjViWTFCOEZvZ3hSdWU3dDhwd1F2NWYySXhPb3UzQVNiTEY4NzAtMlNDVkRIOXdwV2N1ZXBSR1ZuTEIxNnlWN21UR1B2WXQ2WkQzaTVScVVfUmRySQ?oc=5"
+          ]
+        },
+        {
+          "title": "강원도, 외국인 계절근로자 금융지원 강화",
+          "source": "kukinews.com",
+          "date": "12.09",
+          "links": [
+            "https://www.kukinews.com/article/view/kuk202612090166?mtm_campaign=naver"
+          ]
+        },
+        {
+          "title": "군산시, 지역복지·외국인 계절근로자 운영 평가 잇단 우수상",
+          "source": "jeonmin.co.kr",
+          "date": "12.09",
+          "links": [
+            "http://www.jeonmin.co.kr/news/articleView.html?idxno=451981"
+          ]
+        },
+        {
+          "title": "강원도, 농협은행과 외국인 계절근로자 금융지원 협력",
+          "source": "MBC",
+          "date": "12.09",
+          "links": [
+            "https://chmbc.co.kr/article/14177894"
+          ]
+        },
+        {
+          "title": "市, 외국인 계절근로자 안정적인 운영 성과 인정 법무부 우수상 수상",
+          "source": "투데이 군산",
+          "date": "12.09",
+          "links": [
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RYzlCcDhVM0FNWVlnbXpPZ1VfY29Qc2o1M0c4ZGRpRXlFd1NOb3JiaWJzaTJlTlpBMjMtY2drOVJpLXk4dnpVZW95MldfVVhuVk9rRV95VGN5UTVSU2Z2cWs3NkZDa2F1Q1pOR0lyZzg?oc=5"
           ]
         }
       ]
