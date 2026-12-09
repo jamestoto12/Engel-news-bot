@@ -1207,15 +1207,16 @@
     "0e555e0af0171c97e4c49c333a8a6b5a",
     "ab63a6f3e9804761382142e119bd797f",
     "c4326fcee1e1343fa0912ab8e0ca571e",
-    "3ce4785ac3b4e459844d4ce438e7de76"
+    "3ce4785ac3b4e459844d4ce438e7de76",
+    "8eb62855e189ed3d4b605dd5092be5d8",
+    "a18ba995dee8bdb668ae6fe644a6bfa7",
+    "76a6497c0209dc5c185290066bc2d5a3",
+    "72fe2cf05059ad2fc36951d130f53cce",
+    "2cd1a8ccfc4fcc26c8da7bb21c839619",
+    "d7706f21b2b3b92a68abeab9b5c45e91",
+    "2a8832e93f9ca5229dbd27ac01b285a6"
   ],
   "titles": [
-    "‘억울한 누명에 배상 책임까지?’…계절 근로자 고용 농민 반발",
-    "근무태만 신고 2회에 계절노동자 출국…창원·김해시 반인권 행정 논란",
-    "하루 일손이 필요하면 농협에 맡긴다! 공공형 계절근로 130개소로 확대됐다!",
-    "진안군·NH농협은행, 외국인 계절근로자 금융지원 맞손",
-    "양주시, 외국인 계절근로자와 함께하는 한국문화체험 운영",
-    "일손·인권 지킨다…고창군, 외국인 계절근로자 상생모델 ‘주목’",
     "경북대 한방바이오융합진흥원, 의성 식품기업 외국인 근로자 및 가족 초...",
     "연천군-베트남 닥락성, 외국인 계절근로 사업 협약",
     "외국인력 쓰자니 비용 부담, 안 쓰자니 구인난…中企의 딜레마",
@@ -1609,27 +1610,17 @@
     "강원도, 외국인 계절근로자 금융지원 강화",
     "군산시, 지역복지·외국인 계절근로자 운영 평가 잇단 우수상",
     "강원도, 농협은행과 외국인 계절근로자 금융지원 협력",
-    "市, 외국인 계절근로자 안정적인 운영 성과 인정 법무부 우수상 수상"
+    "市, 외국인 계절근로자 안정적인 운영 성과 인정 법무부 우수상 수상",
+    "지자체마다 달랐던 계절근로 정보, 송출국과 한자리서 공유",
+    "[자유통일당 대변인 논평] 무분별한 비자 면제 추진을 중단하라",
+    "경찰, 계절근로자 관련 서흥원 전 양구군수 불송치",
+    "자통당 \"필리핀 단체관광객 무비자 입국 중단해야…불법체류 양산 우려...",
+    "남종섭 경기도의회 의장, 외국인 계절근로자 인권 보장 강조… 생활 중...",
+    "외국인 계절근로자와 상생의 농촌 만들다"
   ],
-  "updated": "2026-12-09",
-  "last_run_kst": "2026-12-09 18:00",
+  "updated": "2026-12-10",
+  "last_run_kst": "2026-12-10 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1667
-      ],
-      "sent_at": "2026-11-29 10:36",
-      "items": [
-        {
-          "title": "계절근로자 인권 사각지대…경기도, 해법 찾는다",
-          "source": "viva100.com",
-          "date": "11.29",
-          "links": [
-            "https://www.viva100.com/article/20261129500138"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1668
@@ -3308,6 +3299,63 @@
           "date": "12.09",
           "links": [
             "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RYzlCcDhVM0FNWVlnbXpPZ1VfY29Qc2o1M0c4ZGRpRXlFd1NOb3JiaWJzaTJlTlpBMjMtY2drOVJpLXk4dnpVZW95MldfVVhuVk9rRV95VGN5UTVSU2Z2cWs3NkZDa2F1Q1pOR0lyZzg?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1699
+      ],
+      "sent_at": "2026-12-10 07:00",
+      "items": [
+        {
+          "title": "경찰, 계절근로자 관련 서흥원 전 양구군수 불송치",
+          "source": "g1tv.co.kr",
+          "date": "12.09",
+          "links": [
+            "https://www.g1tv.co.kr/news?mid=1_207_6&newsid=352189"
+          ]
+        },
+        {
+          "title": "자통당 \"필리핀 단체관광객 무비자 입국 중단해야…불법체류 양산 우려...",
+          "source": "thepublic.kr",
+          "date": "12.09",
+          "links": [
+            "https://www.thepublic.kr/news/articleView.html?idxno=330768"
+          ]
+        },
+        {
+          "title": "남종섭 경기도의회 의장, 외국인 계절근로자 인권 보장 강조… 생활 중...",
+          "source": "lawissue.co.kr",
+          "date": "12.09",
+          "links": [
+            "https://www.lawissue.co.kr/view.php?ud=202612091715483953d94aa4ada6_12"
+          ]
+        },
+        {
+          "title": "지자체마다 달랐던 계절근로 정보, 송출국과 한자리서 공유",
+          "source": "youngnong.co.kr",
+          "date": "12.10",
+          "links": [
+            "https://www.youngnong.co.kr/news/articleView.html?idxno=72661",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4cnB3TVozX0RwS0NSeWo3X1hfak50WjhOb1RsTWVRUlN1LTFGVUpSUTlzUE9tdVZPTzVIUzk1NmE2RUh3VzM3aTE4QlBZSHJId0kzR3loR0poQ3lFX090cjZHQ3FqVjhzZHl5QmJB?oc=5"
+          ]
+        },
+        {
+          "title": "[자유통일당 대변인 논평] 무분별한 비자 면제 추진을 중단하라",
+          "source": "christiantoday.co.kr",
+          "date": "12.09",
+          "links": [
+            "https://www.christiantoday.co.kr/news/379209"
+          ]
+        },
+        {
+          "title": "외국인 계절근로자와 상생의 농촌 만들다",
+          "source": "더뉴스24",
+          "date": "12.09",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jWnM0NWZteGVRZzJvLU5kcUJsak9hWVZ3OVNUZUVnc01qdVJ6VExMUGk4ZUltZV9FVy1WMFRjajNEWGM1S3EwWDdWV2YxUWQ3RzJRb1ZLV0ZheHRVcVhkNUJ5dXhQc2ZjSE9ZQzJn0gFyQVVfeXFMTmRVVDRpTm9PT0ZpNGZXNjB0VXNvcHU5Q2ZkbnhGLVNFQ0ozQlVBb3hoOGVwclJaSVZRWmh4WlZkZm15WXV3UGZNM2puT3dOMnAtRDNyREIxYWN3VGozaEE1UGIwdE1DSlRxTS1UTGw4ZHZn?oc=5"
           ]
         }
       ]
