@@ -1317,14 +1317,16 @@
     "050546064afebd9c9fa67b1396c98db5",
     "9cec4fe236acfe08f9d579048b25fe62",
     "e00d8374e8165fe08b85d949d30524e9",
-    "cc6fad36f8bae4f591ece94584ef195c"
+    "cc6fad36f8bae4f591ece94584ef195c",
+    "3ad8cc2521b2275aa404e13ae555d1d2",
+    "e47eb4df400da61d9c33d2e0b7c682be",
+    "9967ac0ae0ad696b0d8e11c1f89d9138",
+    "75809bef05e8026253562eb1714deda6",
+    "0f87a2ec68f66c054867da1b21e69c10",
+    "4aabece62e752226b95f1506f594c02e",
+    "94c52d2f0e4875c0b02c362368a1171b"
   ],
   "titles": [
-    "정부, 제주 무사증 불법체류 집중 단속…고용주·브로커 수사 강화",
-    "어촌어항공단, 양식장 실태조사 결과 공유… 기후변화·외국인 근로자 ...",
-    "외국인 계절근로자 600명 시대 앞둔 산청군···주거시설 확충이 관건",
-    "나주시, 필리핀 구아구아시와 계절근로 협력 이어간다",
-    "나주시, 필리핀 구아구아시와 계절근로 인력 수급 협력 강화",
     "산청군 외국인 근로자 기숙사 내년 1월 준공…농촌 인력난 해소",
     "성달인터내셔날, 선주들과 머리 맞대…외국인 선원 인권·근로환경 논의",
     "외국인 선원 55% 시대… 정부 개편에 어업현장 '반발'",
@@ -1719,69 +1721,16 @@
     "선원노련 \"외국인 선원 고용때 노조 의견청취 유지 해야\"",
     "\"미국 소비자물가, 안정 더디지만 긴축 가속 근거 안 돼\"<신한투자證>",
     "[의성 소식] 외국인 계절근로자 고용 농가 보험료 지원",
-    "고창군, 외국인 계절노동자 유치 실무협의회 개최"
+    "고창군, 외국인 계절노동자 유치 실무협의회 개최",
+    "월급보다 물가가 더 올랐다…미국 소비자 연말 생활비 부담 가중",
+    "괴산 농가 인건비 219억원 아꼈다…'계절근로자 1000명 시대'",
+    "베트남 선원 3624명, 외국인 선원의 36%…수협 회장, 대사 감사패",
+    "농업 계절근로 분야 소통·협력 강화...농정원, 첫 '파트너십 데이'",
+    "노동진 수협중앙회장, 한·베트남 어업 인력 협력 강화 공로...베트남 대사 감사패"
   ],
-  "updated": "2026-12-11",
-  "last_run_kst": "2026-12-11 18:00",
+  "updated": "2026-12-12",
+  "last_run_kst": "2026-12-12 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1673
-      ],
-      "sent_at": "2026-12-01 07:00",
-      "items": [
-        {
-          "title": "\"계절근로자 인신매매까지 낳는 브로커 개입, 언제 근절하나\"",
-          "source": "ikpnews.net",
-          "date": "11.30",
-          "links": [
-            "http://www.ikpnews.net/news/articleView.html?idxno=72144"
-          ]
-        },
-        {
-          "title": "정읍시·필리핀, 계절근로자 협약에 ‘가족 재산 압류’…인권 보호 뒷...",
-          "source": "segye.com",
-          "date": "11.30",
-          "links": [
-            "https://n.news.naver.com/mnews/article/022/0004179347?sid=102"
-          ]
-        },
-        {
-          "title": "봉화군, 외국인 계절근로자 사업 성료…전년비 46% 급증 농촌 일손 해결",
-          "source": "eroun.net",
-          "date": "11.30",
-          "links": [
-            "https://www.eroun.net/news/articleView.html?idxno=96892",
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mN3o3eEFYOWppX2wzNm4yN1NHWUdkRC1ZT3ZWR25OSldSQjBEUjR6aTZjaF9GUU5ycUN2OUtSaUJIR0N5ZDBGMVNxamxfSm15ckl3SUlodmFXQWJicEFYcjEyNGt0Zw?oc=5"
-          ]
-        },
-        {
-          "title": "영주시, 공공형 외국인 계절근로 사업 성공적 마무리...영농철 일손 돕기 기여",
-          "source": "이로운넷",
-          "date": "11.30",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xSGUxS1QxeUFUQmpHM1FnT3NDdWJBWDRTY0dUaDlpWDBEaktEUzlicEJrTm5WR0FHX3BPcU9jYnM3Z3RNOVV6amtiWkl2ejJLaENJNGNpdGtqVzd0WUNEX21NNkVVUQ?oc=5"
-          ]
-        },
-        {
-          "title": "‘농촌 인력난’ 해소…강진 외국인 근로자 ‘활약 빛나다’",
-          "source": "전남타임스",
-          "date": "11.30",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuVEQ1VVFYVUZLSjQtaHViNXpxMXlHaWlseng0NVpxNG1oMjk3Z2MzM0FnMDl5NnBVWThvX29zNjJWVWM1MGY1RVRJWEtydlhmbUlURDFzdldkRFF0aTc0NUxCYkdCUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rNlVXb3hGbmZNRHF4b1ZhVmlQaHNmOHhiXzRJM29hbG1WWHZZVmpVdVcwN3B5MmRFc1U2N3BQQmtabzByNUUySFNLbWtLWHBFMFYySTd6U0FiWjdhTnZQSHdlY1VYbkE?oc=5"
-          ]
-        },
-        {
-          "title": "삼우선박㈜, 외국인 선원 대상 해상안전교육 실시",
-          "source": "통영신문",
-          "date": "11.30",
-          "links": [
-            "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iekdmTllJc1R5bGY5UXRENWJCLWhzbHZfOVlONG5aNGp1YVp1cWlNWHZzN3VoVHlEQU1CTEd1c1VHZ2pJRGMwV2pzU3JZMWRIN1o3Z0sxUGF3Z0Vmd3k2RXI1SUkwXzZrX2JyUlRlUlFLRFHSAXNBVV95cUxNYnpHZk5ZSXNUeWxmOVF0RDViQi1oc2x2XzlZTjRuWjRqdWFadXFpTVh2czd1aFR5REFNQkxHdXNVR2dqSURjMFdqc1NyWTFkSDdaN2dLMVBhd2dFZnd5NkVyNUlJMF82a19iclJUZVJRS0RR?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1676
@@ -3719,6 +3668,56 @@
           "date": "12.11",
           "links": [
             "https://news.google.com/rss/articles/CBMickFVX3lxTE1Sa1Jnam5nVVAzSmYwbXg3Z1ZCQ0FtWU03SXNoSnRqdVNpVnhNN2ZPMW16NUw5NF84a210SFYyeUEwM1VjYTY5c2xaREVXdmRJVUh0VnNZamZITGppb0FwandTOEdyYkVlbm9SS29oSmRhZw?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1707
+      ],
+      "sent_at": "2026-12-12 07:00",
+      "items": [
+        {
+          "title": "월급보다 물가가 더 올랐다…미국 소비자 연말 생활비 부담 가중",
+          "source": "koreadaily.com",
+          "date": "12.12",
+          "links": [
+            "https://www.koreadaily.com/article/20261211110341724"
+          ]
+        },
+        {
+          "title": "괴산 농가 인건비 219억원 아꼈다…'계절근로자 1000명 시대'",
+          "source": "bzeronews.com",
+          "date": "12.11",
+          "links": [
+            "https://www.bzeronews.com/news/articleView.html?idxno=826705",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE9POHZiNFFEUzJQclNPdFlDRXg5emJfb3BpYXNON2pERTdMb3FSSXhIWGhRUE13b2dDb0ZUcy1QLXk5M1JtZ2NuOGhubGdNZ3BLMlNiVlRGVzVnQ0t3SGwzaTZURTBtcGNXODdFRw?oc=5"
+          ]
+        },
+        {
+          "title": "베트남 선원 3624명, 외국인 선원의 36%…수협 회장, 대사 감사패",
+          "source": "창업일보",
+          "date": "12.11",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRFBrZXpqZG1mVFdtQTBZZnQzTy16R0htNzA5YzI5T0lNRjZ4M2RlaFFtcFotN2RUSlRrNUhmeDB0bVNmQWVfellvMEFTcllzZXVnNEcxQWZGWE9ya0xnRDFPZHliLWNG?oc=5"
+          ]
+        },
+        {
+          "title": "농업 계절근로 분야 소통·협력 강화...농정원, 첫 '파트너십 데이'",
+          "source": "agrinet.co.kr",
+          "date": "12.11",
+          "links": [
+            "https://www.agrinet.co.kr/news/articleView.html?idxno=409671",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE84OU1OWGJZX091NUdUMHNYWUxiaWQ2OFQ5TGZjdWJoOXFEM1VMdGs2UFhiOFFmUzBJTVlTZ0pWVjhxQlJYNGUxQVFwMDg5ZHg3WnFvNGlPZjltNkhSLVkxalB6T2ZFTmd2YzFnQQ?oc=5"
+          ]
+        },
+        {
+          "title": "노동진 수협중앙회장, 한·베트남 어업 인력 협력 강화 공로...베트남 대사 감사패",
+          "source": "https://www.moneystorm.kr/",
+          "date": "12.11",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wMkpUMUJCV3FqOXl5SXdkRWpTdXhCR3I1UjNoQzY1eUo3ZWY0d1Z6X1UxTmNzQm53b01vemR2TmJkNVZnM3puYXUyamsySmF5VFpFNzd0MmlVaGFDT3JfaF91NDZFSEt1QWc?oc=5"
           ]
         }
       ]
