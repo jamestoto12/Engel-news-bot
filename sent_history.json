@@ -1324,11 +1324,11 @@
     "75809bef05e8026253562eb1714deda6",
     "0f87a2ec68f66c054867da1b21e69c10",
     "4aabece62e752226b95f1506f594c02e",
-    "94c52d2f0e4875c0b02c362368a1171b"
+    "94c52d2f0e4875c0b02c362368a1171b",
+    "f93043596d093a706c52c23e28e61165",
+    "c246d7166688f2c4729a5e4835b69145"
   ],
   "titles": [
-    "산청군 외국인 근로자 기숙사 내년 1월 준공…농촌 인력난 해소",
-    "성달인터내셔날, 선주들과 머리 맞대…외국인 선원 인권·근로환경 논의",
     "외국인 선원 55% 시대… 정부 개편에 어업현장 '반발'",
     "법무부 등 유관기관, 제주 무사증 불법체류 예방 및 국민안전 대책 논의",
     "[사설] 계절노동자 노동권, 지자체가 침해해서는 안 돼",
@@ -1726,55 +1726,13 @@
     "괴산 농가 인건비 219억원 아꼈다…'계절근로자 1000명 시대'",
     "베트남 선원 3624명, 외국인 선원의 36%…수협 회장, 대사 감사패",
     "농업 계절근로 분야 소통·협력 강화...농정원, 첫 '파트너십 데이'",
-    "노동진 수협중앙회장, 한·베트남 어업 인력 협력 강화 공로...베트남 대사 감사패"
+    "노동진 수협중앙회장, 한·베트남 어업 인력 협력 강화 공로...베트남 대사 감사패",
+    "H-2B 비숙련 취업비자 6만여개 추가…한국도 대상국 포함",
+    "[오늘의 강화]강화군, 계절근로자 75명 확대·새마을 지도자 350명·화개정원 교육 13명"
   ],
   "updated": "2026-12-12",
-  "last_run_kst": "2026-12-12 07:00",
+  "last_run_kst": "2026-12-12 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1676
-      ],
-      "sent_at": "2026-12-01 11:30",
-      "items": [
-        {
-          "title": "[고창소식]군, 외국인계절근로자 기숙사 건립 공모 선정 등",
-          "source": "뉴시스",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014355578?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UZjZXOWxKcVkxbm1tdWFzVTJWQnNJYjctMUVGOFEzVDA0WDF3TVl0ZzQyWjVqZkp4Vjl0Wmw0X2txVHpRMl9aQ0VINUhVRFlBM2R0eDc3blBzVDNKLWt1cdIBeEFVX3lxTE5LWldjcklaajJiRmRONnBRcGtzS3BVcm5KRjgzaGx5R2s1ZWNjTElqaXd2XzZFdnJEUGhhTGgwcndGUk9tSDNoWFZqc1l2WkYzR09vR1dvV0s1VDhOVG50NTBnS1UzNFYtZC1LWjRsOW50TGVVNTVQUQ?oc=5",
-            "http://www.breaknews.com/1255498",
-            "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GSGhvUWoyMkZjZFpKUXBUMzdTNU95YklpZDdweFZFOS1BZzVEMEF0NnU3U0NTN0Vlbk40MHhoMlhvRExwaXpn?oc=5"
-          ]
-        },
-        {
-          "title": "[익산시] 농촌, 외국인 계절근로자 556명이 채웠다",
-          "source": "투데이안",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56VlV3WWphTUpXYUJ4d3lUcmtFeFBkVW9oRUN3d2hidXpJZlJ1dkR3amkwSmdPbmsxVW5BSTlTVWh4ZFBYZ2RFSjRJMWNuVXVZUTNNQU1Jb3JXdTN0bU9ndHpGWWxRZ05Q?oc=5"
-          ]
-        },
-        {
-          "title": "벼랑 끝 내몰린 '농어촌 계절노동자' 제도 개편 시급",
-          "source": "amnews.co.kr",
-          "date": "12.01",
-          "links": [
-            "http://www.amnews.co.kr/news/articleView.html?idxno=75912",
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kTThpUTA0NkUzNFI4N203UE9EQ1VZRFVIX3dKbGxZeE9MWjVtNktmTWF4WGZnZlVmMlpLekxla3RlNGh3ZFFZRW9iS3BoYkthc050YlNfa01lRjJaUmFtX3JBWjJUQkZn?oc=5"
-          ]
-        },
-        {
-          "title": "괴산군, 라오스와 외국인 계절근로자 업무협약 갱신, 농촌 인력 수급 안정 기반 강화",
-          "source": "대전일보",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MYzZmY3NYb1NJSVFjVFkyaV8xczNoVDBzMTRLTWNrcFo5Q1I5dHVHVkVxOW9vUkk5VkhEWmZJbDc1LUZac2cxUTA2TEhsQ1VGLXo1eF9WMzM3dmRKZmtYQUxrMmpxM003Z0pPdHdEZ9IBc0FVX3lxTE4wUlZXbUlkSV9odFdPaXh5cTJ1eXBrY2xtMm5GUGdlRmZBd1BfLUtQT1FGaXBqaFF0cWc5cXBhN3lMS2twdHpoRFZuVG1OLVF1M29sUGQwbXZUV0JveVpoa0ViTTEzZTJ2dkpHREpfYmh4R3M?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1677
@@ -3718,6 +3676,30 @@
           "date": "12.11",
           "links": [
             "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wMkpUMUJCV3FqOXl5SXdkRWpTdXhCR3I1UjNoQzY1eUo3ZWY0d1Z6X1UxTmNzQm53b01vemR2TmJkNVZnM3puYXUyamsySmF5VFpFNzd0MmlVaGFDT3JfaF91NDZFSEt1QWc?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1708
+      ],
+      "sent_at": "2026-12-12 11:30",
+      "items": [
+        {
+          "title": "H-2B 비숙련 취업비자 6만여개 추가…한국도 대상국 포함",
+          "source": "radiokorea.com",
+          "date": "12.12",
+          "links": [
+            "https://www.radiokorea.com/news/article.php?uid=512423"
+          ]
+        },
+        {
+          "title": "[오늘의 강화]강화군, 계절근로자 75명 확대·새마을 지도자 350명·화개정원 교육 13명",
+          "source": "글로벌경제신문",
+          "date": "12.10",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdC14eW92bGtBdlBmUmxOOHFWdjhGN3BLeENYSEtNeVV1Z3FGd3FVQTdXMUtpYkp6ck51SkMwQVlmaVNpd2NuQnM3dU0wYXNQdzNDTGxfT0kxYzNrY3YweVZYb05BZHNkYTd2LdIBcEFVX3lxTE9JNmJ3WUk3RnVDMTBxNnpBOXZjcFBxc0d1c1ZoZm80aFJIMzEwMGdqaXJvb0dFLVVfaU5sWFdLZlhhN3J0NUJxbXZ3dkxHY1NrUTZCUzJJd0lBaDZfSksyOGFYX2NtNlhMenFPcXBZNUw?oc=5"
           ]
         }
       ]
