@@ -1326,11 +1326,12 @@
     "4aabece62e752226b95f1506f594c02e",
     "94c52d2f0e4875c0b02c362368a1171b",
     "f93043596d093a706c52c23e28e61165",
-    "c246d7166688f2c4729a5e4835b69145"
+    "c246d7166688f2c4729a5e4835b69145",
+    "40b6da0469d0529f7542d92b60125259",
+    "ba0200ed87be546de9233a3b1620e660",
+    "83aec7b02b804923e1aac4ecd3935e27"
   ],
   "titles": [
-    "외국인 선원 55% 시대… 정부 개편에 어업현장 '반발'",
-    "법무부 등 유관기관, 제주 무사증 불법체류 예방 및 국민안전 대책 논의",
     "[사설] 계절노동자 노동권, 지자체가 침해해서는 안 돼",
     "밀양경찰서 '외국인 근로자 야간 교통사고 예방 캠페인' 개최",
     "무사증 폐지 논란에...제주 불법체류·외국인범죄 대응 강화한다",
@@ -1728,150 +1729,13 @@
     "농업 계절근로 분야 소통·협력 강화...농정원, 첫 '파트너십 데이'",
     "노동진 수협중앙회장, 한·베트남 어업 인력 협력 강화 공로...베트남 대사 감사패",
     "H-2B 비숙련 취업비자 6만여개 추가…한국도 대상국 포함",
-    "[오늘의 강화]강화군, 계절근로자 75명 확대·새마을 지도자 350명·화개정원 교육 13명"
+    "[오늘의 강화]강화군, 계절근로자 75명 확대·새마을 지도자 350명·화개정원 교육 13명",
+    "폐모텔이 농촌 인력난 해법으로…함양형 계절근로자 모델 전국 최우수",
+    "국경 경비대가 외국인 선원들에게 소지품을 돌려주고 있다."
   ],
-  "updated": "2026-12-12",
-  "last_run_kst": "2026-12-12 18:00",
+  "updated": "2026-12-13",
+  "last_run_kst": "2026-12-13 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1677
-      ],
-      "sent_at": "2026-12-01 18:00",
-      "items": [
-        {
-          "title": "완도해경, 외국인 근로자 대상 마약 유통조직 적발…9명 송치",
-          "source": "news.tf.co.kr",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/629/0000557376?sid=102",
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDMTVfc2F0OEE3N1UtRGpzZHdCOUFZR0poaWltTnlLOXp0TmI2QWN2Tmh4Mm5MSnBBYlFRZUg1eGZvU01TQ3dfOUxmTnZjVjNkYm9KUTJicmJWdVYxV0RSckhoMG0?oc=5",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YZk02UTBxYWFXTXl2aURWb29WeU5yaTBWWU52ZWNWSlhwdlhPbVdYbjFlQlN6R2xrcDdIRG1PeUR6QWYwU09rMVFISVl0cGQ3cFBGZVBR0gFWQVVfeXFMTlhmTTZRMHFhYVdNeXZpRFZvb1Z5TnJpMFZZTnZlY1ZKWHB2WE9tV1huMWVCU3pHbGtwN0hEbU95RHpBZjBTT2sxUUhJWXRwZDdwUEZlUFE?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SeWt4Mlk0M1NKY1h3U0REU25aMkZXY0JqU2FILUVYcmZRVk55U3ZHZG5FUXh0SGk1NWJwNTdDN2pGeFl5eGJVVTYxVUZXcm1QbGxOZVV0ZEhUMUhPZEpJRWNlY29HOUN2YXpZ?oc=5",
-            "https://n.news.naver.com/mnews/article/002/0002468463?sid=102",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xV2htZGlCZkRXQzVVbVRKQWJFOTA5Zy1Od3dQR01ud0p4a1NfSzFUOHN4SEV5b2NyaTlFQ0JVVjFVSExJaGtFa1R4ZVpVYVVKRllMZlJHY1lLMXBaVkp6U3RJUXl4R2FtU0pVdA?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 선원에 ‘야바’ 유통…완도해경, 9명 검거·8명 구속",
-          "source": "kukinews.com",
-          "date": "12.01",
-          "links": [
-            "https://www.kukinews.com/article/view/kuk202612010182",
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlQjkxaGpkOUR3a1l5RFo4SXhKd2x2NDNxOXNpaXhhZEtSMHVCeFFCT3pOWDRrU29Nb2xNRm9CRTdUMmk3c001LXhmcnlNMXpObE10Y2ZxQ2tiZ2ZmRVd0U203MA?oc=5"
-          ]
-        },
-        {
-          "title": "[단독] 부산서 ‘외국인 선원 감금’ 31건 추가 확인…‘모텔 추락 생존자’는 보복 공포",
-          "source": "한겨레",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTFByNEhqdlNKSDZUdmVMUDF2T2lxdGxJd3pndnFEUk1LbURrM2NxMU1zSnNsZWlJNUhQRUxBMjBpc240eFE4ZFJxaXV4SWlUeVpNSktBcGNkZUNjRGhtVnNGaEsydnhJUTRtSE1GakJOamZEQQ?oc=5"
-          ]
-        },
-        {
-          "title": "[단독] “한국인이 밖에서 문을…” 부산서 감금당한 외국인 선원 31명 ...",
-          "source": "한겨레",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/028/0002834792?sid=102"
-          ]
-        },
-        {
-          "title": "시속 100㎞ 달리다… 하필 암행순찰차에 중국인 불법체류자 13명 딱 걸렸...",
-          "source": "seoul.co.kr",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/081/0003704896?sid=102"
-          ]
-        },
-        {
-          "title": "외국인 근로자 '임금체불 제로화' 달성한 익산시…\"출국 전 전액 지급 완...",
-          "source": "pressian.com",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/002/0002468346?sid=102",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZUUkxZllKTy1rVXQ0TFYtYjFvNU9lNHdmOUlfZzRqQjF2VG8yX1VIcjBEcTFOUmlUT3VMZERZVTBWUGlmSmpuOVNMU1ZlYk91OWRITHozOUxYUEdhVlg0QTFKRXdIZ29xdUc4?oc=5"
-          ]
-        },
-        {
-          "title": "괴산군·라오스, 계절근로자 도입 확대 등 협력 강화",
-          "source": "inews24.com",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/031/0001080156?sid=102",
-            "https://www.gukjenews.com/news/articleView.html?idxno=3768147",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE55Njl3WTNFZmp6OHMxeWRoMVVqbGlpTG9jZW5DX3lmTFNYbVN1SHdoUjhfYTBNWlZEOUJyRmlpUWVWcmhrc01VRjYyTzg3ODNua21PcVRTTU5VUmVReURDNlNLeGVjaW5NeUhMRHZ3?oc=5"
-          ]
-        },
-        {
-          "title": "조만석 대구 군위군의원 “농번기 인력난 해소해야”...외국인 계절근로...",
-          "source": "pressian.com",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/002/0002468462?sid=102",
-            "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5DYlpMTnRnTkdFczVyT1EyWi1BNWVWeEJDdkRMSXh0Y1BGcmtSd0NXMjdsV3JNbGtnb0JWaDdCdjAtdG8?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xaXVoNEN2UUVXelZFc3dFdlRBeFNJYXR2alNCVzBFTUZuUlpiTGIxcjdwaElIWG1idnFWUFJPYzR2YXBTRnpZTG5LamwzSmw3dnBRbDVEMW5nRWRWc0kyX3R4QnhLZHRRSUZn?oc=5",
-            "https://daily.hankooki.com/news/articleView.html?idxno=1430966",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Qd1AyeFFWUVB6bE5iSG01aWlaTnpRVkxHdGJMZlZUbzU2OVM0ZmF5VHdndThMRlBmZTlmSXhvVE1uaHA5QzRfZlJYQWxvTG54ckxtajQ2QVpXbXFSUlc0YjhOeW8zdlFsZWgwaU1ab9IBc0FVX3lxTFBjS2pXWVQ4YUZRU3VVejZGRjNRdTZDVVFKZ0V5RFp1OEctbFRSRE5ERm1xUUF6dnd4YjlBMlZrNm0xSUZHTmFvRm1EVnZhZkVMakdjVkgyVEU0cnpOYmNlR1FaRkNuQjhOTWtkb1Y4cHYzM2M?oc=5"
-          ]
-        },
-        {
-          "title": "익산시, 외국인 계절근로자 556명 배치 '역대 최대'",
-          "source": "shinailbo.co.kr",
-          "date": "12.01",
-          "links": [
-            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090040",
-            "https://news.google.com/rss/articles/CBMiQEFVX3lxTE84MHFLOFdBYThYSEJGaHRWbzlWZTZTTmU1UnVQbFUtNmpRSV85THRBSGdvcU1NOG1mWmQ0RTlOTng?oc=5",
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TVFJmajJVS2tEZkpIUEhMa3JuNUtTUy02WW9YanFFOERsMGFDb3lSRFRiSnBBRnZ3WUw3WFZfMk1GdnJleG5jZTdBQTFya2FwUGxldnBveDNZX3JwUm9rZUdtRQ?oc=5",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjN0EySGV2YnFkYmFBT0U3aHNqeER3NEhvT3QtSlRXQzVTUWxFclkyZzBfX1V6ZVFhLXI3WTJTelZLZ052NkNzMDJ0cFltWlp5Q0xlYW1ZM3BLUmZEZjBTUHJzdll0dUtYUzZtSzZ3?oc=5",
-            "https://www.newspim.com/news/view/20261201000712",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01dkpfWmpOMnROQXE0ai04eGlNRERmMS1zdmVrR214ZjEyNWdiTVR3TndZY3FkUHhrdTNJcHp3RWZURHlnOV80c0VqbThGTS1xdGtjRTRldGJQNmtf?oc=5"
-          ]
-        },
-        {
-          "title": "괴산군, 라오스 계절근로자 도입 협약 2년 연장… 농촌 인력난 대응",
-          "source": "thepublic.kr",
-          "date": "12.01",
-          "links": [
-            "https://www.thepublic.kr/news/articleView.html?idxno=329279",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJN1g4UHVlY1pSOUw5aWJ2bTFtZGdjbm50amdvckNDMTBmM3pKR2pRQmgzRm9VYUJuci10dTliU1Zqc2w1d0VLNG0xbTBpRllOUzdkVnhfTGxoYlZ3dTJ4dm9URkFwZDJUZEJMYjIxSdIBb0FVX3lxTFBJN1g4UHVlY1pSOUw5aWJ2bTFtZGdjbm50amdvckNDMTBmM3pKR2pRQmgzRm9VYUJuci10dTliU1Zqc2w1d0VLNG0xbTBpRllOUzdkVnhfTGxoYlZ3dTJ4dm9URkFwZDJUZEJMYjIxSQ?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ncGhRUndMSndfT1cwUERRdTRYQ2taSEVHQnNNdE5nZXYwTlFvYUVDZGNJSzZnNGtTbnRZUVMwRklNT0MzNEFfdllQQXg4bGhQM0d1ZkUxYzRqZnFpczV1b2J6aHp0ZmNoT3VR0gFvQVVfeXFMUEk3WDhQdWVjWlI5TDlpYnZtMW1kZ2NubnRqZ29yQ0MxMGYzekpHalFCaDNGb1VhQm5yLXR1OWJTVmpzbDV3RUs0bTFtMGlGWU5TN2RWeF9MbGhiVnd1Mnh2b1RGQXBkMlRkQkxiMjFJ?oc=5",
-            "http://www.cctimes.kr/news/articleView.html?idxno=939944",
-            "https://www.bzeronews.com/news/articleView.html?idxno=826110",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aLXZyVHY1VGF5QWNqTjlLX3BKSFJqemtMcl9qTHVNRjBsNkF5akxhcjdFTTNYRnF2Y0RadVdHWG5RV3dpdWZiX3RQQmhac1E4dTg4VHdNTFR3SWhkYlczY0lfTEpzaGU0amhpQw?oc=5"
-          ]
-        },
-        {
-          "title": "라오스 외국인 계절 근로자 2년 연장",
-          "source": "dynews.co.kr",
-          "date": "12.01",
-          "links": [
-            "https://www.dynews.co.kr/news/articleView.html?idxno=876542",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDcnp0WWRWOU1TNkxkMi1UMW9KQVlGd0ZxWlVwOVVEZVk4Sk5sTmtYYmZHQW9TVk1xTlhsUDNEVTVaMW5uQUp4NWpPTVJlS2MycWsyVURjZlBpdGgtMkNtNzZUdWNhYmlfMWM0?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 선원 임금서 숙식비 일괄 공제…노동계 개선 요구 : 사회",
-          "source": "재경일보",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1dmNjbU1heFVuVnlXcW5VeEdkMVFxVUctaEkxRmhvN3ZqWUduMkFSTHZ3WnZXZWJKSWN3bnVOOHF5aFJrdzJCN3VYZw?oc=5"
-          ]
-        },
-        {
-          "title": "선원노련 \"외국인 선원 숙식비 일률 공제 중단해야\"",
-          "source": "연합뉴스",
-          "date": "12.01",
-          "links": [
-            "https://n.news.naver.com/mnews/article/001/0016474087?sid=101",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kSVhTdS1tdWYtcnRhNGtrMm9QMWd5QlRleUw0NFNSX0dKWndJWVR5a1N4U0gybkNsWnVzRVhHVDVtOVIyQ0dKaVZHN3pfVk1Gc2J6VXVSUEJpSHZSR0I5WNIBYEFVX3lxTE1kSVhTdS1tdWYtcnRhNGtrMm9QMWd5QlRleUw0NFNSX0dKWndJWVR5a1N4U0gybkNsWnVzRVhHVDVtOVIyQ0dKaVZHN3pfVk1Gc2J6VXVSUEJpSHZSR0I5WA?oc=5",
-            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mT2R3d2dQWmdoLUVJVnVwdjJMNGVvaHBudURmWFhmVVBXY0JqbFBYeGJGaGdCN0VaOW5PcXZjTk5NNzFpLWF1SFd0NTVNS2preVg2S2NXMHdicEZsSzFV?oc=5",
-            "https://n.news.naver.com/mnews/article/421/0009319919?sid=102"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1678
@@ -3700,6 +3564,31 @@
           "date": "12.10",
           "links": [
             "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdC14eW92bGtBdlBmUmxOOHFWdjhGN3BLeENYSEtNeVV1Z3FGd3FVQTdXMUtpYkp6ck51SkMwQVlmaVNpd2NuQnM3dU0wYXNQdzNDTGxfT0kxYzNrY3YweVZYb05BZHNkYTd2LdIBcEFVX3lxTE9JNmJ3WUk3RnVDMTBxNnpBOXZjcFBxc0d1c1ZoZm80aFJIMzEwMGdqaXJvb0dFLVVfaU5sWFdLZlhhN3J0NUJxbXZ3dkxHY1NrUTZCUzJJd0lBaDZfSksyOGFYX2NtNlhMenFPcXBZNUw?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1709
+      ],
+      "sent_at": "2026-12-13 07:00",
+      "items": [
+        {
+          "title": "폐모텔이 농촌 인력난 해법으로…함양형 계절근로자 모델 전국 최우수",
+          "source": "kukinews.com",
+          "date": "12.12",
+          "links": [
+            "https://www.kukinews.com/article/view/kuk202612120041?mtm_campaign=naver",
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wNDktaXRBR3A5T0JYUkRGbVNieG5YVm55cTJsNDRMT29kc2lackpqbFpwd1JKaVFMRlU3T3ptNm9tWGJicHBkQmtxS01heG1MXzFjZ3NyWHJ0eGI2NllPeHpiSQ?oc=5"
+          ]
+        },
+        {
+          "title": "국경 경비대가 외국인 선원들에게 소지품을 돌려주고 있다.",
+          "source": "Vietnam.vn",
+          "date": "12.12",
+          "links": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTDJsWEdUX2RfT2EwTHluMld1SkxPejB4eldfV280Rllsb1JnNm1yN1psUEVLa0t1c2xwU283OEgzbnNLcmg2LXV5dzEyYlNUQ0xFM3RKbzhqbFdyX1JQekpHbXZsbTFkbUZJdDl1U1NwUEJDQUY2RmJjMVNvVWlMenQ1aHdFQkZ5UXdvUGhyekk?oc=5"
           ]
         }
       ]
