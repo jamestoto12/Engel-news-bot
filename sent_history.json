@@ -1334,10 +1334,10 @@
     "0b6c3594c64d1203dfefc543dc316a2b",
     "2bf560172a1087c1185587f6f5a6f566",
     "179570865cfc2365a42c8f5253b85854",
-    "1075f09a1f9f851204ba2964958f5ed4"
+    "1075f09a1f9f851204ba2964958f5ed4",
+    "200a960426f4896b6bd386532c0421db"
   ],
   "titles": [
-    "진도군, 외국인 계절근로자 결핵 검진...303명 중 1명 조기 발견",
     "자동차정비 전문 외국인력 20명 한국에 입국",
     "고흥군, 필리핀 대사관과 계절근로자 교육...상시 소통 핫라인 구축",
     "경북 청도군, 첫 외국인 계절근로자 사업 성공적 평가",
@@ -1736,51 +1736,12 @@
     "함양군, 공공형 계절근로자 운영 성과 빛났다",
     "괴산군 농가에 힘이 된 계절근로자",
     "신세계면세점, 4회 연속 소비자중심경영 사업자 지정",
-    "[현장기자석] 강화 들녘 지킨 ‘외국인 계절근로자’"
+    "[현장기자석] 강화 들녘 지킨 ‘외국인 계절근로자’",
+    "브로커 판치는 외국인 계절근로자 제도… 실질적 대책 마련 시급"
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "last_run_kst": "2026-12-13 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1679
-      ],
-      "sent_at": "2026-12-02 11:30",
-      "items": [
-        {
-          "title": "\"한국인들 더 많이 오세요\"…중국이 2년 더 비자 면제한 이유 [차이나 워...",
-          "source": "한국경제",
-          "date": "12.02",
-          "links": [
-            "https://n.news.naver.com/mnews/article/015/0005360882?sid=101"
-          ]
-        },
-        {
-          "title": "[뉴스팜리포트] 계절근로자 12만명 시대…인력만 늘리고 책임은 떠넘긴...",
-          "source": "newsfarm.co.kr",
-          "date": "12.02",
-          "links": [
-            "http://www.newsfarm.co.kr/news/articleView.html?idxno=103182"
-          ]
-        },
-        {
-          "title": "[속보] 11월 소비자물가 상승률 2.7%…넉달째 하락",
-          "source": "한겨레",
-          "date": "12.02",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE1RVlNtekk1UkE3N3lSN2FnMDZqMjhHVlZwcUJQZkNjLWFzaEF5TjBra2FWemFoSFl5U1FZbDJBS0hQY0pnUlNqUmRFS2NDYmtDS0FzUEpxUHlhVDUtWW81UFRxSXB6bmE4ZE92LWt5ZWRKdw?oc=5"
-          ]
-        },
-        {
-          "title": "까마우에서는 계절 노동이 집을 짓고 사업 자본을 마련하는 데 도움이 되는 수단이 되었습니다.",
-          "source": "Vietnam.vn",
-          "date": "12.02",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGVHYnQweHV5c3YxWkFRTWlqUFhOVEpmSTRoWk90c0xpREIzdzVCU2JYM1dlS0dsOVE0cldMbnEzRmtZb2RQY1BBQ0M5THBiZ0ctTHJMazB3QVRxMXdMcXp1bm5EQklPb0hTd3R1Z1JaQjNyZUdWdEFabEdRMkRrT0ZkWEJEYm80VklvTFk5SkUxMEo4NTdSVU5wSm1SSjNkeTZleXFZM2M?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1680
@@ -3528,6 +3489,22 @@
           "date": "12.13",
           "links": [
             "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160274431576858"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1711
+      ],
+      "sent_at": "2026-12-14 01:38",
+      "items": [
+        {
+          "title": "브로커 판치는 외국인 계절근로자 제도… 실질적 대책 마련 시급",
+          "source": "youngnong.co.kr",
+          "date": "12.13",
+          "links": [
+            "https://www.youngnong.co.kr/news/articleView.html?idxno=72723"
           ]
         }
       ]
