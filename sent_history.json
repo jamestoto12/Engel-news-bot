@@ -1329,14 +1329,14 @@
     "c246d7166688f2c4729a5e4835b69145",
     "40b6da0469d0529f7542d92b60125259",
     "ba0200ed87be546de9233a3b1620e660",
-    "83aec7b02b804923e1aac4ecd3935e27"
+    "83aec7b02b804923e1aac4ecd3935e27",
+    "a65a5e5f12302d56f74854de1c7e0560",
+    "0b6c3594c64d1203dfefc543dc316a2b",
+    "2bf560172a1087c1185587f6f5a6f566",
+    "179570865cfc2365a42c8f5253b85854",
+    "1075f09a1f9f851204ba2964958f5ed4"
   ],
   "titles": [
-    "[사설] 계절노동자 노동권, 지자체가 침해해서는 안 돼",
-    "밀양경찰서 '외국인 근로자 야간 교통사고 예방 캠페인' 개최",
-    "무사증 폐지 논란에...제주 불법체류·외국인범죄 대응 강화한다",
-    "밀양경찰서, 외국인 근로자 밤길 안전위해 자전거 LED등 배부",
-    "농어촌 계절근로자 1만 6천 명 추가 배정",
     "진도군, 외국인 계절근로자 결핵 검진...303명 중 1명 조기 발견",
     "자동차정비 전문 외국인력 20명 한국에 입국",
     "고흥군, 필리핀 대사관과 계절근로자 교육...상시 소통 핫라인 구축",
@@ -1731,125 +1731,16 @@
     "H-2B 비숙련 취업비자 6만여개 추가…한국도 대상국 포함",
     "[오늘의 강화]강화군, 계절근로자 75명 확대·새마을 지도자 350명·화개정원 교육 13명",
     "폐모텔이 농촌 인력난 해법으로…함양형 계절근로자 모델 전국 최우수",
-    "국경 경비대가 외국인 선원들에게 소지품을 돌려주고 있다."
+    "국경 경비대가 외국인 선원들에게 소지품을 돌려주고 있다.",
+    "외국인 계절근로자 관리 사각, 경기도 인권포럼서도 도마…\"광역 보호체...",
+    "함양군, 공공형 계절근로자 운영 성과 빛났다",
+    "괴산군 농가에 힘이 된 계절근로자",
+    "신세계면세점, 4회 연속 소비자중심경영 사업자 지정",
+    "[현장기자석] 강화 들녘 지킨 ‘외국인 계절근로자’"
   ],
   "updated": "2026-12-13",
-  "last_run_kst": "2026-12-13 11:30",
+  "last_run_kst": "2026-12-13 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1678
-      ],
-      "sent_at": "2026-12-02 07:00",
-      "items": [
-        {
-          "title": "완도해양경찰서, 도서지역 외국인 선원 마약 유통망 추적…9명 무더기 검거",
-          "source": "시사의창",
-          "date": "12.02",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jT1NTOWUzQzh0QTQxWGludDVEVldBdjZJYlIwM1hQR2MwcnZsQ0pWekJPbGhvcWtSWTRIbUpEZk0wNEY5eHhheTRUVm1WRnA3STFYYQ?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 선원 노조의견제 유지 번복 논란",
-          "source": "한국해운신문",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMic0FVX3lxTE45R0QxZEZvZ2JLUlk1cjRyNGttbEVDcEZacEQzSzFCZy1RYTZmV002dm1paldtX1ctR3BlQjY0clZIUEVWaTI2U1JSaFhxRW1LN2RuRG1SRElXRF8xYUNJOEJNQjQtaTRfbWdtNExpRjJMbDQ?oc=5"
-          ]
-        },
-        {
-          "title": "계절근로사업 기반 강화 힘쏟아",
-          "source": "nongmin.com",
-          "date": "12.02",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000109773?sid=102",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByT3lXMUJtYklWODhCR0pxdDd6RlJ0eHFmUV9qMW4wcHhSc2dhdG12elhyRndpOV9TNWRBcV9QREI1M2pMeE5NR19TSkJHMVdxUWxfd0NNUDRjQQ?oc=5"
-          ]
-        },
-        {
-          "title": "[Lawyter] 美 비자 심사 '국익 기여' 입증해야",
-          "source": "lawtimes.co.kr",
-          "date": "12.02",
-          "links": [
-            "https://www.lawtimes.co.kr/news/articleView.html?idxno=230019"
-          ]
-        },
-        {
-          "title": "외국인 선원 숙식비 ‘8% 일률 공제’ 멈춰야… 합의 당사자 노조, 수협에 전면 재검토 요구",
-          "source": "더 타임즈 진도",
-          "date": "12.02",
-          "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE42N3pUSnpwdDBtV3RRUUpCVWotTmFONWpoWnRacUlaeUdoX2FrZnFGblFjazdvM3hlRWptNUg3SU9SSzNwR29JcHRubHhiZ0xxZFVLM1VFY19XeHl4dTA0TjNneml3UkFmWFgtZGMwVQ?oc=5"
-          ]
-        },
-        {
-          "title": "김덕현 연천군수, 관서 헌신한 외국인 계절근로자들에게 감사 인사·건강한 귀국 기원",
-          "source": "이로운뉴스",
-          "date": "12.02",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YM1dtODFjR0UtMjFra18ySVdCUTJWVTJ1LS11djFsdlQxVl9td0paT25DYzZkUk96WUFaU2dlcTQ4SWRNTGFIQ1dVOU04Nl9IQ1lWMHYxbWZ2UV9QRGhScjNGVkZhRm8?oc=5"
-          ]
-        },
-        {
-          "title": "이천시의회 김하식 의원 5분 자유발언, “농촌 인력난 해소 위해 외국인 계절근로자 공공숙소 건립해야”",
-          "source": "시사미래신문",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4ySExFbGZ4cW1fZFM5eksxNmJDdmoyczBGT3czNGJQak5MMjJyZ1NIM2JpT1F1M19qQS1IZy1wbHJLd2dyeGoweXBBXy1NS2doSjJiWmxTQ0ZjSjVYdmdYSTM4UQ?oc=5"
-          ]
-        },
-        {
-          "title": "까마우 출신 노동자들은 계절 노동을 위해 한국으로 가서 한 달에 3500만~4500만 VND를 법니다.",
-          "source": "Vietnam.vn",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFDR2RzTmppQko3a2JnUlFmYlp1dHVNc2V2U1p1UE1XLS05dkxmMS1FaGtuMjczYUtuSlRUN2t3QlJrZ3NhNkpWNl9zVGI4MG9jZ0hDUTVnNUgxZUVZZjhwQTEyU052MkxiaUM1ZEhoRkdFNE1CQTZuS3VmUWozTUJnSDJMUmxaX1M5MENUZ0dROFpZSTZab3JQc2RZdHJw?oc=5"
-          ]
-        },
-        {
-          "title": "이천시의원들, 계절근로자 숙소·공공건축 전담조직 제안…농촌·시설 정책 개선 촉구",
-          "source": "팔당유역신문",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE10ay1ZZk9xSUtpUWJvc1pxV05yS0ZUNzc0RnFnbFBhdFg5cG1RYjZfY3NTSGxjYm94T21IdnJUZ2JuMUlhMVdIZUdEY2VBM19GSjhqWENhY0wtaDVEYS1JTXBZNXJGcWk4d19n?oc=5"
-          ]
-        },
-        {
-          "title": "괴산군, 라오스 방문해 계절근로 확대 및 교육·인적 교류 논의",
-          "source": "breaknews.com",
-          "date": "12.01",
-          "links": [
-            "http://www.breaknews.com/1255770"
-          ]
-        },
-        {
-          "title": "한국의 계절 노동자들은 월 4500만~6000만 VND를 번다 | 인테리어와 사회",
-          "source": "Vietnam.vn",
-          "date": "12.01",
-          "links": [
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxNemhQZm40WE1Rak9TenNtb00zaDd2NndWZjFHd25RMTRkRjJHSFN3S2JBcThocXFJZmhpUC14SjdwLUxfWXdkcXRsM1BMcHZPc0V6RXdkN1Rva2hnRVhPZnVVU05LaEVUWlJBMXVUdXVESDNVVnU5Uk1kV3N1VDZOTGgycVZsUlNVb3ZRY20wTDI0TVJqOGptejFlck5kaU1hZ1lQRzIzcUVtR0MxT0FlWXR5Zi1oUG8?oc=5"
-          ]
-        },
-        {
-          "title": "[기자수첩] 외국인 계절근로자, 데려오는 것만이 능사는 아니다",
-          "source": "agrinet.co.kr",
-          "date": "12.01",
-          "links": [
-            "https://www.agrinet.co.kr/news/articleView.html?idxno=409342",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE40Yk9zaUVmVzhjWC1uak5ZMkRWZkhDTk1qc3llbTk5VXYybDZCMk9paVRpY1prOVBrTFlxbER6bVFxNlhWRVJ3aHdpOF8wU25ha3JxV1cxdnNHdnlxdm1sbVlSRnhuTDdLa1dnWg?oc=5"
-          ]
-        },
-        {
-          "title": "남원서 인월파출소, 외국인 계절근로자 범죄예방 홍보",
-          "source": "sjbnews.com",
-          "date": "12.01",
-          "links": [
-            "https://sjbnews.com/news/news.php?number=894170"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1679
@@ -3589,6 +3480,54 @@
           "date": "12.12",
           "links": [
             "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTDJsWEdUX2RfT2EwTHluMld1SkxPejB4eldfV280Rllsb1JnNm1yN1psUEVLa0t1c2xwU283OEgzbnNLcmg2LXV5dzEyYlNUQ0xFM3RKbzhqbFdyX1JQekpHbXZsbTFkbUZJdDl1U1NwUEJDQUY2RmJjMVNvVWlMenQ1aHdFQkZ5UXdvUGhyekk?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1710
+      ],
+      "sent_at": "2026-12-13 18:00",
+      "items": [
+        {
+          "title": "외국인 계절근로자 관리 사각, 경기도 인권포럼서도 도마…\"광역 보호체...",
+          "source": "joongboo.com",
+          "date": "12.13",
+          "links": [
+            "https://www.joongboo.com/news/articleView.html?idxno=363745209"
+          ]
+        },
+        {
+          "title": "함양군, 공공형 계절근로자 운영 성과 빛났다",
+          "source": "newsgn.com",
+          "date": "12.13",
+          "links": [
+            "https://www.newsgn.com/news/articleView.html?idxno=591712"
+          ]
+        },
+        {
+          "title": "괴산군 농가에 힘이 된 계절근로자",
+          "source": "ccdn.co.kr",
+          "date": "12.13",
+          "links": [
+            "https://www.ccdn.co.kr/news/articleView.html?idxno=1117041"
+          ]
+        },
+        {
+          "title": "신세계면세점, 4회 연속 소비자중심경영 사업자 지정",
+          "source": "viva100.com",
+          "date": "12.13",
+          "links": [
+            "https://www.viva100.com/article/20261213500347"
+          ]
+        },
+        {
+          "title": "[현장기자석] 강화 들녘 지킨 ‘외국인 계절근로자’",
+          "source": "siminilbo.co.kr",
+          "date": "12.13",
+          "links": [
+            "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160274431576858"
           ]
         }
       ]
