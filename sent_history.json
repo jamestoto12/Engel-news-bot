@@ -1335,10 +1335,11 @@
     "2bf560172a1087c1185587f6f5a6f566",
     "179570865cfc2365a42c8f5253b85854",
     "1075f09a1f9f851204ba2964958f5ed4",
-    "200a960426f4896b6bd386532c0421db"
+    "200a960426f4896b6bd386532c0421db",
+    "f6267df0955faf5f5950cf1ce8a70a35",
+    "db8367e37c5092ced457c6f7aa9f3eb5"
   ],
   "titles": [
-    "자동차정비 전문 외국인력 20명 한국에 입국",
     "고흥군, 필리핀 대사관과 계절근로자 교육...상시 소통 핫라인 구축",
     "경북 청도군, 첫 외국인 계절근로자 사업 성공적 평가",
     "나주시, 구아구아시장과 계절근로자 입국·현장 배치 논의",
@@ -1737,53 +1738,12 @@
     "괴산군 농가에 힘이 된 계절근로자",
     "신세계면세점, 4회 연속 소비자중심경영 사업자 지정",
     "[현장기자석] 강화 들녘 지킨 ‘외국인 계절근로자’",
-    "브로커 판치는 외국인 계절근로자 제도… 실질적 대책 마련 시급"
+    "브로커 판치는 외국인 계절근로자 제도… 실질적 대책 마련 시급",
+    "농촌 일손 채운 외국인 계절근로자…인권보호는 제자리"
   ],
   "updated": "2026-12-14",
-  "last_run_kst": "2026-12-13 18:00",
+  "last_run_kst": "2026-12-14 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1680
-      ],
-      "sent_at": "2026-12-02 18:00",
-      "items": [
-        {
-          "title": "광주출입국외국인사무소, 보성 계절근로자 80명 대상 교통안전교육 실시",
-          "source": "news.bbsi.co.kr",
-          "date": "12.02",
-          "links": [
-            "https://news.bbsi.co.kr/news/articleView.html?idxno=4122579"
-          ]
-        },
-        {
-          "title": "논산시, 외국인 계절근로자 결핵 조기검진...감염병 예방 강화",
-          "source": "dtnews24.com",
-          "date": "12.02",
-          "links": [
-            "http://www.dtnews24.com/news/articleView.html?idxno=817965"
-          ]
-        },
-        {
-          "title": "트럼프 '강경 이민 정책' 탓에... 美 인구 건국 이후 첫 감소 전망",
-          "source": "hankookilbo.com",
-          "date": "12.02",
-          "links": [
-            "https://n.news.naver.com/mnews/article/469/0000969071?sid=104"
-          ]
-        },
-        {
-          "title": "한국생활개선회 경주시연합회, 외국인 계절근로자에 방한 의류 200여 점...",
-          "source": "dkilbo.com",
-          "date": "12.02",
-          "links": [
-            "https://www.dkilbo.com/news/articleView.html?idxno=563002",
-            "https://www.m-i.kr/news/articleView.html?idxno=2026113",
-            "https://www.kbsm.net/news/view.php?idx=544201"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1681
@@ -3505,6 +3465,23 @@
           "date": "12.13",
           "links": [
             "https://www.youngnong.co.kr/news/articleView.html?idxno=72723"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1712
+      ],
+      "sent_at": "2026-12-14 07:00",
+      "items": [
+        {
+          "title": "농촌 일손 채운 외국인 계절근로자…인권보호는 제자리",
+          "source": "joongboo.com",
+          "date": "12.13",
+          "links": [
+            "https://www.joongboo.com/news/articleView.html?idxno=363745209",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zSkZKZ2dwX21kNTdKamw5Ulpjb3kxVDBpQjZfZW4yZHB0WFlWVXNjUnNDeGFsVDZxWllOOUU4cG95X0JOOEw0TU9qdEhETTVuaXo1ZkdqV0RUWjBYMmVNdFFjbEVSdmxUcjhjLUl5WQ?oc=5"
           ]
         }
       ]
