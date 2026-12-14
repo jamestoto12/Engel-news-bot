@@ -1359,13 +1359,15 @@
     "506e3139f70eebf90f0029a4ec501360",
     "8073dbf704758992063de3b927d79df1",
     "5257dbeca493b439c8e2c212e1bf4f93",
-    "ee4efb4e80d7ea92cff99d9ddb385e63"
+    "ee4efb4e80d7ea92cff99d9ddb385e63",
+    "7d37954a8875b5840429cfde961d800a",
+    "2dc4ad75ad928967c99f5cc985974415",
+    "05904b35d3ecc22208ed437006c86790",
+    "d79d29d2b7229823decee84195f87bd2",
+    "6fc48a1006561bf6b54de8cabd552139",
+    "b321c99af463bbae2e326febcfa6d01f"
   ],
   "titles": [
-    "부산 동오교역, 제주 선주 대상 외국인 선원 인권교육",
-    "보령 앞바다서 조업 중 양망기에 끼어…외국인 선원 사망",
-    "보령 해상서 그물 걷던 외국인 선원, 양망기에 끼어 사망",
-    "충남 보령 해상서 양망기 끼임 사고...외국인 선원 1명 숨져",
     "외국인 선원 관리체계 시급성…실무자들 제도 정비 촉구",
     "캄보디아와 계절근로자 등 협력 확대 추진",
     "베트남 노동자들을 한국으로 계절 노동에 파견하는 프로그램이 조속히 재개되어야 합니다.",
@@ -1761,53 +1763,15 @@
     "홍천군, 베트남 동탑성과 계절근로자 직접 협약",
     "외국인 어선원 36%가 베트남 출신… 수협, 인력 수급 협력 강화",
     "청도군 외국인 계절근로자 선발에 군의회까지 동행?",
-    "1,700명 투입 성과…횡성군, 외국인 계절근로로 농촌 인력난 숨통"
+    "1,700명 투입 성과…횡성군, 외국인 계절근로로 농촌 인력난 숨통",
+    "당진 대호지농협·석문농협, 몽골 현지서 내년도 공공형 계절근로자 31명...",
+    "전북 완주군, 외국인 계절근로 운영 역량 전국 최고",
+    "박형용 지적한 계절근로 운영비 1억5천, 전액 삭감",
+    "제주 어업 현장에 AI 입힌다…선박 안전·외국인 선원 소통 기술 공개"
   ],
   "updated": "2026-12-14",
-  "last_run_kst": "2026-12-14 11:30",
+  "last_run_kst": "2026-12-14 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1682
-      ],
-      "sent_at": "2026-12-03 18:00",
-      "items": [
-        {
-          "title": "성주군, 라오스 계절근로자 전세기로 입국",
-          "source": "tk.newdaily.co.kr",
-          "date": "12.03",
-          "links": [
-            "https://tk.newdaily.co.kr/site/data/html/2026/12/03/2026120350321.html",
-            "https://daily.hankooki.com/news/articleView.html?idxno=1431858"
-          ]
-        },
-        {
-          "title": "\"환전부터 외국인 근로자 월급도 테더로…원화 스테이블코인 도입 시급...",
-          "source": "news1.kr",
-          "date": "12.03",
-          "links": [
-            "https://n.news.naver.com/mnews/article/421/0009325425?sid=101"
-          ]
-        },
-        {
-          "title": "괴산군, 계절근로자 '현지 맞춤 육성' 시동",
-          "source": "ccdn.co.kr",
-          "date": "12.03",
-          "links": [
-            "https://www.ccdn.co.kr/news/articleView.html?idxno=1115334"
-          ]
-        },
-        {
-          "title": "용접 작업 하던 외국인 노동자 감전…병원 이송",
-          "source": "뉴시스",
-          "date": "12.03",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014361464?sid=102",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTE5naDZxSXMzM2NDY2stLThiaGFtbW5NeGlBT3FqUGdMa2U0RUpiakg4cHdDRlFyZWJyclNpN1NzTHpfZHRqQlJ1ME5CZVRYeFFCeXdReVJ6aEp0M2VqRDd1T1p1bmw1R1FlQlFRbW1NMXZhSzZ6TzNwNdIBeEFVX3lxTE5naDZxSXMzM2NDY2stLThiaGFtbW5NeGlBT3FqUGdMa2U0RUpiakg4cHdDRlFyZWJyclNpN1NzTHpfZHRqQlJ1ME5CZVRYeFFCeXdReVJ6aEp0M2VqRDd1T1p1bmw1R1FlQlFRbW1NMXZhSzZ6TzNwNQ?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1683
@@ -3576,6 +3540,48 @@
           "date": "12.14",
           "links": [
             "https://news.google.com/rss/articles/CBMickFVX3lxTE5aN2U4RW45X2FXbFV2SW9hZ3BYeXBPdkhzaVlkRHVwODBBeS1xODY4UlY5Slg2bVRpLUdORlM2NHIyTEk1Mmw5bXFHUU93MW1UMWVjTzhONmpBQUhGWHQwZTg5X0FHM0dFY0VJLXFZaHV3UQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1716
+      ],
+      "sent_at": "2026-12-14 18:00",
+      "items": [
+        {
+          "title": "박형용 지적한 계절근로 운영비 1억5천, 전액 삭감",
+          "source": "옥천신문",
+          "date": "12.14",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFBadjdoTDZSOHNNc1NwUVFvUFE5NXpfd0xrWmNnZTdIdk0yZmdFbVlpS0NkbXNMU3BPYlRHWExYcE41NEFrcEI5b0hSQW1JR3JEWWdNVUZvUFItdmRMdjJnOE1sUm9vMzVhLVE?oc=5"
+          ]
+        },
+        {
+          "title": "당진 대호지농협·석문농협, 몽골 현지서 내년도 공공형 계절근로자 31명...",
+          "source": "nongmin.com",
+          "date": "12.14",
+          "links": [
+            "https://n.news.naver.com/mnews/article/662/0000110663?sid=102",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbldfVUZ2cnIydld2azZSRkdwLU1GWTdkemQ1WWIxdFkwTmRWNEhmdXgtLVpHRk9zR0Zmd2o5QWZoOUoxZmtGNW5GTDdzR216WVFZYWNuQUZwQQ?oc=5"
+          ]
+        },
+        {
+          "title": "전북 완주군, 외국인 계절근로 운영 역량 전국 최고",
+          "source": "전업농신문",
+          "date": "12.14",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QTzUyVElScDV4LTlkdWUxYmhMMTRsQkE4YzlaU2d3dUM1VldyOF9DLWp5Si01a1EzV1RoLWRoNUEtUHZKa3JfTHFzd2hFdW9nYXhydnF3Y0syQnRxRTlqaEwxSS1sWTFBSnln?oc=5"
+          ]
+        },
+        {
+          "title": "제주 어업 현장에 AI 입힌다…선박 안전·외국인 선원 소통 기술 공개",
+          "source": "jejunews.com",
+          "date": "12.14",
+          "links": [
+            "http://www.jejunews.com/news/articleView.html?idxno=2229417",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tX3YzaHNrenNxTnloNlpsRXQycjN1MVhxWUg4MjdSa3ZyX3h5VFEyWjBMWDZNV3FfZ2drV3o5bjFrcS0xaWxWY1JxZ3VGekxKLTU1bFY3YmNqaHNkU083Q1ZQWUxiaEdXMl9jWA?oc=5"
           ]
         }
       ]
