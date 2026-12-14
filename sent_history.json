@@ -1337,18 +1337,31 @@
     "1075f09a1f9f851204ba2964958f5ed4",
     "200a960426f4896b6bd386532c0421db",
     "f6267df0955faf5f5950cf1ce8a70a35",
-    "db8367e37c5092ced457c6f7aa9f3eb5"
+    "db8367e37c5092ced457c6f7aa9f3eb5",
+    "30de4b82237f571055c92e4b6d3f0561",
+    "accec05ed998e30fa70bd2a03cef525e",
+    "d9d7b1c03ae193f401f6cccaadc1fcfa",
+    "511891e008fb0e6002f26de86c746dc4",
+    "9b9c55ec5ba1f4e6c9f5625323956553",
+    "d1734e1a3c010d1cee7846dc87bff15f",
+    "1363612a6620f19ebb5ebc7d66c2932b",
+    "20652f6505997aa3e8df86e0dce7e89a",
+    "95fa5f481af6a0550b4d53db6e971e7b",
+    "c3b1f27b97989a54037b6f7416383c21",
+    "5754fc87c1e078e5fa3b7b74d78a2d05",
+    "8893e4280a9b66ad4c7c05ff28dd7399",
+    "a1de635d6a3ad28b7269e23d2fdceee3",
+    "8ce41a423d1cb924bfc4153efd6a6ee0",
+    "0775848e854de3c5a29ed3afe8d5cee8",
+    "82f810041b47d785926dc39ac84a2992",
+    "5539822bf40072ea4ae73d83235a2270",
+    "4559f22ab635d1228aef34f06bd8fc98",
+    "506e3139f70eebf90f0029a4ec501360",
+    "8073dbf704758992063de3b927d79df1",
+    "5257dbeca493b439c8e2c212e1bf4f93",
+    "ee4efb4e80d7ea92cff99d9ddb385e63"
   ],
   "titles": [
-    "고흥군, 필리핀 대사관과 계절근로자 교육...상시 소통 핫라인 구축",
-    "경북 청도군, 첫 외국인 계절근로자 사업 성공적 평가",
-    "나주시, 구아구아시장과 계절근로자 입국·현장 배치 논의",
-    "[전남광주소식]전남농협, 계절근로자 안전 '구급함 비치' 등",
-    "연천군, 외국인 계절근로자 고용주 교육 실시… 농업인 118명 참석",
-    "속초해경 고성해역서 물에 빠진 외국인 선원 구조",
-    "나주시-필리핀 구아구아시, 농촌 인력난 해소 위한 계절근로 협력 지속",
-    "나주시, 외국인 계절근로자 확보 필리핀 지방정부 협력",
-    "보령 앞바다서 그물 끌어올리던 외국인 선원 장비에 끼어 숨져",
     "부산 동오교역, 제주 선주 대상 외국인 선원 인권교육",
     "보령 앞바다서 조업 중 양망기에 끼어…외국인 선원 사망",
     "보령 해상서 그물 걷던 외국인 선원, 양망기에 끼어 사망",
@@ -1739,28 +1752,20 @@
     "신세계면세점, 4회 연속 소비자중심경영 사업자 지정",
     "[현장기자석] 강화 들녘 지킨 ‘외국인 계절근로자’",
     "브로커 판치는 외국인 계절근로자 제도… 실질적 대책 마련 시급",
-    "농촌 일손 채운 외국인 계절근로자…인권보호는 제자리"
+    "농촌 일손 채운 외국인 계절근로자…인권보호는 제자리",
+    "횡성군, 외국인 계절근로자 1,732명 운영 마무리⋯농촌 인력난 해소",
+    "곡성군-곡성농협, 계절근로자 활용 인력난 해소 잇단 성과",
+    "“농번기 인력 걱정 던다”…홍천군, 베트남과 계절근로자 협력 확대",
+    "의성군, 공공형 계절근로센터 운영 농협 3곳, 의성쌀로 이웃사랑 실천",
+    "신세계·신라면세점·코웨이·샘표·동서식품, '소비자중심경영' 내재화",
+    "홍천군, 베트남 동탑성과 계절근로자 직접 협약",
+    "외국인 어선원 36%가 베트남 출신… 수협, 인력 수급 협력 강화",
+    "청도군 외국인 계절근로자 선발에 군의회까지 동행?",
+    "1,700명 투입 성과…횡성군, 외국인 계절근로로 농촌 인력난 숨통"
   ],
   "updated": "2026-12-14",
-  "last_run_kst": "2026-12-14 07:00",
+  "last_run_kst": "2026-12-14 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1681
-      ],
-      "sent_at": "2026-12-03 07:00",
-      "items": [
-        {
-          "title": "외국인 선원 관리, 새해부턴 정부가 직접 맡는다",
-          "source": "busan.com",
-          "date": "12.02",
-          "links": [
-            "https://n.news.naver.com/mnews/article/082/0001410123?sid=101",
-            "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtMlV3VW9TNTZTWXBlMlN0bS1CbmpwY3p0WU45WEw1NXdDcUpadW43YzhsQm04aGU3cU1BR2U0eFhKR2luck9ud1owRk5IQjdyemc3U2RVazRFZWt5cmtObmNmZXdxd1JGX0FoSnFRZlZjNUxB?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1682
@@ -3482,6 +3487,95 @@
           "links": [
             "https://www.joongboo.com/news/articleView.html?idxno=363745209",
             "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zSkZKZ2dwX21kNTdKamw5Ulpjb3kxVDBpQjZfZW4yZHB0WFlWVXNjUnNDeGFsVDZxWllOOUU4cG95X0JOOEw0TU9qdEhETTVuaXo1ZkdqV0RUWjBYMmVNdFFjbEVSdmxUcjhjLUl5WQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1715
+      ],
+      "sent_at": "2026-12-14 11:30",
+      "items": [
+        {
+          "title": "횡성군, 외국인 계절근로자 1,732명 운영 마무리⋯농촌 인력난 해소",
+          "source": "kwnews.co.kr",
+          "date": "12.14",
+          "links": [
+            "https://n.news.naver.com/mnews/article/087/0001237657?sid=102",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyVGd5Uk5maUcyTHZSb1hacFVzdExpMFJvRXdMcUJUV1RuVW53eGZJbFpIT1ZEMmRhaW5LUXlJeFZ2ejdLVnNzSnIzVDJIZ1pMZ29wV2ZaekttdmfSAWBBVV95cUxNQ0NQWWF5MC1mTFJjbEtkWkJzanNQZG1Db1hkUHZrMlMtSUYzWXBJa3A4TFNkYXJFY1hKaVUyd1A5OWZOWU04aVJFSEtMN09GbnpOdmZyLWE3RlpIa2hTbTY?oc=5",
+            "https://n.news.naver.com/mnews/article/001/0016497172?sid=101",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hU21nT1Y1cExWa3AwUFRvUUpUeVE0cHY0MWpaeWY1Vm82Q21zYTN4SUZyRHAwREFWaEdaODI0RDFfVXEwOHNvY2E0ajRxbHpsMzgzNmFUVXhLaFNBRzk1QkN4SmhlX0NNMWptRGJDRG3SAXRBVV95cUxOQWFramFlbTJqV3pfcnFvb01kREE0NVV5anFxZnF6OTNpdEhhd0FoR04zR09aVFhtbVNQZWFfUlM5WXZhVG0yLXh0YXZVVTBkZ09ZYUQtY3pDdDNHX3R0eTBjUzlWS1BXdFAzZkozVktkNThYNQ?oc=5",
+            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503881",
+            "https://www.sentv.co.kr/article/view/sentv202612140054"
+          ]
+        },
+        {
+          "title": "곡성군-곡성농협, 계절근로자 활용 인력난 해소 잇단 성과",
+          "source": "greened.kr",
+          "date": "12.14",
+          "links": [
+            "https://www.greened.kr/news/articleView.html?idxno=357350",
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80OWo0MDlsS29yQVpVcmpnMU9LV1JjeENYQlJrbnFlT2plWEFYNjZqTEhIbVJ4b0JrbjQ5MnFSQkt6VnQ4aUhWYTlRMFBjVjJqa2RueVl1MFU0RUFzNWEwaVJYbFUtQXMx?oc=5"
+          ]
+        },
+        {
+          "title": "“농번기 인력 걱정 던다”…홍천군, 베트남과 계절근로자 협력 확대",
+          "source": "http://www.reporternside.com/",
+          "date": "12.14",
+          "links": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE16aFlJUDNwYmx5ZERLNVRkOHFwdHR4Yk80Tm9wVXFVN2VaOWpiMExVR29UOWdXdVg3Z1oxR1pkLTBVT3VoZU1GYkstNV9oSXdTa21mcDg0RGQ3dWYtc3UwZFBwc1ZLdzdGZUNrNXUyLWdGZw?oc=5"
+          ]
+        },
+        {
+          "title": "의성군, 공공형 계절근로센터 운영 농협 3곳, 의성쌀로 이웃사랑 실천",
+          "source": "내외일보",
+          "date": "12.14",
+          "links": [
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Cam56Rk5lR1lwUWx3aGdvT0pkOE12dDBGeHpXTE9vWmZaV3FBT3Q5WGFHQkg4bHR2OE1qeEdaaC1wUDJlRXl4aHdfT19fMmJZWk1jbnNvcDNCbGRqbTU5VkthTS1GVkFBVXhMYlY4bw?oc=5"
+          ]
+        },
+        {
+          "title": "신세계·신라면세점·코웨이·샘표·동서식품, '소비자중심경영' 내재화",
+          "source": "srtimes.kr",
+          "date": "12.14",
+          "links": [
+            "http://www.srtimes.kr/news/articleView.html?idxno=220219"
+          ]
+        },
+        {
+          "title": "홍천군, 베트남 동탑성과 계절근로자 직접 협약",
+          "source": "enewstoday.co.kr",
+          "date": "12.14",
+          "links": [
+            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503882",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxRXg2dTlWSmlVNkZ0YlU1dGRVTDlMbkJ5alNBZFF2djhwX2JaaTdYcDZqZ2ZjTlVXZ1dlRU51cVdKSFY5R3FwdG5zMDFaYndxMDVtNUlFQl8tSDlqRUNPamZvdGNka0Z4QlNNYlJpNErSAXRBVV95cUxOOG1OdTRTREIwU1NEbVFYZE5CbFpNcHBONmloV3doay1QTTgzbTNiM2E5V2JUNkpNbUFNcVBWMkpERWNzbGROTEhsb0pqM3hlUHRhWXp4dm5IVTdHY3IxT0hmR2JoejBrMTdFYXdyZHJkbXRQMw?oc=5",
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sc1BCZ3hhUjlkRVVsQWZhM1UwOXB6eE5Yc3QyR3lwbDl6bkZLZ2tXYVRVVUZGa0RzTGVmRGlyV0t0VWVCclRnd19BSC02VVV0YUpJQ0FLeFhtck9PVE9odFFyMkRVOHNwZmdtOFdOQi1wWGIw?oc=5"
+          ]
+        },
+        {
+          "title": "외국인 어선원 36%가 베트남 출신… 수협, 인력 수급 협력 강화",
+          "source": "the-biz.co.kr",
+          "date": "12.14",
+          "links": [
+            "http://www.the-biz.co.kr/news/articleView.html?idxno=733369"
+          ]
+        },
+        {
+          "title": "청도군 외국인 계절근로자 선발에 군의회까지 동행?",
+          "source": "g-enews.com",
+          "date": "12.14",
+          "links": [
+            "https://www.g-enews.com/view.php?ud=2026121408371212997d9ce08d08_1",
+            "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVdmQkdnRHI5ZW1WMmh3LVV4VVhxQm5lLWhDMUR2dUN5SEx3dDM0a3FSVzJhQWxMVDlkdWRUaXRGbGJNWlpDQjlEUF9DQVVvV3VsM1p2MXRYa3loRU5qSVdSQXF5M1d5d09PdklrejU4ckN5eFI5b0RZZXJ2bGdULTU5V3g?oc=5"
+          ]
+        },
+        {
+          "title": "1,700명 투입 성과…횡성군, 외국인 계절근로로 농촌 인력난 숨통",
+          "source": "www.reporternside.com",
+          "date": "12.14",
+          "links": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE5aN2U4RW45X2FXbFV2SW9hZ3BYeXBPdkhzaVlkRHVwODBBeS1xODY4UlY5Slg2bVRpLUdORlM2NHIyTEk1Mmw5bXFHUU93MW1UMWVjTzhONmpBQUhGWHQwZTg5X0FHM0dFY0VJLXFZaHV3UQ?oc=5"
           ]
         }
       ]
