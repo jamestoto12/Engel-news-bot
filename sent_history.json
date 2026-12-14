@@ -1365,16 +1365,21 @@
     "05904b35d3ecc22208ed437006c86790",
     "d79d29d2b7229823decee84195f87bd2",
     "6fc48a1006561bf6b54de8cabd552139",
-    "b321c99af463bbae2e326febcfa6d01f"
+    "b321c99af463bbae2e326febcfa6d01f",
+    "52c0bf8544d194cdbb69062feb1ce3a7",
+    "22d23902fadd7ccb71a347c3b5a85629",
+    "744c8d0e103c90dc02af52f803fa5d91",
+    "ba6784c55d8f7d5aec268951d31a95a1",
+    "c02fce0ae1201b60c2e0ef8dc27f24a1",
+    "31db0b9334754bebb6fb359a1dc300a1",
+    "f79b8ceabac93d3e3700057476797899",
+    "574a34c4d05140a643b5c3620fcbf34f",
+    "88783422a5d8c8eb4f1a91bdc5c03736",
+    "36f9897caffeed7929c0710950275c35",
+    "a65233e13ebecd114ca34a9d22b424eb",
+    "f8bdb5b8857375857f807004618a2d88"
   ],
   "titles": [
-    "외국인 선원 관리체계 시급성…실무자들 제도 정비 촉구",
-    "캄보디아와 계절근로자 등 협력 확대 추진",
-    "베트남 노동자들을 한국으로 계절 노동에 파견하는 프로그램이 조속히 재개되어야 합니다.",
-    "2026년 E-9 비자 마지막 접수, 교육 이수 사업장이 배정 경쟁에서 앞선다",
-    "청도군 공공형 계절근로자 첫 시행, 농가 인건비 2억 원 절감·28명 전원 무사 귀국",
-    "무안 계절근로자 숙소 화재…9516만원 재산피해",
-    "무안 계절근로자 숙소서 화재…인명 피해 없어",
     "무안 계절근로자 숙소서 불…주택 2동 태워 9500만원 피해",
     "충남도, 캄보디아 계절근로자 도입 협의",
     "캄보디아와 손잡은 충남도, 계절근로자 확대",
@@ -1767,68 +1772,18 @@
     "당진 대호지농협·석문농협, 몽골 현지서 내년도 공공형 계절근로자 31명...",
     "전북 완주군, 외국인 계절근로 운영 역량 전국 최고",
     "박형용 지적한 계절근로 운영비 1억5천, 전액 삭감",
-    "제주 어업 현장에 AI 입힌다…선박 안전·외국인 선원 소통 기술 공개"
+    "제주 어업 현장에 AI 입힌다…선박 안전·외국인 선원 소통 기술 공개",
+    "당진시, 농사 지원을 위한 몽골 우수 계절근로자 선발",
+    "부안군·(재)행복한지역발전재단, 베트남 라오까이성서 계절근로자 선발 현지 면접",
+    "홍천군 베트남 계절근로자 도입…농촌 인력난 대응",
+    "급여 부당 공제…“외국인 노동자 차별” 논란",
+    "이 대통령, 중국 이어 필리핀도 무비자 입국 추진... 외국인 관광객 유...",
+    "외국인 선원 고용 의견서 제출 폐지 수순에 선원노련 반발",
+    "충북도, 타지키스탄과 계절근로자 도입 협력 논의"
   ],
-  "updated": "2026-12-14",
-  "last_run_kst": "2026-12-14 18:00",
+  "updated": "2026-12-15",
+  "last_run_kst": "2026-12-15 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1683
-      ],
-      "sent_at": "2026-12-04 07:00",
-      "items": [
-        {
-          "title": "계절근로사업 문턱 낮춰 ‘호응’",
-          "source": "nongmin.com",
-          "date": "12.04",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000109941?sid=102",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82d0Q1bjBfMTQ5SkZDRjNwMmxTdmQ5QW5HMEUxMVRBV0lBZ0k1TjViUjJweGF5a2tveUhHS2o4RTZNWEY5ck9oblB3UV9pNnVuZm5IUTFhMXVvZw?oc=5"
-          ]
-        },
-        {
-          "title": "괴산군, 캄보디아 왕립농업대·중원대와 손잡고 계절근로자 현지 양성",
-          "source": "enewstoday.co.kr",
-          "date": "12.03",
-          "links": [
-            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500570"
-          ]
-        },
-        {
-          "title": "서귀포시, 외국인 계절근로자 조기적응 의무교육 국적별 실시",
-          "source": "뉴스미터",
-          "date": "12.03",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fWUtDSGRPZnlaMFN3QlRzTXdwM2plYmJpd2JMd0FVVXZjSk8tZHJPUjhqRkhqSGdzdEVrNTBnWXFHX3BZWVR3QWdOaVQ5eWpB?oc=5"
-          ]
-        },
-        {
-          "title": "“연근해 어선 외국인 선원 숙식비 실비정산 합의 지켜라”",
-          "source": "kookje.co.kr",
-          "date": "12.03",
-          "links": [
-            "https://n.news.naver.com/mnews/article/658/0000163023?sid=101"
-          ]
-        },
-        {
-          "title": "HD현중 외국인 노동자 19명 재계약 거부…노조 철회 요구 : 사회",
-          "source": "재경일보",
-          "date": "12.03",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRFJOSWFQZkc5OVRnNlBCNlY5MjQ5ZUNDNG9OOHRzcHBQMmtNMVh4OUl5WDQxS25BZlFPLWNha1dEdGRpbzg0QThCQQ?oc=5"
-          ]
-        },
-        {
-          "title": "강원농협, 농촌인력중개사업 우수직원 워크숍…외국인 근로자 보호·운영 역량 강화",
-          "source": "미디어인뉴스",
-          "date": "12.03",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SVlpfamk5UWRyS2poYW5kXzJfc3MyRTctTEZyYkV5b21pdkQtMHZTMG41S3llcHdYVUVDcDdvdGREcC13YUtneFY5b2MyYkVDaXpDUHUzc1dQXzBKQUtySHNGdEJ2aVFyX2dVODlR?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1684
@@ -3582,6 +3537,75 @@
           "links": [
             "http://www.jejunews.com/news/articleView.html?idxno=2229417",
             "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tX3YzaHNrenNxTnloNlpsRXQycjN1MVhxWUg4MjdSa3ZyX3h5VFEyWjBMWDZNV3FfZ2drV3o5bjFrcS0xaWxWY1JxZ3VGekxKLTU1bFY3YmNqaHNkU083Q1ZQWUxiaEdXMl9jWA?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1717
+      ],
+      "sent_at": "2026-12-15 07:00",
+      "items": [
+        {
+          "title": "급여 부당 공제…“외국인 노동자 차별” 논란",
+          "source": "KBS",
+          "date": "12.14",
+          "links": [
+            "https://n.news.naver.com/mnews/article/056/0012313048?sid=102",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83dWNSZFNqTUxqWTdIbnpRZDFBNjF5RnhYOW5oSWZfc2FzazZRR2tLRHRWVDltNndDRVlrZDBVbEdJU3pqdVZHc2lmbUtobDdlb1VzdFpuSDQ4dkU?oc=5",
+            "https://n.news.naver.com/mnews/article/056/0012312998?sid=101",
+            "https://n.news.naver.com/mnews/article/056/0012312909?sid=102",
+            "https://n.news.naver.com/mnews/article/056/0012312873?sid=102"
+          ]
+        },
+        {
+          "title": "외국인 선원 고용 의견서 제출 폐지 수순에 선원노련 반발",
+          "source": "laborplus.co.kr",
+          "date": "12.14",
+          "links": [
+            "https://www.laborplus.co.kr/news/articleView.html?idxno=42004",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TeFhsUTVXQXRCTmlqenV2MnJxdVFldzU4WW1UQmFlYVdLREczNWYxYUNJbkg3RnFWUzFfQkpFQUpoTlVZSmZtMUhVS3otSjJBSmpiVFRCQ09GMW14Tmg4LU5KenR2NTEzRldRal9R?oc=5"
+          ]
+        },
+        {
+          "title": "당진시, 농사 지원을 위한 몽골 우수 계절근로자 선발",
+          "source": "중도일보",
+          "date": "12.15",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE41YU9DNF82Zkx3dk9LOUJ2eHQyWHcxYWhoSFUzbVI1MG4yeU53V19lOFk0SDVmTGpoSGYtdF9lZlkwc3g0UF9hQkZpRDdBLUVuYWVDeXJ5T3A4eTdsOWlSaHdKVklzbVJPTXZDTw?oc=5"
+          ]
+        },
+        {
+          "title": "부안군·(재)행복한지역발전재단, 베트남 라오까이성서 계절근로자 선발 현지 면접",
+          "source": "한국소통투데이",
+          "date": "12.15",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0VXY0WFJ2V29FY3EyaFdNM1U1aUctN3RXRmNXVVZwbkVqS0FFZU0zLVViLTBhYUZLNWEyRmpqY2ZmT21tQUxLalY4bnExbjJ6ckY0TVB4N0MwT1E?oc=5"
+          ]
+        },
+        {
+          "title": "홍천군 베트남 계절근로자 도입…농촌 인력난 대응",
+          "source": "kado.net",
+          "date": "12.15",
+          "links": [
+            "https://n.news.naver.com/mnews/article/654/0000217040?sid=102"
+          ]
+        },
+        {
+          "title": "이 대통령, 중국 이어 필리핀도 무비자 입국 추진... 외국인 관광객 유...",
+          "source": "ggilbo.com",
+          "date": "12.14",
+          "links": [
+            "https://www.ggilbo.com/news/articleView.html?idxno=1198733"
+          ]
+        },
+        {
+          "title": "충북도, 타지키스탄과 계절근로자 도입 협력 논의",
+          "source": "ccdn.co.kr",
+          "date": "12.14",
+          "links": [
+            "https://www.ccdn.co.kr/news/articleView.html?idxno=1117572"
           ]
         }
       ]
