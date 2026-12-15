@@ -1422,13 +1422,13 @@
     "4ce3a0358b4e421e494d18b5d44a16cc",
     "ce2d4e7a95eac7b9dae372714efe2492",
     "7f721a7649f82075f46f84d3b8178ebb",
-    "325a7bfcf90227136c1159516b0d7146"
+    "325a7bfcf90227136c1159516b0d7146",
+    "3f108f3cce5576a704ae7a44d220a326",
+    "6449b4dd451d7f709ebb4aa7739984d1",
+    "6670b0067a7faf24802b92ac8d4b850e",
+    "4e2f3e8a46ed77b41d1d756c9681e017"
   ],
   "titles": [
-    "남해군, 외국인 계절노동자 72명 추가 입국",
-    "[횡성뉴스] 횡성군-라오스, 외국인 계절근로자 송출 변경 체결",
-    "남해군, 하반기 농업분야 외국인 계절근로자 2차 입국",
-    "[남해군 소식] 지방자치 혁신 복지부문 '대상'-라오스 계절근로자 입국",
     "[사설] 외국인 근로자, 장기 근속 제도화 필요하다",
     "새마을문고 고령군지부, 외국인 계절근로자 대상 사랑의 옷 나눔 행사 개최",
     "KMI, 수산 인력 확보·청년 정착 해법 모색",
@@ -1824,35 +1824,15 @@
     "[거창군 소식] 북부농협 '계절근로자' 우수기관-농기계임대 농축산부장...",
     "농촌 인력난 해법은 계절근로자 '현지 직구'",
     "관광객 유치하려고 도입한 '무비자 제도'인데… 오늘(15일) 법무부가 공...",
-    "“중국인이 대부분” 거의 못 잡는다…제주 찍고 스며든 무비자 불법체..."
+    "“중국인이 대부분” 거의 못 잡는다…제주 찍고 스며든 무비자 불법체...",
+    "외국인 노동자 경제 파급력 1조 훌쩍…고용안정은 '제자리'",
+    "외국인력 권익보호 해법은 통합지원·제도 개선…로드맵 길 찾는다:동아경제신문 & daenews.co.kr",
+    "경제 이슈: 미국 11월 소비자물가는 전월보다 0.1% 내렸고, 12개월 상승률은 3.7%입니다",
+    "외국인력 없으면 지역경제 마비…불법체류·고용의 딜레마"
   ],
-  "updated": "2026-12-15",
-  "last_run_kst": "2026-12-15 18:00",
+  "updated": "2026-12-16",
+  "last_run_kst": "2026-12-16 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1686
-      ],
-      "sent_at": "2026-12-05 07:00",
-      "items": [
-        {
-          "title": "\"외국인력 도입 올해 이상 원해\"…중기 94.5% '적정 체류 6.3년'",
-          "source": "jeonmin.co.kr",
-          "date": "12.05",
-          "links": [
-            "http://www.jeonmin.co.kr/news/articleView.html?idxno=451718"
-          ]
-        },
-        {
-          "title": "1시간 멈추지 않은 코피…군산해양경찰서, 외국인 선원 긴급 이송",
-          "source": "타파인",
-          "date": "12.04",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BV1pYVXRNUWtLYkpwSVpVQnZMenJheG1NRENucnY4bmxLV0RfVXRwc0tjdVU0X3FsazlxalBKX3hwYTJPbXRpbDZXdTY2U3BHdUROdTcyOUM?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1687
@@ -3595,6 +3575,46 @@
           "date": "12.15",
           "links": [
             "https://www.wikitree.co.kr/articles/1183383"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1722
+      ],
+      "sent_at": "2026-12-16 07:00",
+      "items": [
+        {
+          "title": "외국인력 없으면 지역경제 마비…불법체류·고용의 딜레마",
+          "source": "법치뉴스",
+          "date": "12.15",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiZ012M2l6RXpEektVRlZqMWl2VWx4cXg3ZXRSaHB4dnlydkVvX0Vpb1dGMDNQZzRIejcyVjllVkxKVldzQWVpdmRPVTJoVHl6WG9ITlE5aUNFQXNhWEVLMi02LUvSAWhBVV95cUxQN2hFX2RPdUtrSG9NNGlCRWZyUjdna2Fid1VfNUVwXy1tOG1hN0EzV3Yyc1FzMjRLbEpNekhRMXdtWV81T0FTUHNETWpoVVFHUV9UZHkzZjJMa21OVVJzLUE2SUdlZWVSSw?oc=5"
+          ]
+        },
+        {
+          "title": "외국인 노동자 경제 파급력 1조 훌쩍…고용안정은 '제자리'",
+          "source": "kado.net",
+          "date": "12.16",
+          "links": [
+            "https://n.news.naver.com/mnews/article/654/0000217342?sid=102"
+          ]
+        },
+        {
+          "title": "외국인력 권익보호 해법은 통합지원·제도 개선…로드맵 길 찾는다:동아경제신문 & daenews.co.kr",
+          "source": "동아경제",
+          "date": "12.15",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nNE5nYVliRnBBTld1MGZUMXRZRVVmZHUxaFVfZFJYN0FEX0xQS3E2cWFTWEVGSHc1Yjg2Q2VCcUVNSng1QkHSAWJBVV95cUxNOGxTcnh5ODRBTTJYdG5wS2NSakhGTkpYeWtuREJlQ3RHQWF1WUJmU0dxRDB2eTFsS0pPTVc3eXo3dlpUM3ZxdnVJYzZtSm1tdUZ3MkZJalVVYkREcVJlekpEdw?oc=5"
+          ]
+        },
+        {
+          "title": "경제 이슈: 미국 11월 소비자물가는 전월보다 0.1% 내렸고, 12개월 상승률은 3.7%입니다",
+          "source": "네이버 프리미엄콘텐츠",
+          "date": "12.15",
+          "links": [
+            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUh5RHdLd0RhQUhCclNjOG5QLVdrVGlwcE1WQmpKSmhRbWZyR2JqOUg2Wm5DR0JJM0ZtSW0xRTl0eHRIMkJobk9kaDBWTHlibG9JWlVFMGpLOG1uQlN1MGlpQzQtWW1XQnEwU2x6bS0tbVE1SlJzMlhuMl80VzlnUVFKUzA2ZnY1SzhvLS1OMU9vZTZzdmYzV184RQ?oc=5"
           ]
         }
       ]
