@@ -1443,13 +1443,13 @@
     "646c2e62d9914d641617a576f605f239",
     "8856d8e64740a424ffff9b3367cb68fe",
     "457c4bc45ffb3137488ce8b225867e73",
-    "a37cf70b2b0be961b3b8c5831f503e61"
+    "a37cf70b2b0be961b3b8c5831f503e61",
+    "84455823305d42e69600c110abbb9ac3",
+    "40d989fa19d13ed5db973af9fe6e0238",
+    "8e823d0c338cf40ef3ed9e465e6d339a",
+    "3eb1d351d6c9ccc507384932315df69e"
   ],
   "titles": [
-    "[JOB현장에선] 외국인력 배정에 ‘인권교육 가점’…사업장 변화로 이어...",
-    "한국의 계절 노동: 베트남 노동자들의 삶의 질 향상을 위한 더 많은 기회 제공.",
-    "독일 농업 계절근로자 최저임금 면제 폐지 논의, 한국 농촌 인력시장에 던지는 질문",
-    "농촌은 일손 부족에 신음하는데···진주시 계절근로자 정책 전환 시급",
     "통영 찾은 인도네시아 대사관 방문단… 외국인 선원 권익 증진 협력 약...",
     "“외국인 선원도 함께 땀 흘리는 동료” 경남 선원단체 인권·노동환경...",
     "거창군, 외국인 근로자 지원 정책 상생 모델로 전국이 주목",
@@ -1845,28 +1845,15 @@
     "화순군의회 공공형 계절근로硏, 화순형 모델 제시",
     "화순군의회, '공공형 계절근로·공동숙소 해법 제시'... 정책연구 최종...",
     "서산시, 공공형 외국인 계절근로 사업… 농번기 ‘일손 지원 1만 8,300여 건’",
-    "서산시, '공공형 계절근로 농협 3개소 확대'... 농번기 인력난 해소 총력"
+    "서산시, '공공형 계절근로 농협 3개소 확대'... 농번기 인력난 해소 총력",
+    "호아박 면 경찰은 2016년부터 2027년까지 커피 수확에 참여하는 계절 노동자들의 거주 관리를 강화하고 있습니다.",
+    "화순군의회 외국인력·공공형 계절근로 연구회, 최종보고회 성료",
+    "한국에서 계절 근로자를 모집하기 위한 면접.",
+    "[경남도] 《심층분석》 '경남 농촌인력 정책' 확장성 성과와 과제...일손 늘리고 생활 잇고 '계절근로 · 인력중개 · 기숙사 정책' 전국 주목"
   ],
-  "updated": "2026-12-16",
-  "last_run_kst": "2026-12-16 18:00",
+  "updated": "2026-12-17",
+  "last_run_kst": "2026-12-17 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1689
-      ],
-      "sent_at": "2026-12-06 18:00",
-      "items": [
-        {
-          "title": "성주군, 참외 영농철 앞두고 라오스 계절근로자 180명 도입",
-          "source": "kyongbuk.co.kr",
-          "date": "12.06",
-          "links": [
-            "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093222",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZ1hScGNuMm0tblNqWE5YaDlKdGJ0ZWZ3dFI4d2h4MkVOS25wcHMxektleFhpRGc1UVUxUVIwNzFHR0hDdFBMbDYyUVgzMU4takhya1libVFyRlRraGNhTXk4a09aajBDY25VQWpYOA?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1690
@@ -3692,6 +3679,46 @@
           "links": [
             "https://www.newsworker.co.kr/news/articleView.html?idxno=519990",
             "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FX2ItUEMtSmV0OFpfaTdONWtFeVRZV1FCREV0NVFZaDFNelQ4UHZHQWZTLTRLOGNiblo4UUVRQTh0bWM3YmU5RDNoc0hkdDFDU1VCd1R1TDhvRU1QVnVtUVlKYnFSRzdXTElCMkNwZjbSAXRBVV95cUxNQWxNVTdHRVQxeXlwU0VNVEdmdGVHeHNCSWQ2MGRlT2p6YUo0TXJzMlVTNEJIRExPRTV0R0hKWllZemJEUHlmdEFwbWMzdlpoTmtjQUNfWldMTjFkdUcySTR0VERXY2U2VXpMY255ckhEdlhwaw?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1729
+      ],
+      "sent_at": "2026-12-17 07:00",
+      "items": [
+        {
+          "title": "호아박 면 경찰은 2016년부터 2027년까지 커피 수확에 참여하는 계절 노동자들의 거주 관리를 강화하고 있습니다.",
+          "source": "Vietnam.vn",
+          "date": "12.16",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObjNhRlVzT1RubnB4eGZDeEgwelVWNkhwS0R1LUd0YjNPMW1CRGkxS2J2SDJCblFSWDFDQWtSYlIzVGhUc3JVYThEaVAwOWJDMS13cXc3OWxzelJ1XzhTR1J0MFN0blZnUVRMVzl1M2N1aElSRVZ5VVM1ZVIwQlIzSXVSbTNRRjhQTTZBcW5wd3IzdnNfSC1yVmpleF9OSkVEVEFFcVpEMXVKOUVkM1N5cTBSWHhjTkRaajBQVFVkQzNfazc4V2hRSw?oc=5"
+          ]
+        },
+        {
+          "title": "화순군의회 외국인력·공공형 계절근로 연구회, 최종보고회 성료",
+          "source": "웹이코노미",
+          "date": "12.16",
+          "links": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWEVQOWtJRHZaUWFEbE95T09fZzBVdkM1cXJuZ3lNWnVNdmpmNW0xSUg2T1NBLW9kYVhfaTluMi04d2p3ckZaQVd0MjFraVo1VG5oa2d6YXpFbGM5YmRXYXhhQ05zbDFKYkFuR2ZPUTdkUQ?oc=5"
+          ]
+        },
+        {
+          "title": "한국에서 계절 근로자를 모집하기 위한 면접.",
+          "source": "Vietnam.vn",
+          "date": "12.16",
+          "links": [
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkJmb1NpT21ySGhUN215NVFwN29taml4bEJ6MEtFbG1SbkxMMTBRYW5ER2dxd3I4YnB4T0dDWktrVzl5NFhqLV9mMWJnZE9nVnRUVzdMVk1qcnBDd0s0V1BUTjFsOUlhaXJNUjVYcVdsdUNSdGJJYmppM3Nzbm9wUUFOcHZFWEdKazViS1Y0YVJZdw?oc=5"
+          ]
+        },
+        {
+          "title": "[경남도] 《심층분석》 '경남 농촌인력 정책' 확장성 성과와 과제...일손 늘리고 생활 잇고 '계절근로 · 인력중개 · 기숙사 정책' 전국 주목",
+          "source": "한국지방정부신문",
+          "date": "12.16",
+          "links": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE11T2JGUzNzN3NLQ01qWlF0ZjFjNlhhbDNPNFNVbGNMbndMUHZQajI5cm5YemIwano4d29SU2ZtUHhjdjZ5YlBkWFM5ZWtaUXpnYS1NMW1QYUY0aGJubjEyRWxCeHJGSUQxOUFNN3RCcWd2dw?oc=5"
           ]
         }
       ]
