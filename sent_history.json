@@ -1426,14 +1426,16 @@
     "3f108f3cce5576a704ae7a44d220a326",
     "6449b4dd451d7f709ebb4aa7739984d1",
     "6670b0067a7faf24802b92ac8d4b850e",
-    "4e2f3e8a46ed77b41d1d756c9681e017"
+    "4e2f3e8a46ed77b41d1d756c9681e017",
+    "11309dd4afe63d3207a4eaf0c0fc0560",
+    "48b03ef82827731be8f6ac401c731aba",
+    "bd902a61ee8890114993b38cf14d8dc5",
+    "d6787da2d4f93813c4d9951d4b8224e1",
+    "9908d66c0c032693e8bf6168e20a2ae4",
+    "fca2aafa71178b77a24f8302358a8b55",
+    "4d604e1cdd3a01f77b8b97df517f4631"
   ],
   "titles": [
-    "[사설] 외국인 근로자, 장기 근속 제도화 필요하다",
-    "새마을문고 고령군지부, 외국인 계절근로자 대상 사랑의 옷 나눔 행사 개최",
-    "KMI, 수산 인력 확보·청년 정착 해법 모색",
-    "박수현 '복심' 김민수 비서실장 캄보디아 급파… 계절근로자 확보전 직...",
-    "정영철 영동군수, 필리핀 두마게티 방문…계절근로자 협력 논의",
     "고흥군-주한 필리핀 대사관 ‘맞손’… 외국인 계절근로자 현장 밀착 관...",
     "충남도, 캄보디아와 계절근로자 도입·국제교류 확대 추진",
     "과 수·원예 3,201곳 보수하고 조기경보 첫 가동…외국인 계절근로자 숙...",
@@ -1828,45 +1830,16 @@
     "외국인 노동자 경제 파급력 1조 훌쩍…고용안정은 '제자리'",
     "외국인력 권익보호 해법은 통합지원·제도 개선…로드맵 길 찾는다:동아경제신문 & daenews.co.kr",
     "경제 이슈: 미국 11월 소비자물가는 전월보다 0.1% 내렸고, 12개월 상승률은 3.7%입니다",
-    "외국인력 없으면 지역경제 마비…불법체류·고용의 딜레마"
+    "외국인력 없으면 지역경제 마비…불법체류·고용의 딜레마",
+    "춘천시, 교통사고 캄보디아 계절근로자 귀국 지원",
+    "동오교역(주), 삼천포 지역 선주 대상 외국인 선원 인권교육",
+    "육동한 시장 “외국인 계절근로자, 세심하게 살피겠다”",
+    "\"역주차·결빙도로 정비, 계절근로자 빈집 숙소까지\"…영월군의회 예결...",
+    "횡성군, 내년 외국인 근로자 송출국 넓힌다"
   ],
   "updated": "2026-12-16",
-  "last_run_kst": "2026-12-16 07:00",
+  "last_run_kst": "2026-12-16 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1687
-      ],
-      "sent_at": "2026-12-05 18:00",
-      "items": [
-        {
-          "title": "외국인 근로자 모집 브로커 인권침해 대응…법무부 관계기관 협의체 첫...",
-          "source": "jemin.com",
-          "date": "12.05",
-          "links": [
-            "https://www.jemin.com/news/articleView.html?idxno=850116"
-          ]
-        },
-        {
-          "title": "남외항서 급유 작업 외국인 선원 '다리 부상'…해경 이송",
-          "source": "뉴시스",
-          "date": "12.05",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014365291?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mNWZ3Rnp0ZjVQNHQ4Um9KTGhqZlg2akpvSXZzTUlmamJLWERUMUJhME03WHI4S2FBeVA0ZFlSck5vUUIyUzMtSGI2WnZ2ci1zVkp0WnNNM1NIMVBDZkE3NNIBeEFVX3lxTFA5ZEFKU29TcFVMMThqOWtXSC12cXNJMTBXcHVFSVFYZ0oxREtoU0dIZHpIcnlzWERVbzJhc1ZYbmtDbFVPV2lRVjRRTjBOb0lta2gwSDlYWElQMTVSYVQyamwwMjg0UWNLSlI3UDJDNklXYWExUEpsdg?oc=5"
-          ]
-        },
-        {
-          "title": "부산해경, 남외항 선박서 다리 다친 외국인 선원 긴급 이송",
-          "source": "lawissue.co.kr",
-          "date": "12.05",
-          "links": [
-            "https://www.lawissue.co.kr/view.php?ud=2026120513142932669a8c8bf58f_12",
-            "https://news.google.com/rss/articles/CBMiekFVX3lxTE52anZadWk0ZzZ2WldiSS02S3A4bnE1a0hXTjR5RzNPOXJPT3JITmduSUdCV2pjYV9OdloxWG9ZaDRpX0NHU3dFalRfcE1WbzNFeVBxUFNMdDlDQXhBMG1KRU5pdVJnNlVUSnNFMzllWXlIUzhyYU5Ua1pB?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1688
@@ -3615,6 +3588,56 @@
           "date": "12.15",
           "links": [
             "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUh5RHdLd0RhQUhCclNjOG5QLVdrVGlwcE1WQmpKSmhRbWZyR2JqOUg2Wm5DR0JJM0ZtSW0xRTl0eHRIMkJobk9kaDBWTHlibG9JWlVFMGpLOG1uQlN1MGlpQzQtWW1XQnEwU2x6bS0tbVE1SlJzMlhuMl80VzlnUVFKUzA2ZnY1SzhvLS1OMU9vZTZzdmYzV184RQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1723
+      ],
+      "sent_at": "2026-12-16 11:30",
+      "items": [
+        {
+          "title": "춘천시, 교통사고 캄보디아 계절근로자 귀국 지원",
+          "source": "shinailbo.co.kr",
+          "date": "12.16",
+          "links": [
+            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095694",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NQWVvdzBIZHFxZklPdW5GTk93M2NrelBpUkVGaE9fY2lVSlJUU2ZERzJYVDc4WDZMNGdLT2djcHZuVFR6TDVMMXB6Q0VoeVdPUjc1YjRBbWxjdw?oc=5"
+          ]
+        },
+        {
+          "title": "동오교역(주), 삼천포 지역 선주 대상 외국인 선원 인권교육",
+          "source": "busan.com",
+          "date": "12.16",
+          "links": [
+            "https://n.news.naver.com/mnews/article/082/0001412038?sid=102"
+          ]
+        },
+        {
+          "title": "육동한 시장 “외국인 계절근로자, 세심하게 살피겠다”",
+          "source": "sportsseoul.com",
+          "date": "12.16",
+          "links": [
+            "https://n.news.naver.com/mnews/article/468/0001288081?sid=102"
+          ]
+        },
+        {
+          "title": "\"역주차·결빙도로 정비, 계절근로자 빈집 숙소까지\"…영월군의회 예결...",
+          "source": "shinailbo.co.kr",
+          "date": "12.16",
+          "links": [
+            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095555"
+          ]
+        },
+        {
+          "title": "횡성군, 내년 외국인 근로자 송출국 넓힌다",
+          "source": "뉴시스",
+          "date": "12.14",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014381674?sid=102",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HWmo4TG9JV1d6UjZ6dEdJbUtJVmdCREVUcGo0dnhVQzZBWFM0b3JxSVBLMW0yN1o0bWotOEFkVHp6MUxoWFdBLUR1TE5uMlozMTJxRkt4N0pwRUk2TFJ3RdIBeEFVX3lxTE5xc3BtSDdDWWlyaVNnTU5xNm15bEd2S3dVaURDWTlUMnJodWVtU2pfdDIwb2NKMmc1amF4b1JESGFxdkltQlhHZTVaWlREcC1IV0tvM1VFNnlpeXByaVdGTHVvcDUwVDRwWW91X1NjYk9xTTZMQzZfcA?oc=5"
           ]
         }
       ]
