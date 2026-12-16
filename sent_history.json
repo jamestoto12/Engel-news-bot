@@ -1433,15 +1433,19 @@
     "d6787da2d4f93813c4d9951d4b8224e1",
     "9908d66c0c032693e8bf6168e20a2ae4",
     "fca2aafa71178b77a24f8302358a8b55",
-    "4d604e1cdd3a01f77b8b97df517f4631"
+    "4d604e1cdd3a01f77b8b97df517f4631",
+    "145a437535641e4bdb341ab824828314",
+    "f461621f8423e773d4fcead3f67b937d",
+    "0448f614e1a6672c5cec129e7c3d0afe",
+    "6cf96e82c4eb4aad21e55bf3713e65f5",
+    "cb7cb99616ce5ef420f9b167a376b9b5",
+    "06cd647ceda2ae5895255c3360fadc10",
+    "646c2e62d9914d641617a576f605f239",
+    "8856d8e64740a424ffff9b3367cb68fe",
+    "457c4bc45ffb3137488ce8b225867e73",
+    "a37cf70b2b0be961b3b8c5831f503e61"
   ],
   "titles": [
-    "고흥군-주한 필리핀 대사관 ‘맞손’… 외국인 계절근로자 현장 밀착 관...",
-    "충남도, 캄보디아와 계절근로자 도입·국제교류 확대 추진",
-    "과 수·원예 3,201곳 보수하고 조기경보 첫 가동…외국인 계절근로자 숙...",
-    "영주시, 필리핀서 내년 농번기 계절근로자 확보 나서",
-    "베트남 계절근로자 올 들어서만 9200여명 한국행…이미 작년 한해 규모...",
-    "정대원 진주시의원, 외국인 계절근로자 수급 다변화 촉구",
     "[JOB현장에선] 외국인력 배정에 ‘인권교육 가점’…사업장 변화로 이어...",
     "한국의 계절 노동: 베트남 노동자들의 삶의 질 향상을 위한 더 많은 기회 제공.",
     "독일 농업 계절근로자 최저임금 면제 폐지 논의, 한국 농촌 인력시장에 던지는 질문",
@@ -1835,27 +1839,17 @@
     "동오교역(주), 삼천포 지역 선주 대상 외국인 선원 인권교육",
     "육동한 시장 “외국인 계절근로자, 세심하게 살피겠다”",
     "\"역주차·결빙도로 정비, 계절근로자 빈집 숙소까지\"…영월군의회 예결...",
-    "횡성군, 내년 외국인 근로자 송출국 넓힌다"
+    "횡성군, 내년 외국인 근로자 송출국 넓힌다",
+    "비자 받고 일하는 외국인 노동자도… 43% “안전교육 받은 적 없다”",
+    "외국인 근로자 순환 배치…화순군의회, 농촌 인력난 해법 모색",
+    "화순군의회 공공형 계절근로硏, 화순형 모델 제시",
+    "화순군의회, '공공형 계절근로·공동숙소 해법 제시'... 정책연구 최종...",
+    "서산시, 공공형 외국인 계절근로 사업… 농번기 ‘일손 지원 1만 8,300여 건’",
+    "서산시, '공공형 계절근로 농협 3개소 확대'... 농번기 인력난 해소 총력"
   ],
   "updated": "2026-12-16",
-  "last_run_kst": "2026-12-16 11:30",
+  "last_run_kst": "2026-12-16 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1688
-      ],
-      "sent_at": "2026-12-06 07:00",
-      "items": [
-        {
-          "title": "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
-          "source": "g-enews.com",
-          "date": "12.06",
-          "links": [
-            "https://www.g-enews.com/view.php?ud=2026120519115480649a1f309431_1"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1689
@@ -3638,6 +3632,66 @@
           "links": [
             "https://n.news.naver.com/mnews/article/003/0014381674?sid=102",
             "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HWmo4TG9JV1d6UjZ6dEdJbUtJVmdCREVUcGo0dnhVQzZBWFM0b3JxSVBLMW0yN1o0bWotOEFkVHp6MUxoWFdBLUR1TE5uMlozMTJxRkt4N0pwRUk2TFJ3RdIBeEFVX3lxTE5xc3BtSDdDWWlyaVNnTU5xNm15bEd2S3dVaURDWTlUMnJodWVtU2pfdDIwb2NKMmc1amF4b1JESGFxdkltQlhHZTVaWlREcC1IV0tvM1VFNnlpeXByaVdGTHVvcDUwVDRwWW91X1NjYk9xTTZMQzZfcA?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1728
+      ],
+      "sent_at": "2026-12-16 18:00",
+      "items": [
+        {
+          "title": "비자 받고 일하는 외국인 노동자도… 43% “안전교육 받은 적 없다”",
+          "source": "kmib.co.kr",
+          "date": "12.16",
+          "links": [
+            "https://n.news.naver.com/mnews/article/005/0001891655?sid=102"
+          ]
+        },
+        {
+          "title": "외국인 근로자 순환 배치…화순군의회, 농촌 인력난 해법 모색",
+          "source": "view.asiae.co.kr",
+          "date": "12.16",
+          "links": [
+            "https://n.news.naver.com/mnews/article/277/0005857350?sid=102",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yeWttVVRack1PUkJlSGN1Z0MwM0o2NmxPdl9mZG9iYWpmN3ZLTDhyM2VXekFCalpXNFpLdzZjNF9pRllIcjNSWldpTDRyUHI2Z1puMS1lOVlEdTlqSlRCQw?oc=5"
+          ]
+        },
+        {
+          "title": "화순군의회 공공형 계절근로硏, 화순형 모델 제시",
+          "source": "화순매일신문",
+          "date": "12.16",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YbDZIZklZS2VvMHBwZms3Q2Q3TXBxeXREQUlZWGM4RFI4dWQybE5uZGNXSWR2ZjhmeXRHV3g1UkI0dzlSRVE?oc=5"
+          ]
+        },
+        {
+          "title": "화순군의회, '공공형 계절근로·공동숙소 해법 제시'... 정책연구 최종...",
+          "source": "newsworker.co.kr",
+          "date": "12.16",
+          "links": [
+            "https://www.newsworker.co.kr/news/articleView.html?idxno=520097",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyY2ZCa2pqQWdpSmpiZlVray1laldVLWJDQmp6TGwyN1pWV0VoZXI3U0tvVHJrOXVBV3N3blVaQ1k5QnVsOXRlWHlRTVJEbDhpcE9DZGJUdHZfd2RXeXU0TjJncTM5d0RESHN0WVMyLVfSAXRBVV95cUxOY1RIR1VvV3dqUjJmWmJRTzVjaTlXbjI0VEtYMzJ1TmUyR2dlQ0R1MzRoR0twanU2dU9iNWU1VnJnRFFuT3ZDRUZGMm5lMzJYR2ktUkVYOWNsWHlFNjFsRDBEcE1WSDVGbUdfelY0Qk12ZzJpcQ?oc=5",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEOXpRYUN0SnRGTmtKVll2Q0xEX2tYWVRyZ3FydF9IWllrdmMyQjR3OFZzQWxwWTZKcUxrZkdtZGVWYmdQWTVtVFpNTmRTbVhDZFpZMjZiYWVzTDJYS1Nxb0FsZ3hCbUtoMDZKNGZLOHfSAXRBVV95cUxPdk91Sy1uWlNkdlR2YU5JWU1Od0JpVkhlMjZuWjRFT0hGLVJYQW5rTkEwZzNPY3NTamNQRDlUX1RrT1BLSmJhR0g2Q2FjN1RuZExIVVk4UVBHZUNiM3I0Um5TUlJEYkVRSERrN2Z5X2tCcGt5Sw?oc=5"
+          ]
+        },
+        {
+          "title": "서산시, 공공형 외국인 계절근로 사업… 농번기 ‘일손 지원 1만 8,300여 건’",
+          "source": "신아일보",
+          "date": "12.16",
+          "links": [
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fcGYyYWJBdzdfWGxEcTdGQVRWcnRZb0dPVzlxd3FOWlFGbzZJWFVuT1phQWFPZmhibEhzelhKNFdSZklQNkZlU080cUxKYWVSa05ReWJCZFlVTElwRHFFV1htNGNqM0M5bE8wYjRlTXQ?oc=5"
+          ]
+        },
+        {
+          "title": "서산시, '공공형 계절근로 농협 3개소 확대'... 농번기 인력난 해소 총력",
+          "source": "newsworker.co.kr",
+          "date": "12.16",
+          "links": [
+            "https://www.newsworker.co.kr/news/articleView.html?idxno=519990",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FX2ItUEMtSmV0OFpfaTdONWtFeVRZV1FCREV0NVFZaDFNelQ4UHZHQWZTLTRLOGNiblo4UUVRQTh0bWM3YmU5RDNoc0hkdDFDU1VCd1R1TDhvRU1QVnVtUVlKYnFSRzdXTElCMkNwZjbSAXRBVV95cUxNQWxNVTdHRVQxeXlwU0VNVEdmdGVHeHNCSWQ2MGRlT2p6YUo0TXJzMlVTNEJIRExPRTV0R0hKWllZemJEUHlmdEFwbWMzdlpoTmtjQUNfWldMTjFkdUcySTR0VERXY2U2VXpMY255ckhEdlhwaw?oc=5"
           ]
         }
       ]
