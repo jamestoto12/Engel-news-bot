@@ -1447,13 +1447,14 @@
     "84455823305d42e69600c110abbb9ac3",
     "40d989fa19d13ed5db973af9fe6e0238",
     "8e823d0c338cf40ef3ed9e465e6d339a",
-    "3eb1d351d6c9ccc507384932315df69e"
+    "3eb1d351d6c9ccc507384932315df69e",
+    "ab3d920a88fa28dac1247b3479f8c4c0",
+    "ccabafb8fd08500b21975977108634f2",
+    "0536e7d7c9ad894ce2fc964ae51bf144",
+    "4377ac3f74274b591e0c46585fe31cfb",
+    "4d7dd196be6c35fe2914fde3aa577425"
   ],
   "titles": [
-    "통영 찾은 인도네시아 대사관 방문단… 외국인 선원 권익 증진 협력 약...",
-    "“외국인 선원도 함께 땀 흘리는 동료” 경남 선원단체 인권·노동환경...",
-    "거창군, 외국인 근로자 지원 정책 상생 모델로 전국이 주목",
-    "'공구리' 통역하는 AI…외국인 근로자도 척척 알아듣는다",
     "[영주 소식] 필리핀서 계절근로자 지원자 480명 면접 실시",
     "김광규·서울검사정비組, 車 판금·도장 외국인력 첫 입국 서울의 종합·소형정비 조합원 업체 현장에 투입",
     "영주시 필리핀 로살레스시 방문, 외국인 계절근로자 신규 선발 면접",
@@ -1849,44 +1850,15 @@
     "호아박 면 경찰은 2016년부터 2027년까지 커피 수확에 참여하는 계절 노동자들의 거주 관리를 강화하고 있습니다.",
     "화순군의회 외국인력·공공형 계절근로 연구회, 최종보고회 성료",
     "한국에서 계절 근로자를 모집하기 위한 면접.",
-    "[경남도] 《심층분석》 '경남 농촌인력 정책' 확장성 성과와 과제...일손 늘리고 생활 잇고 '계절근로 · 인력중개 · 기숙사 정책' 전국 주목"
+    "[경남도] 《심층분석》 '경남 농촌인력 정책' 확장성 성과와 과제...일손 늘리고 생활 잇고 '계절근로 · 인력중개 · 기숙사 정책' 전국 주목",
+    "양주시, ‘무단이탈 0명’ 계절근로자 사업…라오스 차관도 찾았다",
+    "금산군, 외국인 계절근로자 대상 조기 적응 프로그램 교육",
+    "\"전 농협 공공형 계절근로센터\"…최승준 정선군수, 농업발전혁신인상 수...",
+    "홍천군, ‘계절근로자’ 필리핀ㆍ캄보디아 이어 베트남까지"
   ],
   "updated": "2026-12-17",
-  "last_run_kst": "2026-12-17 07:00",
+  "last_run_kst": "2026-12-17 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1690
-      ],
-      "sent_at": "2026-12-07 07:00",
-      "items": [
-        {
-          "title": "유휴공간 ‘계절노동자 숙소’ 조성",
-          "source": "nongmin.com",
-          "date": "12.07",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000110095?sid=102",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uQmlOWWQtM2hmNS00MndIcFZaeGM4Vm9TeXlVUnNIalB0XzlOV2VTQmFHdEdhejdGQ21QUmJmeUl5N091aFVpWGFGRkNBZ1Btc0tIQTBJdE5yUQ?oc=5"
-          ]
-        },
-        {
-          "title": "미국 11월 소비자물가 10일 밤 발표…10월엔 전월 대비 0.4% 상승",
-          "source": "jemin.com",
-          "date": "12.06",
-          "links": [
-            "https://www.jemin.com/news/articleView.html?idxno=850457"
-          ]
-        },
-        {
-          "title": "전국고용서비스협회, 방글라데시와 계절근로·직업훈련 협력 논의",
-          "source": "K뉴스통신",
-          "date": "12.04",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zd3NESTdVNUpsWllkeDhrSkgtVXZZVFJlcXdDLXRDbDVCdklpNXU1YWxQc1dPRDhFTFdzeGZab3BfOTF5SkJkb2gtaHd2WlRBNUY0S3huN2ZJYkF3a2lmSjVPbFNOc0nSAWtBVV95cUxOMHZ1LWtuUkREaUhRa1l4bS1hWkg5M1VwZi1JSmZZYi1LX1VVc3owTXFVaVl3LXJ0eXVXclFQa1dWeEctUDlvNTE1QVlzSVRSLV9sa240eFg1dmFoRWpHeFJNSTRNdDU1LU5HNA?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1691
@@ -3719,6 +3691,47 @@
           "date": "12.16",
           "links": [
             "https://news.google.com/rss/articles/CBMickFVX3lxTE11T2JGUzNzN3NLQ01qWlF0ZjFjNlhhbDNPNFNVbGNMbndMUHZQajI5cm5YemIwano4d29SU2ZtUHhjdjZ5YlBkWFM5ZWtaUXpnYS1NMW1QYUY0aGJubjEyRWxCeHJGSUQxOUFNN3RCcWd2dw?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1730
+      ],
+      "sent_at": "2026-12-17 11:30",
+      "items": [
+        {
+          "title": "양주시, ‘무단이탈 0명’ 계절근로자 사업…라오스 차관도 찾았다",
+          "source": "아시아경제",
+          "date": "12.17",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVGpqNnhGZUJabHZpRTU4YWpOaXlQSTgtR0ZieFhxXzRLcS1YX3ZqdERvSUVaSmhNaWFaczVJZkdZbUJyNVA3WEFKbEJGdVZoMS1UTVFVZXRJZmtub29WNw?oc=5"
+          ]
+        },
+        {
+          "title": "금산군, 외국인 계절근로자 대상 조기 적응 프로그램 교육",
+          "source": "OTN뉴스",
+          "date": "12.17",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KazhvRVZvWW5aWGZKR2U0bm1ieDRTcXYxd1luV1had0gzV1ZpN1ZaUVpWcjdzQjdodGZUdFl3dEQ4QmJuTDJYZnRHMld2ZUNYX09sS0huTzhnaFhqeUhUUnlzbXc0SUMw?oc=5"
+          ]
+        },
+        {
+          "title": "\"전 농협 공공형 계절근로센터\"…최승준 정선군수, 농업발전혁신인상 수...",
+          "source": "shinailbo.co.kr",
+          "date": "12.17",
+          "links": [
+            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095712",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE54NldnZTFGSW5QSk5FTnhaSWFWc3pyQzcxVDRacVBFU2tyV3JaV25tWU5INFlvVVRMLUprVnpVSHlsTU5SRmdNdXp2b2tpRDNpQlRjN0pESERiaW9EVllNODM2dVNiTVBjX0J3ZURWWHI?oc=5"
+          ]
+        },
+        {
+          "title": "홍천군, ‘계절근로자’ 필리핀ㆍ캄보디아 이어 베트남까지",
+          "source": "참뉴스",
+          "date": "12.14",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE12WGJSS2dqUkZ6ZTh5d2VjYTdDT3Z0THlFaTJoYXgwT0tMNm4zMk91bGNaNzlEMEJvbFg1dDFfNlhPV3R4N2NvMVR0SUFyUUlUVVlwVG1ZNDJ0RW4xX09aVVdlTko5aVFKb1dr?oc=5"
           ]
         }
       ]
