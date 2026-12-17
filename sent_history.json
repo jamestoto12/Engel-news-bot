@@ -1488,12 +1488,13 @@
     "8710d489ede45f5bd3b02395c0248096",
     "3fd5521a27d5a87f6838427e853c66a1",
     "6451aa54b729214a3b4b360639dc0f8a",
-    "38ad0140d7e4e9637ac382387916b909"
+    "38ad0140d7e4e9637ac382387916b909",
+    "036026f92a9b949c62529320f6d3335c",
+    "d00d32abe5a9c559a776d2f7ddd6c4ea",
+    "c8a98ee97df811b5f12322564d00e047",
+    "b9d4038cbcdc90de86b9cbb615a0f434"
   ],
   "titles": [
-    "사천시, ‘2026년 외국인 계절근로자 운영지자체 우수사례 평가’ 우수...",
-    "[영동군] 필리핀 두마게티시와 계절근로자 협력 확대…25일 무료 낭만콘...",
-    "베트남 노동자, 한국행 1년 새 80% 급증...계절근로 프로그램 2031년까지...",
     "양구군농협 '공공형 외국인 계절근로자', 농촌 인력난 해법으로 자리매...",
     "양구군농협 공공형 계절근로제 농촌 일손 부족 해소 ‘톡톡’",
     "김경희 서귀포시 농업경영지원팀장 \"외국인 계절근로자 확대…내년 340명...",
@@ -1890,54 +1891,14 @@
     "외국인력 정책, 유입 규모보다 지역·산업별 배분 전략 중요",
     "양주시, 라오스 노동사회복지부 차관 방문…계절근로자 협력관계 강화",
     "양주시, 라오스 정부와 외국인 계절근로자 사업 협력 강화",
-    "금산, 계절근로자에 모국어로 권리 안내"
+    "금산, 계절근로자에 모국어로 권리 안내",
+    "경북 새의성농협, 공공형 계절근로사업 4년차 성료",
+    "몽골서 공공형 계절노동자 31명 선발",
+    "전남광주 내년 계절근로자 1만 9987명 ‘전국 최다’"
   ],
-  "updated": "2026-12-17",
-  "last_run_kst": "2026-12-17 18:00",
+  "updated": "2026-12-18",
+  "last_run_kst": "2026-12-18 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1692
-      ],
-      "sent_at": "2026-12-07 11:30",
-      "items": [
-        {
-          "title": "사고 책임 피하려 '서류상 퇴사'…권익위, 외국인 어선원 체류기간 되돌...",
-          "source": "ajunews.com",
-          "date": "12.07",
-          "links": [
-            "https://www.ajunews.com/view/20261207110542047",
-            "https://n.news.naver.com/mnews/article/421/0009330239?sid=100",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCM1lIZi1lYXpLUl9zYWUza3pEMVdGQVB0QUp0Y0RpTUlWRmZaZjJHXzZLOGpUV3RuQTJFV1BNbnU0Q0lvOHRocjBwSUZTUzgwR0twQUoyUkZEZjg5RzdSag?oc=5",
-            "https://n.news.naver.com/mnews/article/277/0005852750?sid=102"
-          ]
-        },
-        {
-          "title": "국민권익위, 휴어기 착오로 퇴사 처리된 외국인 어선원 체류권 회복",
-          "source": "서남투데이",
-          "date": "12.07",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HTS1sMS1oMEg2ZkNDeF9sbTFDTy16d1pkemRoa2JONkxYZkVMeGF4NHZqUEdsMkJrckE2VmV1Mm9EakpIVnBRcXUwMHlPX1VFTmswTS1IMUNCUQ?oc=5"
-          ]
-        },
-        {
-          "title": "중소기업 현장의 외국인력 의존 구조, 공급 축소가 현실화되면 무슨 일이 벌어지나",
-          "source": "뉴스N연합",
-          "date": "12.06",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96RmdZU0dyc2JfQTgxZkdZbEpUYjc4cVZ4Vk1KbkFmZ2ZUVlM5VktMQzNSSDY5ZVdSQXBrZjg0Y21DRUhaWmE3dEZoNnJneGc?oc=5"
-          ]
-        },
-        {
-          "title": "충남 결핵관리 평가서 논산시 표창…유학생·계절근로자 찾아가 검진",
-          "source": "메디포뉴스",
-          "date": "12.05",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBUGlzUmRRWkdNa2ZOd2lFNy1iZkMtcmtHY1NQbkV4djdTZU45VVl5c3BZNnhOQ241YUFqOGZ6Qko1eWt3M090dnIyek9INzVrSzJZSmJOMlVqNk1RcTJNeGlzek4?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1693
@@ -3871,6 +3832,39 @@
           "date": "12.17",
           "links": [
             "https://news.google.com/rss/articles/CBMickFVX3lxTE9qa3pLWlpyTFFuYkZBUFdtOE5KbFIzNGt6QnRra2NNb2oxVXhTTzlid3JMcEI0blMwX3g1ZXY1Sm9fUHpwSFhQVktQSV9LN09HcS1KTUJNMnl3SllfVzVocDRQQ3dIVVg5QlhTNTRTMExNZw?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1732
+      ],
+      "sent_at": "2026-12-18 07:00",
+      "items": [
+        {
+          "title": "경북 새의성농협, 공공형 계절근로사업 4년차 성료",
+          "source": "nongmin.com",
+          "date": "12.18",
+          "links": [
+            "https://n.news.naver.com/mnews/article/662/0000110954?sid=102",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53ekJLclYyZWRWQ3JVSVJpWFhRaHRBV2QwS1BPY2kxQ3dNTGZoRVZRTE9fSFVKX3FaOHdYYVJ0VWFvcXVkZ2tlWVpaQThYUVBHM2VkZmZmTjYtZw?oc=5"
+          ]
+        },
+        {
+          "title": "몽골서 공공형 계절노동자 31명 선발",
+          "source": "nongmin.com",
+          "date": "12.18",
+          "links": [
+            "https://n.news.naver.com/mnews/article/662/0000110919?sid=102"
+          ]
+        },
+        {
+          "title": "전남광주 내년 계절근로자 1만 9987명 ‘전국 최다’",
+          "source": "kwangju.co.kr",
+          "date": "12.17",
+          "links": [
+            "http://www.kwangju.co.kr/article.php?aid=1797508500806480277"
           ]
         }
       ]
