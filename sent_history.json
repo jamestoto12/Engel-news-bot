@@ -1509,11 +1509,11 @@
     "6102e986bc03ed4cdc5897d2fb9c589c",
     "734a030d8d789f83a41fdd4971c97245",
     "2b02ab3dcb2f3840b724e9b61cb889e1",
-    "762ec181f499f386156adfaac0239d42"
+    "762ec181f499f386156adfaac0239d42",
+    "faeca3cbf48d3f137cd5a6554f6bbada",
+    "781743804dfb010c7e2a8d309ff4eeea"
   ],
   "titles": [
-    "구인난 메우는 외국인력, 이제는 숙련인력으로…교육·근속 지원 과제",
-    "한·인도네시아 외국인 선원 권익 보호 논의",
     "베트남, '디지털노마드' 시범비자 도입 추진…관광업 개발 촉진",
     "고삼농협 4년차 외국인(라오스) 공공형계절노동자 환송식 열어...3억원 이상 생산비 절감 효과",
     "영천시, 라오스 찾아 외국인 계절근로자 선발",
@@ -1911,62 +1911,13 @@
     "몽골 이어 베트남 도축원 17명 첫 입국…E-7-3 비자 도입국 다변화 본궤...",
     "중국 하이난 무비자 입국 확대…내년부터 광저우 경유 가능",
     "정부, 외국인 계절근로자 관리 강화…2028년부터 지방정부 관리 역량 따라 배정",
-    "산림청, 외국인근로자 고용허가제(E-9) 본격 시행…임업분야 고용안정 및 인력난 해소"
+    "산림청, 외국인근로자 고용허가제(E-9) 본격 시행…임업분야 고용안정 및 인력난 해소",
+    "법무부, 계절근로 우수사례 지자체 및 유공자 표창장 수여",
+    "법무부, 2025년 하반기 외국인 계절근로자 22,731명 추가 배정"
   ],
-  "updated": "2026-12-18",
-  "last_run_kst": "2026-12-18 18:00",
+  "updated": "2026-12-19",
+  "last_run_kst": "2026-12-19 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1695
-      ],
-      "sent_at": "2026-12-08 11:30",
-      "items": [
-        {
-          "title": "해양산업 종사자 마약 단속 7년새 4배↑…외국인 선원 급증 관련",
-          "source": "한겨레",
-          "date": "12.08",
-          "links": [
-            "https://n.news.naver.com/mnews/article/028/0002835836?sid=102",
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wT3JfWkNHNDh0dWx1ZWFMYzM0RVY5WUVhS1lvb2JuUmdkaXZGaFpRdGllUUVVbWxZRVRDa01ZNTdyR05wNnhUU1BSS25jSWQydjUxVDdIcHJObzBjMnVCWDZwMA?oc=5"
-          ]
-        },
-        {
-          "title": "포천시, 라오스·캄보디아와 계절근로자 도입 협약…관리·권익 보호 협...",
-          "source": "gukjenews.com",
-          "date": "12.08",
-          "links": [
-            "https://www.gukjenews.com/news/articleView.html?idxno=3775382",
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pdnFSUDVLX0k0alpxSU9BcWhMY1BzdEZ2RVk5Mm8wRGZMXzFRT25WSUtFQ3JKVkNiem1neXZ4cmZ0NnZTdjdwRjJRVGtfSDlKSVRicGthVlZWbDhSR2ZTSUZnYS13QQ?oc=5"
-          ]
-        },
-        {
-          "title": "화성특례시의회 최태양 의원,“청소년 이용시설 안전관리 강화 및 외국인 근로자 주거환경 개선 촉구”",
-          "source": "뉴스잡",
-          "date": "12.08",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82Z3dYUjBfUnRlYjF5R0VKTmlnemNLRjlObzRXbGxJRV9rUFVxZ3JEYVhPWTgzN29HYTZFVE1Melpvb19qd3Faa2FwQjBJakUwU3ZMVURlekY2dWpnUXhKR2JXZGZYbWPSAWtBVV95cUxPTGhfYUxjSmVlR19Pbl9XaG1SNDQ3a2VNM3RWcmNObWdRMllnTFdOZ3YtRXlnb1VZWTZESWdwYVpFM0x2RHBqQ1hJX3hrRVpxRW1vVHE0VDZnR21FX0lHa0hJNTFFVFJZaHl3dw?oc=5"
-          ]
-        },
-        {
-          "title": "홍성군, 외국인 계절근로자 고용주 대상 교육 및 특별점검 실시",
-          "source": "웹이코노미",
-          "date": "12.08",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9RS2JrUnJSS1FoY1RkbUU4X2dNNHN3eXVuV1dMdWZxUzY3bjFObkgyd3NrbkVnMVZucmdxZmtQQW1Cc0JGQXJMeWRmejdQQkhEQ0gwN1UwMmJDNVhQVmY0WmFCWGdfY2d3Y0FTek5nSi13QQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PdmFWb1YxdWRMd3h0d2l2a0kyTzNweTNKck83NUtkcUt4MWhOMVpObXc5OEJnX09udUVkSlplNy1TRTFweG1wZmh0S1lNVWla?oc=5"
-          ]
-        },
-        {
-          "title": "취업비자·영주권 신청 샅샅이 뒤진다",
-          "source": "koreadaily.com",
-          "date": "12.08",
-          "links": [
-            "https://www.koreadaily.com/article/20261207144602548"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1696
@@ -3899,6 +3850,30 @@
           "date": "12.18",
           "links": [
             "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fd1VTcTN5ejNMbWl2TnhhUDJtMkE3V1NCOFJHZ1Q0SDIwRFU1eXJHbXFqSmFfejJVTU8yUm9fLWRmaS1fMS1RbjBILXFwRHBkUS1ybU5obmxTalZPandQNE0yVDBPSlh1S0xnY0lTTl95WURLNWRXZWdkUQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1735
+      ],
+      "sent_at": "2026-12-19 07:00",
+      "items": [
+        {
+          "title": "법무부, 계절근로 우수사례 지자체 및 유공자 표창장 수여",
+          "source": "서울Pn",
+          "date": "12.18",
+          "links": [
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY0xUTVFkSU1GRkpBMWw4Rm94Nkx1akFLT1RvOVlfZXRGMmtOSGlyeHhSZUVNSDk2cmFYdWZScTdzbk15eHZvUnJXTG44Vi1zN2hCQVp3ckIwWFI5WjI2RE9IczdlNDBScnZLZU5EQ1J5eVNFWGtwaGlwbzRwS1otUnNOZnMxMmZkd2JzUQ?oc=5"
+          ]
+        },
+        {
+          "title": "법무부, 2025년 하반기 외국인 계절근로자 22,731명 추가 배정",
+          "source": "서울Pn",
+          "date": "12.18",
+          "links": [
+            "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMXN0UlViMGlHaVdZNUNsS0FPbUpoLUhURnA3aFJTQmVkVHZlbG56NGNoaE5IdXVDS0xITmlJQ3I2VEFqSm1KU1VtcTVLRHp6ZzNzQktQa3ZRU0k1UG85ODYxUy1LYkxWa2ZBVGZnTVNZMnAxbWhUUm94UkdweG9aQTRQYkc?oc=5"
           ]
         }
       ]
