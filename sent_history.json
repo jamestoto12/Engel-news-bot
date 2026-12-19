@@ -1514,10 +1514,10 @@
     "781743804dfb010c7e2a8d309ff4eeea",
     "4b66fa0cd181353732ecad612a1b37b3",
     "5a82239129bc22b871030393cd98d7c2",
-    "ef084ee402ab4add0616dd7d785e46ac"
+    "ef084ee402ab4add0616dd7d785e46ac",
+    "b8010833772cd813c6f3c000561e5c94"
   ],
   "titles": [
-    "나주시, 외국인 계절근로자 숙소 안전점검 전개",
     "의령군의회 문봉도 의원 \"농촌 인력난 심각…외국인 계절근로자 전담팀...",
     "몽골 계절근로자 42명 입국… 논산시, 농촌 일손 채운다",
     "논산시, 외국인 계절근로자 농촌 인력 지원 확대",
@@ -1916,104 +1916,12 @@
     "법무부, 2025년 하반기 외국인 계절근로자 22,731명 추가 배정",
     "정부, 2027년 외국인 계절근로자 11만 7064명 확정···경남 농업 6818명·어업 1292명 확보",
     "김제시, 외국인 계절근로자와 함께하는 역사 문화 체험",
-    "'26년 상반기 농업분야 외국인 노동자 10.2만명 도입, 식량작물 재배 농가도 고용허가 도입 허용"
+    "'26년 상반기 농업분야 외국인 노동자 10.2만명 도입, 식량작물 재배 농가도 고용허가 도입 허용",
+    "외국인 노동자 없이는 돌아가기 힘든 한국의 산업현장"
   ],
   "updated": "2026-12-19",
-  "last_run_kst": "2026-12-19 11:30",
+  "last_run_kst": "2026-12-19 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1697
-      ],
-      "sent_at": "2026-12-09 11:30",
-      "items": [
-        {
-          "title": "부안군, 라오스서 계절근로자 200여 명 선발",
-          "source": "jeollailbo.com",
-          "date": "12.09",
-          "links": [
-            "http://www.jeollailbo.com/news/articleView.html?idxno=819250"
-          ]
-        },
-        {
-          "title": "여주시, 계절근로자 해외 협약 지자체와 '협업 교류' 활발",
-          "source": "jeonmae.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320622"
-          ]
-        },
-        {
-          "title": "홍천군, 외국인 계절근로자와 함께한 2026년 상생의 농촌을 만들다",
-          "source": "jeonmae.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320601",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ha2luai1rR3JwUXFIbmtFeGNEVVo3UmExb3JLSHlCd3RqenBvdEx6bnFZY29UcE9aZWVHLVA5UUdrNjY3MjMyVnpCM19UeEw3YjQ0WDZFbTJRXzlXcnVmdVBIYU5QOWY2OG9JaTYzekVqWFI2b1RHckVhYmQ?oc=5"
-          ]
-        },
-        {
-          "title": "신영재 홍천군수 “어서와~ 한국은 처음이지?..고맙다 인연 잊지말고” 계절근로자와 상생 행보[함영훈의 멋·맛·쉼]",
-          "source": "헤럴드경제",
-          "date": "12.09",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQldNb0VXVUVOU3NMWUJEVXlXSnRleEFEMEthRVFld00zUnFfYnJhSW8yZWRCZ1NkckViNE5rWXMtWlpnUWxJLXhVckJLaWZacUpPVGNR?oc=5"
-          ]
-        },
-        {
-          "title": "여주시·라오스, 계절근로자 확대 앞두고 안전관리 협의",
-          "source": "farmnmarket.com",
-          "date": "12.09",
-          "links": [
-            "https://www.farmnmarket.com/news/article.html?no=29000"
-          ]
-        },
-        {
-          "title": "홍천군, 계절근로자 1645명 도입…입국부터 출국까지 지원",
-          "source": "파이낸셜뉴스",
-          "date": "12.09",
-          "links": [
-            "https://n.news.naver.com/mnews/article/014/0005616437?sid=102",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE02ODVlYkMtNVN5Y2RyWUY2ek1QQ055ZXRmSk9DbXJISU9Dc0xjN0J1SUg0WkcxR1IyeE1kSGhlcF9IQTh5MkM4RzRjXy1nRWdrLU43ZUdiZnZQdnVwN2R0Y3NjYV9YRExhTGNYZ3dJLWI5UQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOXRqZU5wLUloYjh0c3lLUm95ZXNTdmZGcWg0blNrMDh2cDlwWlBZRDAxY25JRXZ4YVFJR0U0dXhVNDhhajNTamlwcjJFU0gtZVJWQklacXZMZw?oc=5"
-          ]
-        },
-        {
-          "title": "군산시, 외국인 계절근로자 우수기관 선정",
-          "source": "연합뉴스",
-          "date": "12.09",
-          "links": [
-            "https://n.news.naver.com/mnews/article/001/0016488324?sid=102",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vWkNkb3VOVENVREdZeS1QVEpyTWlUR0lLZGJrT0ZncE9RdnZZbzZUdHRIUGN6c0dPRHZsOW1QMnRNdk5qM0hJQnRuMl9jQkk1bFA5ZUNtOU1oZWvSAWBBVV95cUxOZk1fcWdYSjVwa3JUVVNzX1F6QjdtRGhwYnRTOENrbTVWSkZtZ0llcXZ0UDhqTFhNTDUtcEYtVTcwS3Nfa0RUSElzU2dMVEN1OWRNNDgzRml0X1hTejNvaGk?oc=5"
-          ]
-        },
-        {
-          "title": "강원 외국인 계절근로자, 금융 편의 확대",
-          "source": "nocutnews.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://n.news.naver.com/mnews/article/079/0004218351?sid=102"
-          ]
-        },
-        {
-          "title": "통장 만들기 어려웠던 외국인 근로자들…강원도, 원스톱 금융지원 나선다",
-          "source": "http://www.reporternside.com/",
-          "date": "12.09",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE5oUDNjZFh5UHllaS00Q3A4Q2d1cy14MXp1Y0YyeGlYTTlweGlreUt0d2stOFI5QU1jMXlvaXppSGk4TGNJYXJzUmFfZUNCbmxlcXRMYTBjUDRRLVZ5UWVfQU5zMjV0TUJkZENqZ1RGd2NYUQ?oc=5"
-          ]
-        },
-        {
-          "title": "강원자치도, 외국인 계절근로자 금융지원 강화...입국 초기 계좌 개설부...",
-          "source": "sportsseoul.com",
-          "date": "12.09",
-          "links": [
-            "https://n.news.naver.com/mnews/article/468/0001286491?sid=102",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HR09wQjJIeEhQajFVTjJaOE8zUHJvbFd4LVB0Ym5qbTRKSXE3LWF1R2xGWmhYcm80eHg4Rk9RcDdUekRSQnZEZ01rcHRDR3dyR0lzeF9mQ0JzbmgwMFZDWTZDM2VCRmRuT1JiSWlR?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1698
@@ -3835,6 +3743,22 @@
           "date": "12.17",
           "links": [
             "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qaUl1ejZlbG5Temdhb2xpbG1Hbm1aU29oOWlHdUJ4S1gtQXdYY25td3hTM0NmRmg4Z1JmRHZodGttRnRVNnBMU1l4cjN1eWkzazFjcDBwNFlwUzNQaWt3Y2xVTlVORXUzMFMwWjBlTUJxZFJ4LXVWZldR?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1737
+      ],
+      "sent_at": "2026-12-19 18:00",
+      "items": [
+        {
+          "title": "외국인 노동자 없이는 돌아가기 힘든 한국의 산업현장",
+          "source": "인터내셔널포커스",
+          "date": "12.19",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZkZITFFhVi04Q2sxX3NZV1hMQlEzOWZkZVhlSEpxTThEd0dZNUVPanpMVGVxZ0VrT1lMdHBhT2JHSUJORy12T1gyZ3lXOTRraVZSTFVn?oc=5"
           ]
         }
       ]
