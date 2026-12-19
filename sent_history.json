@@ -1511,12 +1511,12 @@
     "2b02ab3dcb2f3840b724e9b61cb889e1",
     "762ec181f499f386156adfaac0239d42",
     "faeca3cbf48d3f137cd5a6554f6bbada",
-    "781743804dfb010c7e2a8d309ff4eeea"
+    "781743804dfb010c7e2a8d309ff4eeea",
+    "4b66fa0cd181353732ecad612a1b37b3",
+    "5a82239129bc22b871030393cd98d7c2",
+    "ef084ee402ab4add0616dd7d785e46ac"
   ],
   "titles": [
-    "베트남, '디지털노마드' 시범비자 도입 추진…관광업 개발 촉진",
-    "고삼농협 4년차 외국인(라오스) 공공형계절노동자 환송식 열어...3억원 이상 생산비 절감 효과",
-    "영천시, 라오스 찾아 외국인 계절근로자 선발",
     "나주시, 외국인 계절근로자 숙소 안전점검 전개",
     "의령군의회 문봉도 의원 \"농촌 인력난 심각…외국인 계절근로자 전담팀...",
     "몽골 계절근로자 42명 입국… 논산시, 농촌 일손 채운다",
@@ -1913,85 +1913,14 @@
     "정부, 외국인 계절근로자 관리 강화…2028년부터 지방정부 관리 역량 따라 배정",
     "산림청, 외국인근로자 고용허가제(E-9) 본격 시행…임업분야 고용안정 및 인력난 해소",
     "법무부, 계절근로 우수사례 지자체 및 유공자 표창장 수여",
-    "법무부, 2025년 하반기 외국인 계절근로자 22,731명 추가 배정"
+    "법무부, 2025년 하반기 외국인 계절근로자 22,731명 추가 배정",
+    "정부, 2027년 외국인 계절근로자 11만 7064명 확정···경남 농업 6818명·어업 1292명 확보",
+    "김제시, 외국인 계절근로자와 함께하는 역사 문화 체험",
+    "'26년 상반기 농업분야 외국인 노동자 10.2만명 도입, 식량작물 재배 농가도 고용허가 도입 허용"
   ],
   "updated": "2026-12-19",
-  "last_run_kst": "2026-12-19 07:00",
+  "last_run_kst": "2026-12-19 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1696
-      ],
-      "sent_at": "2026-12-08 18:00",
-      "items": [
-        {
-          "title": "[‘경남형 외국인력’ 도입 1년] 현지서 실력 검증 후 신속 배치… 근로...",
-          "source": "knnews.co.kr",
-          "date": "12.08",
-          "links": [
-            "https://www.knnews.co.kr/news/articleView.php?idxno=1556990",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yY0o2RVI0aXRCYkU0ZUZWYVVXbVJmUl92ZG1FWmJOYkZzTmRUbC1XWWppTTBRV3RzQjl1Z201cGNDX1YtSklCMktzUFA3T1J6eDltbFB2eWcwQQ?oc=5"
-          ]
-        },
-        {
-          "title": "반도건설, 외국인 근로자 소통 강화…협력사 안전교육 실시",
-          "source": "cbci.co.kr",
-          "date": "12.08",
-          "links": [
-            "https://www.cbci.co.kr/news/articleView.html?idxno=634471"
-          ]
-        },
-        {
-          "title": "전건협, 제2차 고용정책위원회·제3차 외국인력정책자문단 연석회의",
-          "source": "koscaj.com",
-          "date": "12.08",
-          "links": [
-            "https://www.koscaj.com/news/articleView.html?idxno=327890"
-          ]
-        },
-        {
-          "title": "농촌 일손 가뭄 씻어낸 단비… 영주시, 외국인 계절근로자 사업 성료",
-          "source": "enewstoday.co.kr",
-          "date": "12.08",
-          "links": [
-            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501573"
-          ]
-        },
-        {
-          "title": "농림수산식품교육문화정보원, 계절근로 파트너십 데이",
-          "source": "충청뉴스",
-          "date": "12.08",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JNkM3ZzNNWWVZMGE2UTMwRUZNQXprNnkwY0FGOURXRUNzZTdGOVRuU3ZJZHZ3cURCalVxTW1uSDdpQ2pMV0RybG9pZTZiQkxrZTlRRWNyVHg2a1B1S0FZd2RJSEhaUlpkdW03RQ?oc=5"
-          ]
-        },
-        {
-          "title": "포천 농가 내년 계절근로자 수요 606명…라오스·캄보디아와 협약",
-          "source": "kyeonggi.com",
-          "date": "12.08",
-          "links": [
-            "https://n.news.naver.com/mnews/article/666/0000135626?sid=102",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kWkZ2V2JSZHEtTEhkS3pSWkZmRDUtUEFxemxRRzYyS1pwWDRJRUlyQmZyZWp3MmhqSTdIekxrWEFmVjY4TjNzSnVpRlM0cTA4amJTM2c2Q0FpOVk?oc=5"
-          ]
-        },
-        {
-          "title": "[산업계 11월 동향] CJ, ESG경영·국내외 소비자 접점 확대로 기업 경쟁...",
-          "source": "wsobi.com",
-          "date": "12.08",
-          "links": [
-            "https://www.wsobi.com/news/articleView.html?idxno=400267"
-          ]
-        },
-        {
-          "title": "반도건설, 협력사 임직원 안전문화체험교육·외국인 근로자 간담회",
-          "source": "ttlnews.com",
-          "date": "12.08",
-          "links": [
-            "http://www.ttlnews.com/news/articleView.html?idxno=3170386"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1697
@@ -3874,6 +3803,38 @@
           "date": "12.18",
           "links": [
             "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMXN0UlViMGlHaVdZNUNsS0FPbUpoLUhURnA3aFJTQmVkVHZlbG56NGNoaE5IdXVDS0xITmlJQ3I2VEFqSm1KU1VtcTVLRHp6ZzNzQktQa3ZRU0k1UG85ODYxUy1LYkxWa2ZBVGZnTVNZMnAxbWhUUm94UkdweG9aQTRQYkc?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1736
+      ],
+      "sent_at": "2026-12-19 11:30",
+      "items": [
+        {
+          "title": "정부, 2027년 외국인 계절근로자 11만 7064명 확정···경남 농업 6818명·어업 1292명 확보",
+          "source": "더경남뉴스",
+          "date": "12.19",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSXI0YmFLeXZoRDVPU1pQVWU3enhnXzUxTWJaZFlfd0RFUEd6RFI4MkhVQVlDYzhUS3d3MHBQcFB2V1JkYXlScmJHMm5SQzNIREZsaQ?oc=5"
+          ]
+        },
+        {
+          "title": "김제시, 외국인 계절근로자와 함께하는 역사 문화 체험",
+          "source": "한국미디어뉴스",
+          "date": "12.18",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XMDZHYzBXdnFsZ3BxY1BZdTFTTEFFdmpJYWFIX1M3eVBRcUgtcnc1VWFSaHpzOW4wdXJSaTBRTjZBLVBzbno4YXI2N05QUldmV0pHeWQxMUNzRGdRam5Td0tzZlRuUQ?oc=5"
+          ]
+        },
+        {
+          "title": "'26년 상반기 농업분야 외국인 노동자 10.2만명 도입, 식량작물 재배 농가도 고용허가 도입 허용",
+          "source": "서울Pn",
+          "date": "12.17",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qaUl1ejZlbG5Temdhb2xpbG1Hbm1aU29oOWlHdUJ4S1gtQXdYY25td3hTM0NmRmg4Z1JmRHZodGttRnRVNnBMU1l4cjN1eWkzazFjcDBwNFlwUzNQaWt3Y2xVTlVORXUzMFMwWjBlTUJxZFJ4LXVWZldR?oc=5"
           ]
         }
       ]
