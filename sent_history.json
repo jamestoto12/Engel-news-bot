@@ -1515,14 +1515,14 @@
     "4b66fa0cd181353732ecad612a1b37b3",
     "5a82239129bc22b871030393cd98d7c2",
     "ef084ee402ab4add0616dd7d785e46ac",
-    "b8010833772cd813c6f3c000561e5c94"
+    "b8010833772cd813c6f3c000561e5c94",
+    "133ee7a68cfaf9df5f9dd018d303affb",
+    "f8567a741fa378fd785c2ab6206a9293",
+    "a28f6c0c8410491a46e1cb87a784a604",
+    "88e926747c6f81949766e947c261d8c4",
+    "bd873ae52604049bd65d6f4ccca7aa34"
   ],
   "titles": [
-    "의령군의회 문봉도 의원 \"농촌 인력난 심각…외국인 계절근로자 전담팀...",
-    "몽골 계절근로자 42명 입국… 논산시, 농촌 일손 채운다",
-    "논산시, 외국인 계절근로자 농촌 인력 지원 확대",
-    "논산시, 공공형 계절근로자 122명 확보 추진…농촌 인력난 대응",
-    "[사회] 베트남 내무부 \"한국 계절근로 8개월 계약 시 최대 3억2천만 동 저축\"…결의 59호 연말 종료, 2027년 신규 결의 추진",
     "산청군, 라오스 계절근로자 119명 입국···농촌 인력난 해소 기대",
     "양구군농협, 계절근로자 23명 고용해 농가 도움",
     "완도군, 외국인 계절근로자 원격 협진 성과…보건복지부 최우수상",
@@ -1917,82 +1917,16 @@
     "정부, 2027년 외국인 계절근로자 11만 7064명 확정···경남 농업 6818명·어업 1292명 확보",
     "김제시, 외국인 계절근로자와 함께하는 역사 문화 체험",
     "'26년 상반기 농업분야 외국인 노동자 10.2만명 도입, 식량작물 재배 농가도 고용허가 도입 허용",
-    "외국인 노동자 없이는 돌아가기 힘든 한국의 산업현장"
+    "외국인 노동자 없이는 돌아가기 힘든 한국의 산업현장",
+    "내년 전북 계절근로자 11,306명.. 지난해보다 소폭 감소",
+    "내년 외국인 계절근로자 11만 7천 명 배정… 2028년부터 지자체 전담인력 따라 상한 정한다",
+    "베트남 도축 전문인력 17명 입국…신설된 ‘전용 비자’로 들어온 이유...",
+    "조선업 외국인력 도입애로 해소방안 발표",
+    "\"외국인 계절근로자도 알게 쉽게\" 농작업 일정 안내서 다국어 제작"
   ],
-  "updated": "2026-12-19",
-  "last_run_kst": "2026-12-19 18:00",
+  "updated": "2026-12-20",
+  "last_run_kst": "2026-12-20 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1698
-      ],
-      "sent_at": "2026-12-09 18:00",
-      "items": [
-        {
-          "title": "여주시, 라오스 정부 대표단과 외국인 계절근로자 협력 강화 논의",
-          "source": "fntoday.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.fntoday.co.kr/news/articleView.html?idxno=405146",
-            "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBVWs3em0xZUJBOFVvTTlKNk9COGEyMVBIeV96bnh4NkFIV3h3LThNcGFRX2hfak1XU3pTcnNNc2lKeG43YTlfSnlwV2ZXbjJWMDY3bEdObXNSSG9FOVNHT0lB?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xbktTU1hVTUVJQjZocE94NFRvZmhUYTduSUNRZEZRTXk3X1h3c2VYMHBfNzFmQllJazNiOFRpeFd1Q3Fyb01ydTdkZVZHSzY2SHpqOFlBWnl3MGl3YzN4cFluVjNBczdPMjRz?oc=5",
-            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PRHZUZnBuRVVNOW1yVm1URmtaVU5UdHhyeDZqWkVRbGFLYl9nWGxCTkFZUF9hSVpnT3hzN2F5Q0UyRFZWTklLVTB0LUc0em1zd2hfc3BoaW5lZWVwMWg00gFfQVVfeXFMTk9EdlRmcG5FVU05bXJWbVRGa1pVTlR0eHJ4NmpaRVFsYUtiX2dYbEJOQVlQX2FJWmdPeHM3YXlDRTJEVlZOSUtVMHQtRzR6bXN3aF9zcGhpbmVlZXAxaDQ?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tdklwcUhwMzVuVjNSNzNGME4tcXpBTnZSQUZiRF85MWFVSDYyZi1EMGcyLU9IMFBWREVYUjMxb2NSSHQ5VkZxc1lTV2pYaDZPV2VYU29rQ2tYYWVULWl2YlQtYzdTeU9kaEJZ?oc=5",
-            "https://www.m-i.kr/news/articleView.html?idxno=2028939"
-          ]
-        },
-        {
-          "title": "5년 전 1명에서 135명으로…군산시 외국인 계절근로자 정책 빛났다",
-          "source": "hansbiz.co.kr",
-          "date": "12.09",
-          "links": [
-            "http://www.hansbiz.co.kr/news/articleView.html?idxno=892199",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IS192RnJ6Y01NNWQ5X25IRUFLci0xSFIzUjJxQUh5X2lHZHpXWjNLTUU5NDBLQ2htRHRDeGhnV2RXcWJLRmlBRGoyVjhKWFV2STRUMHBadUVSQlVraVNPaEJyY182TDBsTE1r0gFvQVVfeXFMTmIxeGo4OThVbi1aQkFrNnNZT0lwN2dwSHhFUHJrZ2VOUUdTUEwyMGVRRjlLamhUN2ZocXBONWZRUkhxSExraEljSVltalBIeHBsVGYxSjZ2dnZIbW9XMXp5Z1BzWUI5cmUwRTR1YUNr?oc=5"
-          ]
-        },
-        {
-          "title": "여주시, 내년에 라오스 계절 근로자 1천600명 농촌 투입",
-          "source": "kihoilbo.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043632",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE51YWNZRmE5dndFM2JCYzR0anZIQjViWTFCOEZvZ3hSdWU3dDhwd1F2NWYySXhPb3UzQVNiTEY4NzAtMlNDVkRIOXdwV2N1ZXBSR1ZuTEIxNnlWN21UR1B2WXQ2WkQzaTVScVVfUmRySQ?oc=5"
-          ]
-        },
-        {
-          "title": "강원도, 외국인 계절근로자 금융지원 강화",
-          "source": "kukinews.com",
-          "date": "12.09",
-          "links": [
-            "https://www.kukinews.com/article/view/kuk202612090166?mtm_campaign=naver"
-          ]
-        },
-        {
-          "title": "군산시, 지역복지·외국인 계절근로자 운영 평가 잇단 우수상",
-          "source": "jeonmin.co.kr",
-          "date": "12.09",
-          "links": [
-            "http://www.jeonmin.co.kr/news/articleView.html?idxno=451981"
-          ]
-        },
-        {
-          "title": "강원도, 농협은행과 외국인 계절근로자 금융지원 협력",
-          "source": "MBC",
-          "date": "12.09",
-          "links": [
-            "https://chmbc.co.kr/article/14177894"
-          ]
-        },
-        {
-          "title": "市, 외국인 계절근로자 안정적인 운영 성과 인정 법무부 우수상 수상",
-          "source": "투데이 군산",
-          "date": "12.09",
-          "links": [
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RYzlCcDhVM0FNWVlnbXpPZ1VfY29Qc2o1M0c4ZGRpRXlFd1NOb3JiaWJzaTJlTlpBMjMtY2drOVJpLXk4dnpVZW95MldfVVhuVk9rRV95VGN5UTVSU2Z2cWs3NkZDa2F1Q1pOR0lyZzg?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1699
@@ -3759,6 +3693,54 @@
           "date": "12.19",
           "links": [
             "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZkZITFFhVi04Q2sxX3NZV1hMQlEzOWZkZVhlSEpxTThEd0dZNUVPanpMVGVxZ0VrT1lMdHBhT2JHSUJORy12T1gyZ3lXOTRraVZSTFVn?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1738
+      ],
+      "sent_at": "2026-12-20 07:00",
+      "items": [
+        {
+          "title": "내년 전북 계절근로자 11,306명.. 지난해보다 소폭 감소",
+          "source": "MBC",
+          "date": "12.20",
+          "links": [
+            "https://n.news.naver.com/mnews/article/659/0000049707?sid=102"
+          ]
+        },
+        {
+          "title": "내년 외국인 계절근로자 11만 7천 명 배정… 2028년부터 지자체 전담인력 따라 상한 정한다",
+          "source": "더 타임즈 진도",
+          "date": "12.20",
+          "links": [
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxVERlcXlhTFc0WmUyVEZ4a29oaTRGVDRySDQtV0c3Zmhoem5BQ0ZhbXljRTluT1RZalBBenU3WFNMbnFhSXVjOUsxZ2ZlNVR0dW1IRlJueklRSnh4VDZjeWs2R1V4LXFEejhDU3dvMA?oc=5"
+          ]
+        },
+        {
+          "title": "베트남 도축 전문인력 17명 입국…신설된 ‘전용 비자’로 들어온 이유...",
+          "source": "nongmin.com",
+          "date": "12.19",
+          "links": [
+            "https://n.news.naver.com/mnews/article/662/0000111049?sid=101"
+          ]
+        },
+        {
+          "title": "조선업 외국인력 도입애로 해소방안 발표",
+          "source": "서울Pn",
+          "date": "12.18",
+          "links": [
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VUy1zSktPdHZPa0l0MnhYcWpabGVCRlducHpkR3VlWVExUFNmQklockNyWFFLU0tGbThscGRyLTVXUlB1QXVDVy1rczRuMG5FNl92a2g2M18wMkJtbmNyM3BzTUgwbi1yOEF5RElFdjhLUGdTV0hKbU5HVQ?oc=5"
+          ]
+        },
+        {
+          "title": "\"외국인 계절근로자도 알게 쉽게\" 농작업 일정 안내서 다국어 제작",
+          "source": "서울Pn",
+          "date": "12.18",
+          "links": [
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zV0E1UUsyRFk0dDM2SFBwTFE3dVZtUzhXWHZzZnJqMmN4OFczbmN1MkwzN3pJQkRqT3lNMGtxQ2dSTnBJdzdLbzZtZmRTczR4dERkVU1YbXZ6d2E3bjdHcmRWZ2UwVmN6ZEVxaW5OZlVSOUNsdzlqUTkzZw?oc=5"
           ]
         }
       ]
