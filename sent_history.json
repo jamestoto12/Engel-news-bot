@@ -1520,14 +1520,20 @@
     "f8567a741fa378fd785c2ab6206a9293",
     "a28f6c0c8410491a46e1cb87a784a604",
     "88e926747c6f81949766e947c261d8c4",
-    "bd873ae52604049bd65d6f4ccca7aa34"
+    "bd873ae52604049bd65d6f4ccca7aa34",
+    "d2ee70d0766415aa7b0bf43290692b29",
+    "0743e7df579eb4d66825664c0c8ceea1",
+    "217fc835c30ce64c273907a9fb49c5ab",
+    "caf731403bee3692a0f90a977d02cfe2",
+    "8e6b138822911939af7a829aa560b36a",
+    "a5f30dab3c1544c9217a3cc35f9aeb67",
+    "c7817cc69f957fa8a2ef87a0fcd04c59",
+    "320b49a090b9fba6336fc37e09ab29bb",
+    "083d7a4f2d60ab04e775b3d506e2a163",
+    "a02c073aad29eebfb2ba56225d713fd3",
+    "79a15daa5f21a27a8204af74922a49ec"
   ],
   "titles": [
-    "산청군, 라오스 계절근로자 119명 입국···농촌 인력난 해소 기대",
-    "양구군농협, 계절근로자 23명 고용해 농가 도움",
-    "완도군, 외국인 계절근로자 원격 협진 성과…보건복지부 최우수상",
-    "“외국인 유학생 구직비자, 한국어 능력 따라 최장 2년·3년 차등”",
-    "영천시, 라오스 계절근로자 현지 선발 참여… 내년 농번기 인력 확보 총력",
     "“농촌일손 구하러 해외로”… 지자체, 계절근로자 확보전",
     "논산시, 외국인 계절근로자 확대…농촌 일손 지원 강화",
     "중소기업중앙회, 외국인력 고용제도 개선·에너지경비 연동제 대응",
@@ -1922,68 +1928,16 @@
     "내년 외국인 계절근로자 11만 7천 명 배정… 2028년부터 지자체 전담인력 따라 상한 정한다",
     "베트남 도축 전문인력 17명 입국…신설된 ‘전용 비자’로 들어온 이유...",
     "조선업 외국인력 도입애로 해소방안 발표",
-    "\"외국인 계절근로자도 알게 쉽게\" 농작업 일정 안내서 다국어 제작"
+    "\"외국인 계절근로자도 알게 쉽게\" 농작업 일정 안내서 다국어 제작",
+    "청사포항 해상서 '양망 작업' 중 팔 골절된 외국인 선원 구조",
+    "조업 중 롤러에 손 끼여 외국인 선원 골절상…부산해경 긴급 구조",
+    "부산 앞바다서 조업하다 골절상 외국인 선원, 이송",
+    "문경시새마을회, 외국인 계절근로자도 우리 이웃",
+    "외국인 선원 및 계절근로자의 권익을 보호 특별단속 시작"
   ],
   "updated": "2026-12-20",
-  "last_run_kst": "2026-12-20 11:30",
+  "last_run_kst": "2026-12-20 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1699
-      ],
-      "sent_at": "2026-12-10 07:00",
-      "items": [
-        {
-          "title": "경찰, 계절근로자 관련 서흥원 전 양구군수 불송치",
-          "source": "g1tv.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.g1tv.co.kr/news?mid=1_207_6&newsid=352189"
-          ]
-        },
-        {
-          "title": "자통당 \"필리핀 단체관광객 무비자 입국 중단해야…불법체류 양산 우려...",
-          "source": "thepublic.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.thepublic.kr/news/articleView.html?idxno=330768"
-          ]
-        },
-        {
-          "title": "남종섭 경기도의회 의장, 외국인 계절근로자 인권 보장 강조… 생활 중...",
-          "source": "lawissue.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.lawissue.co.kr/view.php?ud=202612091715483953d94aa4ada6_12"
-          ]
-        },
-        {
-          "title": "지자체마다 달랐던 계절근로 정보, 송출국과 한자리서 공유",
-          "source": "youngnong.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://www.youngnong.co.kr/news/articleView.html?idxno=72661",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4cnB3TVozX0RwS0NSeWo3X1hfak50WjhOb1RsTWVRUlN1LTFGVUpSUTlzUE9tdVZPTzVIUzk1NmE2RUh3VzM3aTE4QlBZSHJId0kzR3loR0poQ3lFX090cjZHQ3FqVjhzZHl5QmJB?oc=5"
-          ]
-        },
-        {
-          "title": "[자유통일당 대변인 논평] 무분별한 비자 면제 추진을 중단하라",
-          "source": "christiantoday.co.kr",
-          "date": "12.09",
-          "links": [
-            "https://www.christiantoday.co.kr/news/379209"
-          ]
-        },
-        {
-          "title": "외국인 계절근로자와 상생의 농촌 만들다",
-          "source": "더뉴스24",
-          "date": "12.09",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jWnM0NWZteGVRZzJvLU5kcUJsak9hWVZ3OVNUZUVnc01qdVJ6VExMUGk4ZUltZV9FVy1WMFRjajNEWGM1S3EwWDdWV2YxUWQ3RzJRb1ZLV0ZheHRVcVhkNUJ5dXhQc2ZjSE9ZQzJn0gFyQVVfeXFMTmRVVDRpTm9PT0ZpNGZXNjB0VXNvcHU5Q2ZkbnhGLVNFQ0ozQlVBb3hoOGVwclJaSVZRWmh4WlZkZm15WXV3UGZNM2puT3dOMnAtRDNyREIxYWN3VGozaEE1UGIwdE1DSlRxTS1UTGw4ZHZn?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1700
@@ -3741,6 +3695,60 @@
           "date": "12.18",
           "links": [
             "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zV0E1UUsyRFk0dDM2SFBwTFE3dVZtUzhXWHZzZnJqMmN4OFczbmN1MkwzN3pJQkRqT3lNMGtxQ2dSTnBJdzdLbzZtZmRTczR4dERkVU1YbXZ6d2E3bjdHcmRWZ2UwVmN6ZEVxaW5OZlVSOUNsdzlqUTkzZw?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1739
+      ],
+      "sent_at": "2026-12-20 18:00",
+      "items": [
+        {
+          "title": "청사포항 해상서 '양망 작업' 중 팔 골절된 외국인 선원 구조",
+          "source": "gukjenews.com",
+          "date": "12.20",
+          "links": [
+            "https://www.gukjenews.com/news/articleView.html?idxno=3787499",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kTnRVcllsM3Z6eG5Obm43UEV1RzdoT0ozU1phZzRWNS1WTG1FUWZtakZOWjJGclNfVjBJNTk3ZnZwMGIzaVlkcThER0xJU3B3Z0hucW1adjVfVzBCbjc0U1R6X3BBeWpVcDhGMG9B?oc=5",
+            "https://www.lawissue.co.kr/view.php?ud=2026122013120287369a8c8bf58f_12",
+            "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZSU1STVJXakFBa1ZSSWRYQmR6TUxVRzBlNFBvRHBlTFd2R2x4YWJVNGZ6ZUdtTkk5d1l0SDM3YVBpd0EwVHdWMUNFWEV5aVBuamJ3Mi1PS0FoODlJRG1sdFlPWTVVdnRPQ293ZU5LWm5TZ2I2b0Zab3Zn?oc=5"
+          ]
+        },
+        {
+          "title": "조업 중 롤러에 손 끼여 외국인 선원 골절상…부산해경 긴급 구조",
+          "source": "news1.kr",
+          "date": "12.20",
+          "links": [
+            "https://n.news.naver.com/mnews/article/421/0009354930?sid=102",
+            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vRjNtNXdGZm9TMHdUVW9SWlZ3cTNac0lVMy1fOHhsV042eFk0dmxHc2wzaDhEcUN5VVgzbEhNdkg3a0VqSEg1UU5OMTlENDVKN3RvNm90LTdrZTljWjZN?oc=5"
+          ]
+        },
+        {
+          "title": "부산 앞바다서 조업하다 골절상 외국인 선원, 이송",
+          "source": "뉴시스",
+          "date": "12.20",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014394767?sid=102",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nWkxQb0xLOWdqczZRRGRrejlHLS1fcVV3ZXdnbEgzSzBrS0hRYk1WVTBLSjlVb1NBWTI3eWNvblR0dmFpUWQzdGtsSkU5SVNkT3p1NzJ0LXVJeWNjb0VNd9IBeEFVX3lxTFB4QlN4X3ZLbk1HSTFMWlpzSFRET0ljMWlEMnJCeVVaUk51dTcwR2lWVGRrYVdEYVd2SGtsRXZlTEFOS0RDTDdMdklZcnJwaVZWdktZMHVjUGplekZCeWl0OHJYWVFMU3hEajRDendCTnByX1RLQ0szQg?oc=5"
+          ]
+        },
+        {
+          "title": "문경시새마을회, 외국인 계절근로자도 우리 이웃",
+          "source": "kbmaeil.com",
+          "date": "12.20",
+          "links": [
+            "https://www.kbmaeil.com/article/20261220500202",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82bnVrQjhGeFNkOFV1OXJKenVJeDRRZnp4UjBSYnB3YXhYczEzRTRrUlBNaERUX3dHdEJTTjBaVnZKQ0xaX1FLTVFmSkt4TjdIN1NOUlVxUzkydw?oc=5"
+          ]
+        },
+        {
+          "title": "외국인 선원 및 계절근로자의 권익을 보호 특별단속 시작",
+          "source": "얼리어답터뉴스",
+          "date": "12.19",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42ZGVtQThiVWNWOEQzR0ZDMFhRakJnMlFiUVMtdG9DTlVtemtidmxRYkM5bWR4R3RZWWIxZkVPS1F6cng4clVobA?oc=5"
           ]
         }
       ]
