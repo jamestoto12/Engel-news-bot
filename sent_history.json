@@ -1531,13 +1531,14 @@
     "320b49a090b9fba6336fc37e09ab29bb",
     "083d7a4f2d60ab04e775b3d506e2a163",
     "a02c073aad29eebfb2ba56225d713fd3",
-    "79a15daa5f21a27a8204af74922a49ec"
+    "79a15daa5f21a27a8204af74922a49ec",
+    "c182f61ed5d2a5d1eb14d55ad826ea7e",
+    "47f0f690b6269e80e2a124bd5ddd046f",
+    "09fc1315756b4917c2bb8eb9ed949d1b",
+    "df849ea1a7c85352d060a496b6816426",
+    "c424ca77c2ae615318ef0bfb3b7e611b"
   ],
   "titles": [
-    "“농촌일손 구하러 해외로”… 지자체, 계절근로자 확보전",
-    "논산시, 외국인 계절근로자 확대…농촌 일손 지원 강화",
-    "중소기업중앙회, 외국인력 고용제도 개선·에너지경비 연동제 대응",
-    "외국인 선원 심정지...응급처치로 자발순환 회복",
     "나주시, '안심 주거환경 조성'... 30일까지 계절근로자 숙소 특별 점검",
     "“고향의 맛과 정을 나눕니다” 지스코선박, 외국인 선원 위안의 날",
     "사천, 외국인 계절근로자 안정적 정착 돕는다",
@@ -1933,108 +1934,15 @@
     "조업 중 롤러에 손 끼여 외국인 선원 골절상…부산해경 긴급 구조",
     "부산 앞바다서 조업하다 골절상 외국인 선원, 이송",
     "문경시새마을회, 외국인 계절근로자도 우리 이웃",
-    "외국인 선원 및 계절근로자의 권익을 보호 특별단속 시작"
+    "외국인 선원 및 계절근로자의 권익을 보호 특별단속 시작",
+    "내년 강원 외국인 계절근로자 1만844명⋯관리인력 부족에 농촌 일손 확...",
+    "조업 중 골절상 입은 외국인 선원 해경에 구조",
+    "여권 빼앗고 임금 떼먹고…외국인 노동자들의 수난사",
+    "\"완주산단 노동자들이 꼽은 공동복지 1순위는 '통근 지원'\"...\"전북 계절근로자 1만명 넘어, 인권침해 신고 창구 설치 시급\""
   ],
-  "updated": "2026-12-20",
-  "last_run_kst": "2026-12-20 18:00",
+  "updated": "2026-12-21",
+  "last_run_kst": "2026-12-21 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1700
-      ],
-      "sent_at": "2026-12-10 11:30",
-      "items": [
-        {
-          "title": "보령 수산물 공장서 외국인 근로자 말다툼 중 칼부림…2명 중상",
-          "source": "news1.kr",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/421/0009336647?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12bGN1UHpmV0FfTDctZmUwREgzZmNpd3V1UkoyWVFVNkJ5WUh0TkxMWUtFYXlIemJ6VGlmczRPTExVUk43SjYwekVqVjNPbVRHSHVfcmdURHNlSW9uU1ZvUQ?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 계절근로자 4년 새 13배…영동군, 인구감소 대응 '장관상'",
-          "source": "inews365.com",
-          "date": "12.10",
-          "links": [
-            "https://www.inews365.com/news/article.html?no=947410",
-            "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zTzNwbmplQlBrRkdVOGE1RlEzZzQxYkpWR25XQ0o4VnpqU3lmQktIbU0xZ2xPZWtDMnhZbkVOUkJ0WGc2LWt3MV9mR041ZTdXTTg2TGxLRjFoSXpWRWRfS2F3?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 계절근로 운영 전국 최우수",
-          "source": "완주신문",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8weEJ3N3JnUnpFNXhSRGVwT3M2bk92TWp5VkFaM2Fad3Buckk1Q3ZDNlJSWTZWV1lvVU1fS0xkUzNiOFU5b202TnQ4am9QRUEwMzJUN0NTczZONTVuX2RJ?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ubUdXTVN4VWoyVEFyRk5QMWZlYnNqSjYxSVRmNXZ5RjNndlVHSzEyZkdvSG9jdzFYUmc0ZS12SVJqWk1meEU0dUZRS3R2TzBwYkpyLW5INnhHWTkwcG92eVdFTnNPOFRDcnc?oc=5"
-          ]
-        },
-        {
-          "title": "강화군, 내년 외국인 계절근로자 75명으로 늘린다",
-          "source": "뉴시스",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014374824?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HVzdSdGhuVWVtZ0VNZWhTRDJDdFNSdGx4OTlNNVZDWUIwYUZJT3VKQVB3OXJIbUd1ekJtMTB0RHR1eWg5S3JOdDY0U01zUUtUZ1dqRmw3bzFwcWR6SktrRNIBeEFVX3lxTFBLMllQeXowNVI4SUVNc3REUHhscnloXzhaS29ETzVvS3g4aE45cjVVcFNJLVA5NE05OGNmTDlRNUtmYWthcTN1ZWpJTC1TcHJfRG9TVC1sajV4QjBsMjhLaFFvOEJBdF9nWGFQa01jVVd4Mk1CRkEteg?oc=5",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxd0l5aWJsWnFJbW1kZ2c2Xzd3OGdOYnJYZ0JVWlZhamYyaWxPb1EzN29CODBIM0tTeDZuTkY5OE9YU21GUDFhcGpRV0ozdnVvM2xsX3ZwVENFSWNfNVBEYS12NWM5OUFhNnVrVjFoUDU?oc=5",
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrZmRoRmFrTWtGVElfSHdSeF9XQkFsZVVlaG5wVTB4SEZHYWt4RS1CVGJhTVIyeGNpS2RVai1qb0NuQlhCXzZFR3FKcjNVNTRwU1hVT09abzVXZXVwV1Q0YU53VTVCMzRV?oc=5"
-          ]
-        },
-        {
-          "title": "곡성군, '농가 만족·근로자 인권 보호'... 계절노동 운영 최우수상",
-          "source": "newsworker.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://www.newsworker.co.kr/news/articleView.html?idxno=518901"
-          ]
-        },
-        {
-          "title": "김천시, 전국 계절근로 운영 평가 대상…법무부장관 표창",
-          "source": "동아일보",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/382/0001309526?sid=102",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE1TYm11SzhkVTNXS3JZYmNjUlNVY2xfNFdra3Zaak9ZYWE3UEZ6Z3hrZEV3NFJTWjdEZHNoQU9nV2hhVGx5OXpqUWppZGJPLVZlV2NCQUgzVURFUjhOM2pzLVRHOFk1U1RwQlFIOXBIQm1XZw?oc=5"
-          ]
-        },
-        {
-          "title": "곡성군, 외국인 계절근로 농작업 인력 중개 1만건 돌파",
-          "source": "gukjenews.com",
-          "date": "12.10",
-          "links": [
-            "https://www.gukjenews.com/news/articleView.html?idxno=3777779",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MWnc0ZUo1S25yc3NVdHYtdG5iYzE3VkE3aE4yTV9Fa19Xa1hFaGRYTmo1RzB4ejQyTDNJam9ma0NhYUthc25haDZReFlsZUlWSTlwNnVDVDY4VURNLTIwQ3ZqUkgzcERlZDVZcWZn?oc=5"
-          ]
-        },
-        {
-          "title": "김해시, 외국인 계절근로자 의무보험 가입 홍보 강화",
-          "source": "김해일보",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE43U0VHd0c5VXBsbGNJRnNUMTlBSGxhV0FId3dhazhsYURqNUFZZHo4RzdQTVV2dExZV2FpOV9HdGY1LTFzU1paRkZqRXlJanZXQ2U5dlZiYXp5bER6SFZnWk1sRllfN3pLTk9Hag?oc=5"
-          ]
-        },
-        {
-          "title": "영동군, 외국인 계절근로자 상생모델로 행안부 장관상",
-          "source": "뉴스핌",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RTlRoR3k1NGFqMTMtbnB2ZDFkWXNxVFhldE9nU0Q0ak5Edk91TXBkZ3NaUVl4STVpSGctOVdHeXRJY3pPOTNsUkdpUDBxdFEwal9QZ3ZEcjU1OEV0?oc=5",
-            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DWTJiWmNBdEV2NENSNlJtcmZVLUVQN1VsOWR0NmQtYnpCc1hpXzhOWVpKNlA3NEJqNmRLM3I4ODJFUjd2VGRpMFowTHhTX3NneFNzRm1Xelo?oc=5"
-          ]
-        },
-        {
-          "title": "[나눔 트렌드] 롯데복지재단, 외국인 근로자 895명에 건강검진 지원…3...",
-          "source": "ibabynews.com",
-          "date": "12.10",
-          "links": [
-            "https://www.ibabynews.com/news/articleView.html?idxno=157782"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1701
@@ -3749,6 +3657,47 @@
           "date": "12.19",
           "links": [
             "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42ZGVtQThiVWNWOEQzR0ZDMFhRakJnMlFiUVMtdG9DTlVtemtidmxRYkM5bWR4R3RZWWIxZkVPS1F6cng4clVobA?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1740
+      ],
+      "sent_at": "2026-12-21 07:00",
+      "items": [
+        {
+          "title": "내년 강원 외국인 계절근로자 1만844명⋯관리인력 부족에 농촌 일손 확...",
+          "source": "kwnews.co.kr",
+          "date": "12.21",
+          "links": [
+            "https://n.news.naver.com/mnews/article/087/0001239329?sid=102",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16YTVRUHV0WlE2c2JLakNvMnVjYkZmSFY5MHBVVExoWHJ2S1N2YVdFZm53M0daSlc2bnV0TXFzZnBtMms3U1hFY2h2aVpxQnlBVzhPZUZ2TDlGUkE?oc=5"
+          ]
+        },
+        {
+          "title": "조업 중 골절상 입은 외국인 선원 해경에 구조",
+          "source": "MBC",
+          "date": "12.20",
+          "links": [
+            "https://busanmbc.co.kr/01_new/new01_view.asp?idx=292146"
+          ]
+        },
+        {
+          "title": "여권 빼앗고 임금 떼먹고…외국인 노동자들의 수난사",
+          "source": "인터내셔널포커스",
+          "date": "12.20",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RVXFSWTgxY2t1OWpWRUkwR29LYk1nclROMUtUelJzRmJKM1lYV2d2WHVNbzdqN1hjNnA4cWxnYkNHU0NtQ3JjUkpVbERScXJ0d3pKVFF3?oc=5"
+          ]
+        },
+        {
+          "title": "\"완주산단 노동자들이 꼽은 공동복지 1순위는 '통근 지원'\"...\"전북 계절근로자 1만명 넘어, 인권침해 신고 창구 설치 시급\"",
+          "source": "전북의소리",
+          "date": "12.19",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M0hDZjItek5HbWtpbkVnM0h0d1BaSU9mS25JSTYwcjFiUlhtSEQ4WHk0SUcwcktsRUFONlRjaVNrSUhPVlFZdjhxN3pEaWktb1VhVXVlMVRkdEhWXzQxSWF5WUVJSUU?oc=5"
           ]
         }
       ]
