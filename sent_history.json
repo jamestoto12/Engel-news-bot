@@ -1536,12 +1536,17 @@
     "47f0f690b6269e80e2a124bd5ddd046f",
     "09fc1315756b4917c2bb8eb9ed949d1b",
     "df849ea1a7c85352d060a496b6816426",
-    "c424ca77c2ae615318ef0bfb3b7e611b"
+    "c424ca77c2ae615318ef0bfb3b7e611b",
+    "f17447d521bfc040bf2ad8d7cb97b81d",
+    "9996a65fe7a7d82024ad0e73436e3998",
+    "ce83d427ea961c03a2723b3f9069d87a",
+    "c77c1dc28c0a4f25a2043db4dbf52ba4",
+    "5dccf9c4c9783aa74fadb6dc2c4ab3af",
+    "e085c2549c35097a7e1de44c5c3e507e",
+    "59c34d3ab3f0e592fee49effca02cc04",
+    "ccdfb5ce3140af215a0b63deca1855ee"
   ],
   "titles": [
-    "나주시, '안심 주거환경 조성'... 30일까지 계절근로자 숙소 특별 점검",
-    "“고향의 맛과 정을 나눕니다” 지스코선박, 외국인 선원 위안의 날",
-    "사천, 외국인 계절근로자 안정적 정착 돕는다",
     "인력확보부터 정착까지, 계절근로자 상생모델 주목",
     "부산 앞바다 화물선서 외국인 선원 2명 복통 호소…1명 숨져",
     "외국인 어선원 급증…동해해경청 '5개 국어 구명조끼 영상' 제작",
@@ -1938,158 +1943,14 @@
     "내년 강원 외국인 계절근로자 1만844명⋯관리인력 부족에 농촌 일손 확...",
     "조업 중 골절상 입은 외국인 선원 해경에 구조",
     "여권 빼앗고 임금 떼먹고…외국인 노동자들의 수난사",
-    "\"완주산단 노동자들이 꼽은 공동복지 1순위는 '통근 지원'\"...\"전북 계절근로자 1만명 넘어, 인권침해 신고 창구 설치 시급\""
+    "\"완주산단 노동자들이 꼽은 공동복지 1순위는 '통근 지원'\"...\"전북 계절근로자 1만명 넘어, 인권침해 신고 창구 설치 시급\"",
+    "양구군, 내년 외국인 계절근로자 필리핀 인원 선발 완료",
+    "나주시, 계절근로자 3년 만에 3배 증가…농촌인력난 해소 '단비'",
+    "농촌 일손 부족에 필리핀 현지 선발… 양구군, 2027년 계절근로자 확보 나서"
   ],
   "updated": "2026-12-21",
-  "last_run_kst": "2026-12-21 07:00",
+  "last_run_kst": "2026-12-21 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1701
-      ],
-      "sent_at": "2026-12-10 18:00",
-      "items": [
-        {
-          "title": "어촌까지 파고든 마약...해경, 외국인 선원 특별단속",
-          "source": "ikbc.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/660/0000123329?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Sci15MWVkaHVLTHIwQUxJU2F4VnRSRGpBb0FiWHpIQktZc1VOb1hKVjN5b1N2QW5LaEU3aHo3aV8yLTBiNnoyb3B1Yy1VdXVhSnZURmp0dUc1SHdOMjU0ZQ?oc=5"
-          ]
-        },
-        {
-          "title": "사고 당한 외국인 계절근로자에게 전해진 춘천의 온정",
-          "source": "kado.net",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/654/0000216331?sid=102"
-          ]
-        },
-        {
-          "title": "완도해경, 외국인 선원 숙소 등 해양 마약범죄 3개월 특별단속",
-          "source": "nocutnews.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/079/0004219022?sid=102",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LMjJERlplakVteGhTNVNlYXY2X0FteVU3NWdDZERsQnFNQjJXdWc2eGsyR1BtUTVCOFotbURGX1JidjRLUElMV0ZUbTlVVW9WRWc?oc=5"
-          ]
-        },
-        {
-          "title": "[세계 인권의 날 특별기고] 인권과 공존 ① - 외국인 근로자의 인권",
-          "source": "chungnamilbo.co.kr",
-          "date": "12.10",
-          "links": [
-            "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926038"
-          ]
-        },
-        {
-          "title": "농촌 인력난 돌파구 된 외국인 계절근로자… 강화군, 첫해 53명 투입 성...",
-          "source": "viva100.com",
-          "date": "12.10",
-          "links": [
-            "https://www.viva100.com/article/20261210500679",
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91MGNLZ19GRE9TNEhVUE54NnZWVlAwakVZNHJSLVVBc0NEeHJTMFNNcHNIWEZFUFVnODZSbC1QWmRwZEpvb1lCZWk5TzRNbVZGMDhWN056Q2ZEZW5iUWlpdnpkMVhhc1NW?oc=5",
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UbjYtWVJPNkt0cXpjWWdlczhJLWJQNURPd3JGVzZXNHBmbjlWNEFOWkpvQjJaeVNmcVNjX1V3SXZ4Y1o3ZkxsVXI2REhvR19lUEtEMEdyb0Y3NXFkR19BTnBZaUVUd3l4UGxuV0tR?oc=5",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NHNpOHYyZDVPSkhRaTZhYmQyNF9xTTNTcUhXT25TT205cFNEYjc4ZGRvNENuM2wwcmZIdFVhLWtYOUhQek1fODBBWUlGRGtqbzFSNUlIVHNhZw?oc=5",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTFBVdkp0N01qNDRlUk41RjJnM2NvZ2l5aEk3ODVOcTItQ1VKLWN2NmZDY3hPYTIxU3JmX2M3dlRlQ1BUSDQ0TmlRa3MySmYxeVY4MUFVcGJzQVh5OUl6SGVMTVZPMkl0LUpmWjFQSjlYQXRWUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DbzNRbVk4ekIyQ2JQbVV4OGxYMTQxRGV2UWpPeUZpTHpvMGx2NnI0S1Y0RzFUTDlOTTlIMXBXcnJHbUZoanpjSk5VN2YzOTdQYnBCSUFJRTZqNTlsd3plbTIwVjB3SWxoSkhCYmJFOE9YOWI4UXfSAXhBVV95cUxQczRKU3diUEZGbHR4aFpaZmRLdTNLOUtpTTBsd1pFRlMwb3JVQmNNUnhlWTFPNU5BMnA5OEdaeXBtSmNxcXg4YURaeXR0RkRibDljNzJwdi1rckVRX3AtZXFIRjRic2djc1NhUTZWTFBmbDJEcjNMZVI?oc=5"
-          ]
-        },
-        {
-          "title": "철원군 베트남 계절근로자 선발 면접에 첫 참여",
-          "source": "kado.net",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/654/0000216374?sid=102",
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xUlExSVF2aWlCTVROSzloaEc3bzFvUGpLSGswRVFKUUR2TjRJOXFsZHY3c2RTb3RIY2hmNU9qLTRQQXQxQUJEcnJISWtkaTI0R3FUaFJmSGJLTi0xc0l3TjBzcmpaYW8?oc=5"
-          ]
-        },
-        {
-          "title": "외국인력 쿼터 8만 명으로 줄인 고용노동부, 늘어난 빈 일자리와 근속이 내년 변수",
-          "source": "스타트업투데이",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE0weU9DazRSUkhTWC1Oa2RYQ0FSM2Y2RjI4OTBKc0x6QXUwWkgzMkF4MlRZamlXRVNpa0hBRGRzN2FhR1JpdVN4SlhrWlRBaG9ZUEtUanhveWVWM2RjbzA1SHFCNXRXb3VBaTNpNw?oc=5"
-          ]
-        },
-        {
-          "title": "타국서 다친 계절근로자에 십시일반 성금 전달",
-          "source": "kwnews.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://n.news.naver.com/mnews/article/087/0001237023?sid=102",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSWdsX1lnZzJlQTI4bkRnWUtTbTdGb1BCMzFYQ1JlXzBod1dRX3NlMG5Oa3h0T2Y0Z0JxWTUtWnlQRm9adVJfcDdxSU9YcFZZU0FVY0hIWGJSS0U?oc=5"
-          ]
-        },
-        {
-          "title": "수협중앙회, 베트남 외국인 선원 대상 '일일한국어학당' 및 무료 건강검...",
-          "source": "suhyupnews.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://www.suhyupnews.co.kr/news/articleView.html?idxno=40981",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VdFdWckhIaUF5OHJvVGNVZzhwNGpKbWcwcUxqeXRCTGJEM09GQkJTYVBkZ2liTDF0OU4zdjR6ZEhiaDVzS2dURUxKMmV5cEQ5ZXRiMExRRlFEVHpJRjBlSE1ZdjQ0YmU2ZHFsS3ZRVQ?oc=5"
-          ]
-        },
-        {
-          "title": "경남 중소기업 40% '외국인 노동자 이직에 생산 차질'",
-          "source": "idomin.com",
-          "date": "12.10",
-          "links": [
-            "https://www.idomin.com/news/articleView.html?idxno=2021939"
-          ]
-        },
-        {
-          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원...소비자 관심도 상승",
-          "source": "thebigdata.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://www.thebigdata.co.kr/view.php?ud=20261210115533124df3c2a17b7_23"
-          ]
-        },
-        {
-          "title": "강화군, 외국인 계절근로자 안착…농촌 인력난 해소에 활로",
-          "source": "데일리안",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNXctT2lFdEEtYzh6UlgxcmV4Mkh5RUdDb3FJN0xBTmdTYjRMUkVqcy05WWtReHJwSXZVWEtSeFgwN1RMcFhyWDNDWHYzNUtvdUdXeElQRGRMTHJGbDNIQW1xOTV0Tm1FT0JWTFYzLW9ub215aExyUUQyWFNxS0FTWnZ5ZnJpbUxJYXdpUnNESWZ0ZTFqczFDVDVUVDlOVjVLTzZLVEF4S19NQXhhWDVLVGFibVlYSzJDQVJnaXgtOE5TZkxQbTQxY3BjUjFFeFBYcDdITG9sQ05yMm9aMzZGLVpZNWp3bHBXZkxQbjFaOU1MZW52WVZBV3Qzc21JQkRjMWFKbi1TaEJLWE9wN3h0dE1PaVpsUW9Od2IxUXZaNkRMWjg?oc=5"
-          ]
-        },
-        {
-          "title": "[10일 인천 강화군] 내년 외국인 계절근로자 75명 도입 등",
-          "source": "asiatime.co.kr",
-          "date": "12.10",
-          "links": [
-            "https://www.asiatime.co.kr/article/20261210500229"
-          ]
-        },
-        {
-          "title": "영동군 외국인 계절근로자 13배 늘렸다… '농촌 일손·복지' 두 마리 토...",
-          "source": "bzeronews.com",
-          "date": "12.10",
-          "links": [
-            "https://www.bzeronews.com/news/articleView.html?idxno=826608",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MSXZuaWFYSU9iME5tSV8xOXotZ2l2R0MxdWZSQ2xjZ3NiM0dfZVI0bkdoT2hIWHJJaEoxeURFZ1VVZDNqLW4yNG40WnNacV82Y1EtY3FWVjBReDczazNJNjY5M0NadFVDdjA1NA?oc=5"
-          ]
-        },
-        {
-          "title": "철원군, 외국인 계절 근로자 채용 현지 면접",
-          "source": "MBC",
-          "date": "12.10",
-          "links": [
-            "https://chmbc.co.kr/article/14180007"
-          ]
-        },
-        {
-          "title": "공공형 외국인 계절근로자 '금의환향'",
-          "source": "강진신문",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4ZmVaMGFRTkt0NVhqb2ttWjNmS2hYc1I4UVhMUWt5M3haZ2t4dlNuMFFqaElKQjZTMzFZVDhEY3lNeVZxYS1IN0V2Y0JRc0lzMUhFWTd2S2U4emxwaDhrUzdLVG3SAWhBVV95cUxNOEdHMldVZWdwOU9nU2MyRFFDRWNTV0lNb3hwSGdTU3NYQkttZDFOMDhEdmpKNHBxWW5ELU05NG5VREx2ZHRoRHdYdHJyTFdiRGlDX2o4aDF5bmRlR2Q3YTN6NVdFRkU0aA?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1704
@@ -3698,6 +3559,43 @@
           "date": "12.19",
           "links": [
             "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M0hDZjItek5HbWtpbkVnM0h0d1BaSU9mS25JSTYwcjFiUlhtSEQ4WHk0SUcwcktsRUFONlRjaVNrSUhPVlFZdjhxN3pEaWktb1VhVXVlMVRkdEhWXzQxSWF5WUVJSUU?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1741
+      ],
+      "sent_at": "2026-12-21 11:30",
+      "items": [
+        {
+          "title": "양구군, 내년 외국인 계절근로자 필리핀 인원 선발 완료",
+          "source": "jeonmae.co.kr",
+          "date": "12.21",
+          "links": [
+            "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324537",
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmWmNreTFMX2dYd1ZMZ3FTX1p0ZUdObzJJby1jR0Y4LTJ4NlRpNFdnWlFLbzBDNFpRYXhIWUo0NXRqdEQwWHU0b1pkOXoyZmZUbUhwdjVMbzlVYk5abHd6TGhDSQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UOWYwNlZZQXlqQzRlbHZweWsteGRVSURGNGQzeUpna1ZVS0xBU0VCQ096MjFqSXhITnNUZVBfS0FBaFpNTzdWRjBTNWJQVV8yVUtHU3JTdkhFSG81WUhxWW1yNHBwTXliZHc?oc=5",
+            "https://n.news.naver.com/mnews/article/468/0001288992?sid=102",
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wUTg5bDZCTXlNOUdtRVVkZjN3b0pONUkwSFRlN1JDekRkeVZ6dkhJREk3RnRuNEphc2VoTzlWX3lCR1kzS1lSbVdvV0JxanY5ZGx2WGFQNm8?oc=5"
+          ]
+        },
+        {
+          "title": "나주시, 계절근로자 3년 만에 3배 증가…농촌인력난 해소 '단비'",
+          "source": "pressian.com",
+          "date": "12.21",
+          "links": [
+            "https://n.news.naver.com/mnews/article/002/0002471344?sid=102",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nbW92TE9HTGRnZUd5NHJGQ1Zwak1SckJqV2htRDU1eVRsOWZ1Z1BabUlpT1BqdnZ2U29OTE10VGtYNEYzNlRmbG9lcDc3MVlRWXVKOExDVmdkbWNOZUtCLXJEVUJSMDY3SGxv?oc=5"
+          ]
+        },
+        {
+          "title": "농촌 일손 부족에 필리핀 현지 선발… 양구군, 2027년 계절근로자 확보 나서",
+          "source": "http://www.reporternside.com/",
+          "date": "12.21",
+          "links": [
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE1VTEtDbXYzaEZmVS02c2RVTlByel9zaXVSd1YwZFJWOTU3cGIxVUREbWRyQ0VfMDJXNGhUSE1CUFNUMHZQZEFXNWthUWFtR0JTdFhRTmJoSkI3YlZTQi1kNkRxXzczcldfR3hJcmNxdm54Zw?oc=5"
           ]
         }
       ]
