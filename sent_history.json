@@ -1561,16 +1561,18 @@
     "77f0325511eaa9dd64fc803328343546",
     "8da70270b907e614374179126a9e6ec3",
     "b3f90490d1fe015e81f1d91338bceb6a",
-    "6ad1269e849628965da5f426deb7d683"
+    "6ad1269e849628965da5f426deb7d683",
+    "a4a120034ae4c5e1238b8eab7f9b0edb",
+    "a5e46f6ffae7838ebcd0f873b0ba0917",
+    "c54d7a289e4e710705097cf40510c2e9",
+    "7e850eeb58ea8078f1db94d8945b4580",
+    "e97f0fd1638f6c082a6375083220c67c",
+    "4989f36d578ca0bd209c66d675e4a386",
+    "c62e8450ddcb0c7fd05d48c9b558d064",
+    "a49dfed61a1e506e27b192669d16445a",
+    "6eb3aa16a9c6d1a43163360d9b7a0217"
   ],
   "titles": [
-    "[더밸류 브리핑] 오늘의 금융계 소식...교보교육재단·비자·수협중앙회",
-    "'현대판 노예계약' 외국인 계절노동자 12명 '인신매매 피해' 인정",
-    "보령경찰서-이주민 여성 자율방범대, 외국인 선원 밀집 지역 합동순찰 ...",
-    "홍성군, 겨울 앞두고 외국인 계절근로자 숙소 일제조사 준비",
-    "곡성 옥과농협, 공공형 계절근로제 성료",
-    "부산 해상 화물선서 복통·설사 외국인 선원 사망",
-    "\"농번기 인력난 해소 한몫\"…옥과농협, 올해 라오스 계절근로자 사업 성...",
     "'외국인 공연자' 성착취 방지…비자 심사·사업장 점검 강화 논의",
     "호텔·유흥비자 외국인 인신매매 막는다…입국심사 강화 논의",
     "[단독]‘1100만원 담보’ 걸고 한국행···당진 계절노동자 12명 ‘인신매매 피해’ 인정받았다",
@@ -1963,89 +1965,18 @@
     "영주사과, 베트남 하노이 소비자 입맛 사로잡는다",
     "매서운 제주 바닷바람도 따뜻하게…외국인 선원에 방한복 지원",
     "오산시, 라오스 노동사회복지부와 계절근로자 업무협약식 개최",
-    "[이슈/ 법무부, 주한 아세안 대사단 간담회 열어] 우수 외국인 인재 유치·출입국 정책 협력 강화…2027년 상반기 정례협의체 구축 MOU 체결 추진"
+    "[이슈/ 법무부, 주한 아세안 대사단 간담회 열어] 우수 외국인 인재 유치·출입국 정책 협력 강화…2027년 상반기 정례협의체 구축 MOU 체결 추진",
+    "횡성군, 내년 외국인 계절근로자 도입 준비…참여농가 교육 본격화",
+    "영주시, 베트남 계절근로자 유치 협력…내년 1000명 도입 추진",
+    "중해심, 외국인 선원 맞춤형 다국어 안전교육 자료 배포",
+    "중앙해양안전심판원, 외국인 선원 안전교육 3개국 언어 지원",
+    "같은 일터서도 비자 따라 가족 초청 갈린다… 제주서 이주노동자 권리 ...",
+    "영주시, 베트남 2개 지방정부와 '계절근로자' 협력",
+    "당진시, 외국인 계절근로자 45명에 모국어로 적응 교육"
   ],
   "updated": "2026-12-22",
-  "last_run_kst": "2026-12-22 07:00",
+  "last_run_kst": "2026-12-22 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1705
-      ],
-      "sent_at": "2026-12-11 11:30",
-      "items": [
-        {
-          "title": "괴산 농가 인건비 4년간 219억원 절감…외국인 근로자가 버팀목",
-          "source": "뉴스핌",
-          "date": "12.11",
-          "links": [
-            "https://www.newspim.com/news/view/20261211000132",
-            "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xNGZtZk40WlJXUnRtU21FMHZieGtkVjBySWcya3Rnc1hPSlI3V0JOMzhjTXRteURtODh0QlB4RVN0ZjdsUUg1MmtXTEZFTUhPcVoxNWNTckJFZUJJLS1r?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZUVfNldyRWlZc3Ytd2FIallTNFFUcVdLZTd1OG5vTjcyUGx3YkZEMkdScXR1R1p3NlVzbDRuQm44eWd0NGc1Q0N2amZ0c3FyLVAyT054ZjZzd0w3a3VkYkMwejdjYzlVSUNZ?oc=5",
-            "https://www.goodmorningcc.com/news/articleView.html?idxno=457565",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTFBpaUdidHM5MmRBaDlOenNZS2NzUmV2SUl2Rmc2ZHMwYlRWTkk2eERVV01BSmxiVkd5MURTal9TQ1RZcFpRSjh5UGwzaklyb0p0RHJTNEFac1ZuQkI5RFNwQ19CQVVnM0NaYXBtNGNYSElzZw?oc=5",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LRnowLVlpLUx0OVNmTF9JX1J1WEJGNXpRUVE4bFNtVEtrdmR4dW50UkJETlB6MGFxckJvTlU0b2tvQWtZSHVDMGpDZ2Q4Uk1WNXl0X185UEk2SnVqNXRUbk9mZDhRR1dScThUUw?oc=5"
-          ]
-        },
-        {
-          "title": "의성군, 외국인 계절근로자 고용 농가 보험료 지원…군비 8400만원 지급",
-          "source": "eroun.net",
-          "date": "12.11",
-          "links": [
-            "https://www.eroun.net/news/articleView.html?idxno=98661",
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYWENQVUttUldUNjhma29DNmpfVUZyMkFNV0kzdUlmdDNWSXpLb1R1ZmpqNDR2QW81SVZaN1hCbTJmNDlkTzcxazZRMzVocURCMG1uV3RxdGF4RmpzWmxqRnU5UFJ0QQ?oc=5",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SOFVSdWIwaERxS284M24xV0RHUUIwR3VweUVEWGZtRlhtWnh1UjlfM3NSTWROeGdJS2laX2JuZERyMHRaRVhMckhNOVNYRE1QbWNQR1BuUkpxNmdTbjdaZ2lsV1lzc2pYaGxoWGJRaw?oc=5"
-          ]
-        },
-        {
-          "title": "［기획］ 고창군, 외국인 계절근로자 3400명 유치…세계유산 품은 체류...",
-          "source": "eroun.net",
-          "date": "12.11",
-          "links": [
-            "https://www.eroun.net/news/articleView.html?idxno=98650",
-            "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IREpQb2J3bjRiQWlVRUx3UHlhNlFETEV3N0JWZmhDV2pYcElKazE1TmprWmgtd0tVeHNfeWVmOTJnTFNNSzBHS2FRYjJMeHpVa3ZiUHE5VzdaUE5lTlRHaTVMU1RCUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTFBja003bDl5TjI3VXU2U1paVlBtWUpEOUhTc0xPS3NhVkhUVUxKazVVOHhhOTBnMVJBSzBPaGxwUkU1NENXZWlKTEk2bFlhYWZfVE9HSFpBTllZd0lQTXBSejNUN2ZlZlVxVmc?oc=5",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE4zZ0dnaUtYZmQyR2tNbEJub2FxT08wV01hOW1wbTFsTU1oMGNBZVlIM0ZFRmhwelNCNHlmeW9BcVQ0TGQwUjlmTnh1VDFORmNxS0VYelNfN0c3NmwzcXR1c1psQTdVQ3lFMHhqUGNCSjdOdw?oc=5",
-            "https://www.newspim.com/news/view/20261211000206",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0WmxFa2hpYTRVOW4wVGV5b1BZR0RRQW1aYUJIdGRaUHN1blV1NEVpQWtLeUpvWW1UQm82VE5HM2dFVlJnLXpzVkg1YVE4aDI2TDVGeHdWZERrSEFP?oc=5"
-          ]
-        },
-        {
-          "title": "고창군↔송출국, 외국인 계절노동자 안정적 유치 위한 실무협",
-          "source": "한국시사경제",
-          "date": "12.11",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nTk5kd2c2S29HMU15a1R3aTBORG42a1Vnak80dGRucXJLMFMtT1laXzFPSWNKemxaZEI5SDdiNDREdjd6ZTZudTRGWmluTzdvS0JuZGF2enNtZURXVWVKdGxZcXJ0OF9DeUE?oc=5",
-            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LcTZyWXFtem1QQkUzRTBocTVmMnMwcktGTExOVS1QUDVqMDVjYnlEdmppTkQ2d0Nhd00yWnZQbFV5aFdXbmp1enk2YVJDYWpCNHhSVw?oc=5",
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaGlibnVFRkRBcXllVXpPUk9abGxxQUxRbnZ1RjI4Nm9mS2FTM2NVUy1XamhpeFItZXc5bHoxRFFfdHRCQ1RldERDVmV5cmYwcVBTVnhaSXF0MDdMZkU0YVRSRWVITFZX?oc=5"
-          ]
-        },
-        {
-          "title": "완도서 새벽에 출산한 외국인 계절근로자 엄마와 아기, 119 도움으로 무...",
-          "source": "news.tf.co.kr",
-          "date": "12.11",
-          "links": [
-            "https://n.news.naver.com/mnews/article/629/0000560732?sid=102"
-          ]
-        },
-        {
-          "title": "2027년 외국인 계절근로자 고용주 사전교육 실시",
-          "source": "도민연합뉴스",
-          "date": "12.11",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTWhCMWQ5Wm1oOWwzVXZfaXRpQXVTSW5xUFpuT001T1FjQ1d5N1VlT2pBek11UUxPY3Z3S1ZyN1R2Qk4wb0tMTWIxZWEwYWN1TzJkbm9HNERPYWdESFI2a0FsVzZSek52VFE?oc=5"
-          ]
-        },
-        {
-          "title": "사천시, 농촌 인력난 해소 기여 공로 인정받아 계절근로 우수사례 경진대회 '우수상' 수상",
-          "source": "피디언뉴스",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2d0VQMDVFZjJKUnZiM1dWWHhMVjRPU1hIWEpONUhDVVV2Mk5QNGcyRmc4SFhLaF9VUFh3eGI3b3hFaGFvcDBzdWY2alJELVVjTk5heGZ1alZQSzBB?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1706
@@ -3578,6 +3509,72 @@
           "date": "12.21",
           "links": [
             "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZTkVlZzJQVGtWYmpNT2ZEdHVPYm5NR25IWENzQkFGblhmTlhxTjJ1ZlpRaDFiVzNIOGp4SDdlR3lDbHJONmEwdHlFLUVic1VmcWtFOW9HckI3Q3FxQ2tDSmdzS2dLbVp1OFZyaXlB?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1743
+      ],
+      "sent_at": "2026-12-22 11:30",
+      "items": [
+        {
+          "title": "횡성군, 내년 외국인 계절근로자 도입 준비…참여농가 교육 본격화",
+          "source": "sentv.co.kr",
+          "date": "12.22",
+          "links": [
+            "https://www.sentv.co.kr/article/view/sentv202612220085"
+          ]
+        },
+        {
+          "title": "영주시, 베트남 계절근로자 유치 협력…내년 1000명 도입 추진",
+          "source": "daily.hankooki.com",
+          "date": "12.22",
+          "links": [
+            "https://daily.hankooki.com/news/articleView.html?idxno=1437915",
+            "https://www.etoday.co.kr/news/view/2663904"
+          ]
+        },
+        {
+          "title": "중해심, 외국인 선원 맞춤형 다국어 안전교육 자료 배포",
+          "source": "dailian.co.kr",
+          "date": "12.22",
+          "links": [
+            "https://n.news.naver.com/mnews/article/119/0003169172?sid=102"
+          ]
+        },
+        {
+          "title": "중앙해양안전심판원, 외국인 선원 안전교육 3개국 언어 지원",
+          "source": "뉴시스",
+          "date": "12.22",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014398932?sid=101",
+            "https://n.news.naver.com/mnews/article/001/0016513591?sid=102"
+          ]
+        },
+        {
+          "title": "같은 일터서도 비자 따라 가족 초청 갈린다… 제주서 이주노동자 권리 ...",
+          "source": "파이낸셜뉴스",
+          "date": "12.22",
+          "links": [
+            "https://n.news.naver.com/mnews/article/014/0005622838?sid=102"
+          ]
+        },
+        {
+          "title": "영주시, 베트남 2개 지방정부와 '계절근로자' 협력",
+          "source": "뉴시스",
+          "date": "12.22",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014398504?sid=102"
+          ]
+        },
+        {
+          "title": "당진시, 외국인 계절근로자 45명에 모국어로 적응 교육",
+          "source": "idjnews.kr",
+          "date": "12.22",
+          "links": [
+            "https://www.idjnews.kr/news/articleView.html?idxno=304786"
           ]
         }
       ]
