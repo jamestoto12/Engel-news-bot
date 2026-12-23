@@ -1633,16 +1633,19 @@
     "82534851c1682c8f8f3ebdf16d9d9b35",
     "7ddd2e8636e39212cd45f41a5135bbaf",
     "d2273bcb8ab828c2d39ede7742bf8886",
-    "d50f0955a40a71c40ba665e951da2675"
+    "d50f0955a40a71c40ba665e951da2675",
+    "aa53ea467ba23f570daeea90a97ecdba",
+    "57642d7846b67798846fd3aa9f3eddbd",
+    "7e28b2ae50f005b87313953c751c7c4a",
+    "412a4cddfab84ea8e43a906f5daac6eb",
+    "3af69539905ae6404d9c096a0cb60892",
+    "2e6c9c0b911d0ba4b71eb4b56be7cc75",
+    "07446c13509945845ab0eaae7da7b1b6",
+    "798ef4008bb5a96b2f769d592aa57f16",
+    "4711822bec20199064a38ad5dd4b9916",
+    "8b74af84635a73239b833bf8a15b95cf"
   ],
   "titles": [
-    "진안군 공공형 계절근로자 출국… ‘다시 돌아올것’",
-    "[진안군] 공공형 계절근로자 78명 출국",
-    "고성군, 수확기 일손 위한 공공형 계절근로 준비",
-    "영주시 농촌 인력난 해결사 '공공형 계절근로자', 한 해 일 마치고 귀국",
-    "보성군의회, 농축산과 행감...\"외국인 계절근로자 합리적 운영\" 요구",
-    "[고성 소식] 50명 수용 외국인 농업 계절노동자 기숙사 건립추진",
-    "강진 외국인 계절근로자 4년 새 9명서 253명",
     "계절근로자 11만명 배정한 법무부…“해외선발부터 고용관리까지 총체...",
     "고성군, 농업 노동자 기숙사 건립 사업 선정…2029년 공공형 계절근로 준비",
     "문체부, 정상회의 주간 7개국 방송사가 8개 프로그램(12회) 방송… 인공지능·돌봄·계절근로·전통문화 현장 소개",
@@ -2035,27 +2038,18 @@
     "영주시에서 계절 근로자 파견 및 수용에 관한 협력 협정을 체결했습니다.",
     "삼우선박㈜, 외국인 선원들과 따뜻한 연말 나눔",
     "진안군, 외국인 계절근로자 1,011명 돌파… 내년 공공형 인력 지원 확대",
-    "계절근로자 150명마다 전담인력 1명…2028년부터 배정기준 바뀐다"
+    "계절근로자 150명마다 전담인력 1명…2028년부터 배정기준 바뀐다",
+    "“옥수수 따러 왔어요”… 괴산, 계절근로자 제도로 219억 절감",
+    "불법체류·근무처 미변경 외국인 선원 7명 검거",
+    "HD현대重, 외국인 근로자 처우 파격 개선",
+    "진안군, 외국인 계절근로자 16명 입국",
+    "제주서 4년 넘게 일한 외국인 선원, 2000만원 임금체불",
+    "양구군, 필리핀서 내년 계절근로자 직접 뽑았다",
+    "외국인 계절근로자 농가 직접 선발…양구군, 필리핀 현지서 면접"
   ],
-  "updated": "2026-12-23",
-  "last_run_kst": "2026-12-23 18:00",
+  "updated": "2026-12-24",
+  "last_run_kst": "2026-12-24 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1711
-      ],
-      "sent_at": "2026-12-14 01:38",
-      "items": [
-        {
-          "title": "브로커 판치는 외국인 계절근로자 제도… 실질적 대책 마련 시급",
-          "source": "youngnong.co.kr",
-          "date": "12.13",
-          "links": [
-            "https://www.youngnong.co.kr/news/articleView.html?idxno=72723"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1712
@@ -3771,6 +3765,73 @@
           "date": "12.23",
           "links": [
             "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41bFRCLS10UXVuaVA4TERoTFdBeTg1dGxJbWpsSzkteDlXM2dfVmwzLXlpLWZPUjF4NEJ2Vi1nVnhtZ09pVzEtWDhNaFkxZi1FazdNMlZR?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1749
+      ],
+      "sent_at": "2026-12-24 07:00",
+      "items": [
+        {
+          "title": "불법체류·근무처 미변경 외국인 선원 7명 검거",
+          "source": "jejumbc.com",
+          "date": "12.23",
+          "links": [
+            "https://jejumbc.com/NewsArticle/880669",
+            "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12R2pyZExNM2c4R2k4STI1MmJ3RGtNLUNhZjRNX1p3aUh4bjFWOGMxZVp0bFZBWFd3MDdYMm5waGJvWFpnbDl4OTh5a3N5cXM?oc=5"
+          ]
+        },
+        {
+          "title": "제주서 4년 넘게 일한 외국인 선원, 2000만원 임금체불",
+          "source": "한라일보",
+          "date": "12.23",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE15dEU0b21FbVNXcVBkOVVMemVXUzQ5SVBJVHJyUko3SkNwUmdPNnc0dGFlRXBsT2tzeGpkN3ZTeDVmay00RFRVdzUzMW5PRHh3TlFrcElOWm1FdTJMd1Njbk1mZzlBSlRkUGc?oc=5"
+          ]
+        },
+        {
+          "title": "“옥수수 따러 왔어요”… 괴산, 계절근로자 제도로 219억 절감",
+          "source": "동아일보",
+          "date": "12.24",
+          "links": [
+            "https://n.news.naver.com/mnews/article/020/0003772196?sid=102"
+          ]
+        },
+        {
+          "title": "HD현대重, 외국인 근로자 처우 파격 개선",
+          "source": "ujeil.com",
+          "date": "12.23",
+          "links": [
+            "http://www.ujeil.com/news/articleView.html?idxno=397495"
+          ]
+        },
+        {
+          "title": "진안군, 외국인 계절근로자 16명 입국",
+          "source": "sjbnews.com",
+          "date": "12.23",
+          "links": [
+            "https://sjbnews.com/news/news.php?number=896219",
+            "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xZHpCSE9XN3poYjRsdVROWVJaemJVTHVoRk13S05ZWGZEMUtrZzRrR2NBaVhjNXloNWJ3bV9uaDlQY3hYS2FuZGZjSQ?oc=5"
+          ]
+        },
+        {
+          "title": "양구군, 필리핀서 내년 계절근로자 직접 뽑았다",
+          "source": "뉴시스",
+          "date": "12.21",
+          "links": [
+            "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zSlZpdEVFNWdvV2lkcWhnZ20tS01TcUpNX0pXNnFTOTRZcW9ld2VMOFJQaGlFZTVSWHVPbTgzSDBJc1lYbTZSZ3VaZ3Eya1FOTVZTaXMxWjZZaTk1bk9SZVlQaVFET3lXY3RLZU9RSUdTb2lhLWxpMdIBeEFVX3lxTE4zSlZpdEVFNWdvV2lkcWhnZ20tS01TcUpNX0pXNnFTOTRZcW9ld2VMOFJQaGlFZTVSWHVPbTgzSDBJc1lYbTZSZ3VaZ3Eya1FOTVZTaXMxWjZZaTk1bk9SZVlQaVFET3lXY3RLZU9RSUdTb2lhLWxpMQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0Y05sWlRSc294UjRWeEpkSzdUakZCNDlUR2JSR2d6WGRzMGdNRXNibmRhSEtQczFuSTVWUE5UTEdGX0RTVVoxV19rRW8wRVlJdmlmeHljYjVTSVZFTTM5YWtJNUVDOW8?oc=5"
+          ]
+        },
+        {
+          "title": "외국인 계절근로자 농가 직접 선발…양구군, 필리핀 현지서 면접",
+          "source": "프레시안",
+          "date": "12.21",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tcnlhVEdNRmpCUlh0UkVkUkM3Q3BPcnFGWER2c0JzSl9LZ0pkMk5sSEpVUVZKb0IyQmdmdTNXU2M1NV9ablI0d2piNFU4VWhlMXhuMk83NVd6Y2hJbkxVNDZITW1fWjdPSjlJ?oc=5"
           ]
         }
       ]
