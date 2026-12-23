@@ -1606,17 +1606,17 @@
     "a517bc7e3a971d9fc63aa73a50060bb9",
     "9f3ee34b6c79f9617e79129e4766961e",
     "264ea0b5ab4920ef619601c46e4be8d7",
-    "6b0e5fe1c057e92866042aaa7d42cdf1"
+    "6b0e5fe1c057e92866042aaa7d42cdf1",
+    "4d4a3760dcc6d884bdef5bf0c1669bdc",
+    "86588b99090342def6b1476dd7537744",
+    "b20e23fd8ac7f8afd1b821bcc696a9a5",
+    "bedcee339feab2584f104428c7184c92",
+    "974a0dcfa96c91c507cdd358ca0aee26",
+    "c3470219309417f7c79d76b1cc5ca023",
+    "ee782153f63ea8e14621c565b0db8222",
+    "3a45038c290ad892fcee54e8602e3892"
   ],
   "titles": [
-    "해남군, 외국인 계절근로자 3대 의무보험 계도기간 내 가입 당부",
-    "\"내년에도 꼭 다시 올게요\"…진안군 공공형 계절근로자 '고향으로'",
-    "계절근로자 인권 사각지대…경기도, 해법 찾는다",
-    "양구군, 캄보디아 계절근로자 도입 협약 갱신…내년 농촌 인력 확보 나...",
-    "경기도, 12월9일 '경기인권포럼' 개최…외국인 계절근로자 인권보호 방...",
-    "“내년에도 계절근로자 정상 입국한다”...양구군, 캄보디아 노동직업훈...",
-    "계절노동자 장기근로 길 열려…정부, 숙련비자 시범도입 논의",
-    "경기도 외국인 근로자 인권 보호 나서…피해 구제 모색",
     "인권침해 겪은 외국인 계절근로자 87.5% “참고 넘어갔다”",
     "2026 경기인권포럼, 계절근로자 인권보호 논의",
     "[태백시] 2026년 외국인 계절근로자 395명 일정 성공적 마무리, 농촌 일손 부족 해소 ‘톡톡’",
@@ -2008,35 +2008,19 @@
     "4년 넘게 배 타고 빈손 귀국… 외국인 선원 임금·퇴직금 2천만 원 못 받아",
     "외국인 계절근로자 6천명 시대 지자체 관리체계 `제자리 걸음'",
     "한국서 4년 넘게 배 탔는데…임금·퇴직금 못 받고 떠난 외국인 선원",
-    "청도군, 필리핀 방문…외국인 계절근로자 협력 기반 확보"
+    "청도군, 필리핀 방문…외국인 계절근로자 협력 기반 확보",
+    "외국인 근로자에 500억 쏜 HD현대重…임금체계도 다시 손봤다",
+    "'체류외국인 300만명 시대'…법무부 내년도 비자 발급규모 논의",
+    "제주 어선 외국인 노동자, 임금 체불 만연? 수 개월 동안 밀려",
+    "고창군, 북부권 농업근로자 기숙사 준공..“지역내 3번째 계절근로자 거점 완성”",
+    "제주 외국인 선원 임금체불…“해수부 특별근로감독 촉구”",
+    "법무부, 외국인 계절근로자 관리체계 강화·행정절차 간소화 추진",
+    "문경시, 라오스 현지 면접 통해 2027년 계절근로자 선발",
+    "청도군, 필리핀 카빈티 방문…농특산물 수출·계절근로자·새마을 가치로 국제협력 넓힌다"
   ],
   "updated": "2026-12-23",
-  "last_run_kst": "2026-12-23 07:00",
+  "last_run_kst": "2026-12-23 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1708
-      ],
-      "sent_at": "2026-12-12 11:30",
-      "items": [
-        {
-          "title": "H-2B 비숙련 취업비자 6만여개 추가…한국도 대상국 포함",
-          "source": "radiokorea.com",
-          "date": "12.12",
-          "links": [
-            "https://www.radiokorea.com/news/article.php?uid=512423"
-          ]
-        },
-        {
-          "title": "[오늘의 강화]강화군, 계절근로자 75명 확대·새마을 지도자 350명·화개정원 교육 13명",
-          "source": "글로벌경제신문",
-          "date": "12.10",
-          "links": [
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdC14eW92bGtBdlBmUmxOOHFWdjhGN3BLeENYSEtNeVV1Z3FGd3FVQTdXMUtpYkp6ck51SkMwQVlmaVNpd2NuQnM3dU0wYXNQdzNDTGxfT0kxYzNrY3YweVZYb05BZHNkYTd2LdIBcEFVX3lxTE9JNmJ3WUk3RnVDMTBxNnpBOXZjcFBxc0d1c1ZoZm80aFJIMzEwMGdqaXJvb0dFLVVfaU5sWFdLZlhhN3J0NUJxbXZ3dkxHY1NrUTZCUzJJd0lBaDZfSksyOGFYX2NtNlhMenFPcXBZNUw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1709
@@ -3643,6 +3627,78 @@
           "date": "12.22",
           "links": [
             "https://n.news.naver.com/mnews/article/662/0000111236?sid=102"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1746
+      ],
+      "sent_at": "2026-12-23 11:30",
+      "items": [
+        {
+          "title": "제주 어선 외국인 노동자, 임금 체불 만연? 수 개월 동안 밀려",
+          "source": "mediajeju.com",
+          "date": "12.23",
+          "links": [
+            "https://www.mediajeju.com/news/articleView.html?idxno=368070"
+          ]
+        },
+        {
+          "title": "제주 외국인 선원 임금체불…“해수부 특별근로감독 촉구”",
+          "source": "KBS",
+          "date": "12.23",
+          "links": [
+            "https://n.news.naver.com/mnews/article/056/0012318677?sid=102"
+          ]
+        },
+        {
+          "title": "외국인 근로자에 500억 쏜 HD현대重…임금체계도 다시 손봤다",
+          "source": "한국경제",
+          "date": "12.23",
+          "links": [
+            "https://n.news.naver.com/mnews/article/050/0000114847?sid=101"
+          ]
+        },
+        {
+          "title": "'체류외국인 300만명 시대'…법무부 내년도 비자 발급규모 논의",
+          "source": "edaily.co.kr",
+          "date": "12.23",
+          "links": [
+            "https://n.news.naver.com/mnews/article/018/0006429869?sid=102"
+          ]
+        },
+        {
+          "title": "고창군, 북부권 농업근로자 기숙사 준공..“지역내 3번째 계절근로자 거점 완성”",
+          "source": "전북제일신문",
+          "date": "12.23",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE55OWhnTG5UMXo1bksxbnd0Vm5CT3AzaGNjYk9jQlVWcTRQR0xwaFFoSnVQRDU2MU5SRnJ3NnZLTkJBVmxsdEp5UkFLckw2V1g3WUk1X2VYLTBKVndQOUczUjVyVHJsMGQ0bGc?oc=5"
+          ]
+        },
+        {
+          "title": "법무부, 외국인 계절근로자 관리체계 강화·행정절차 간소화 추진",
+          "source": "수도권지역뉴스",
+          "date": "12.23",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HWGRrUG8yRTd1Qmp4OWhDdUR3UU5CbFI1NElkUDlzNHpQVlF2WGtWaENjX2tTd24tYkxOamJqOUZzd292aHl0aHhBOWRIOTNZWlVJQlQ4bEpsSnEwNGdjNmFlZnVWVHRv?oc=5"
+          ]
+        },
+        {
+          "title": "문경시, 라오스 현지 면접 통해 2027년 계절근로자 선발",
+          "source": "더쎈뉴스",
+          "date": "12.22",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yOXJzRXRwbjRkRFFoX05SdVloVnhpb0Jud1NKVFhScnRUaTI2SldXOVJaX0VSRE9HMUlDNFpEUDBMQUxLT3NydjN5TVVJWlFfYUNEOW1taVRkNjQ1Vl9ScE9OT2FCR1BC?oc=5"
+          ]
+        },
+        {
+          "title": "청도군, 필리핀 카빈티 방문…농특산물 수출·계절근로자·새마을 가치로 국제협력 넓힌다",
+          "source": "국제i저널",
+          "date": "12.22",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdWRyRV9DQ194WHFfejdJSUI2Y2E4XzZHMEk2UjhGRGlZTVVkZGRSX05rbmlBRGZwY0loVkRDTElzVjZIY1BuejJYdzZTUHFYOUN5S1FVT1FUY3FoMzJHQ08zLTRIZ0E?oc=5"
           ]
         }
       ]
