@@ -1614,12 +1614,15 @@
     "974a0dcfa96c91c507cdd358ca0aee26",
     "c3470219309417f7c79d76b1cc5ca023",
     "ee782153f63ea8e14621c565b0db8222",
-    "3a45038c290ad892fcee54e8602e3892"
+    "3a45038c290ad892fcee54e8602e3892",
+    "6fbd32e773f930d497c93a7c8aedb223",
+    "ae466ff26f801c8411687b9bb6d143c7",
+    "a0d21fc3433baa1aa1122d247ce828c7",
+    "388bcc8bef4ac3f200489ff3ecd9a145",
+    "35f6a9e37c3d9b912d0648ddfaf0c64b",
+    "46981ab0446194682153d5d39b93dad2"
   ],
   "titles": [
-    "인권침해 겪은 외국인 계절근로자 87.5% “참고 넘어갔다”",
-    "2026 경기인권포럼, 계절근로자 인권보호 논의",
-    "[태백시] 2026년 외국인 계절근로자 395명 일정 성공적 마무리, 농촌 일손 부족 해소 ‘톡톡’",
     "풍랑주의보 속 독도 북동쪽 74㎞…외국인 선원 구조 해경 10시간 사투",
     "\"피해 입어도 참았다\" 87.5%… 경기도, 외국인 계절근로자 인권 해법 찾는다",
     "[고령군 行政] 고령군 외국인 계절근로자 500명 시대…고령군 행정은 준비돼 있는가",
@@ -2016,36 +2019,14 @@
     "제주 외국인 선원 임금체불…“해수부 특별근로감독 촉구”",
     "법무부, 외국인 계절근로자 관리체계 강화·행정절차 간소화 추진",
     "문경시, 라오스 현지 면접 통해 2027년 계절근로자 선발",
-    "청도군, 필리핀 카빈티 방문…농특산물 수출·계절근로자·새마을 가치로 국제협력 넓힌다"
+    "청도군, 필리핀 카빈티 방문…농특산물 수출·계절근로자·새마을 가치로 국제협력 넓힌다",
+    "해경, 제주 해상서 불법체류·근무처 변경 미신고 외국인 선원 적발",
+    "신고 인원과 다른 승선원···제주서 외국인 선원 7명 적발",
+    "서귀포해경, 출입국관리법 위반 외국인 선원 7명 적발"
   ],
   "updated": "2026-12-23",
   "last_run_kst": "2026-12-23 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1709
-      ],
-      "sent_at": "2026-12-13 07:00",
-      "items": [
-        {
-          "title": "폐모텔이 농촌 인력난 해법으로…함양형 계절근로자 모델 전국 최우수",
-          "source": "kukinews.com",
-          "date": "12.12",
-          "links": [
-            "https://www.kukinews.com/article/view/kuk202612120041?mtm_campaign=naver",
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wNDktaXRBR3A5T0JYUkRGbVNieG5YVm55cTJsNDRMT29kc2lackpqbFpwd1JKaVFMRlU3T3ptNm9tWGJicHBkQmtxS01heG1MXzFjZ3NyWHJ0eGI2NllPeHpiSQ?oc=5"
-          ]
-        },
-        {
-          "title": "국경 경비대가 외국인 선원들에게 소지품을 돌려주고 있다.",
-          "source": "Vietnam.vn",
-          "date": "12.12",
-          "links": [
-            "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTDJsWEdUX2RfT2EwTHluMld1SkxPejB4eldfV280Rllsb1JnNm1yN1psUEVLa0t1c2xwU283OEgzbnNLcmg2LXV5dzEyYlNUQ0xFM3RKbzhqbFdyX1JQekpHbXZsbTFkbUZJdDl1U1NwUEJDQUY2RmJjMVNvVWlMenQ1aHdFQkZ5UXdvUGhyekk?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1710
@@ -3699,6 +3680,41 @@
           "date": "12.22",
           "links": [
             "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdWRyRV9DQ194WHFfejdJSUI2Y2E4XzZHMEk2UjhGRGlZTVVkZGRSX05rbmlBRGZwY0loVkRDTElzVjZIY1BuejJYdzZTUHFYOUN5S1FVT1FUY3FoMzJHQ08zLTRIZ0E?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1747
+      ],
+      "sent_at": "2026-12-23 17:54",
+      "items": [
+        {
+          "title": "해경, 제주 해상서 불법체류·근무처 변경 미신고 외국인 선원 적발",
+          "source": "headlinejeju.co.kr",
+          "date": "12.23",
+          "links": [
+            "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604346",
+            "https://n.news.naver.com/mnews/article/003/0014403412?sid=102",
+            "https://n.news.naver.com/mnews/article/661/0000088548?sid=102",
+            "https://www.jejudomin.co.kr/news/articleView.html?idxno=403689"
+          ]
+        },
+        {
+          "title": "신고 인원과 다른 승선원···제주서 외국인 선원 7명 적발",
+          "source": "jejumaeil.net",
+          "date": "12.23",
+          "links": [
+            "https://www.jejumaeil.net/news/articleView.html?idxno=408067"
+          ]
+        },
+        {
+          "title": "서귀포해경, 출입국관리법 위반 외국인 선원 7명 적발",
+          "source": "연합뉴스",
+          "date": "12.23",
+          "links": [
+            "https://n.news.naver.com/mnews/article/001/0016517527?sid=102"
           ]
         }
       ]
