@@ -1671,17 +1671,18 @@
     "0fd2e1c51f2042841a9c0a803739020a",
     "b32dca477d3c55b8cecf1d4ee74c90cc",
     "6391dc1d23b3ea28cd3df222cbc7489c",
-    "4fc068a6bdc70592011a6e2c100779a4"
+    "4fc068a6bdc70592011a6e2c100779a4",
+    "ef7545dff25bd5c29deaf983a86cd46e",
+    "58d8ad37fcce3e4f10322356496ba7a9",
+    "1718b487244109cc03a044179102c8c3",
+    "ade547f207cf8a75e5ad0371b8462f80",
+    "2327cee60ff596293f4bc82cd12f25c7",
+    "635b33e125f3979b3dac871df6ed2e46",
+    "23dd686dbd2b8b0d9ba5e61613793f97",
+    "f080531cb2eb13cab20a61be15591618",
+    "80a5786db0fed6d9e5a309f5c1bdaa43"
   ],
   "titles": [
-    "[고창소식]군, 외국인계절근로자 기숙사 건립 공모 선정 등",
-    "[익산시] 농촌, 외국인 계절근로자 556명이 채웠다",
-    "벼랑 끝 내몰린 '농어촌 계절노동자' 제도 개편 시급",
-    "괴산군, 라오스와 외국인 계절근로자 업무협약 갱신, 농촌 인력 수급 안정 기반 강화",
-    "완도해경, 외국인 근로자 대상 마약 유통조직 적발…9명 송치",
-    "괴산군·라오스, 계절근로자 도입 확대 등 협력 강화",
-    "조만석 대구 군위군의원 “농번기 인력난 해소해야”...외국인 계절근로...",
-    "외국인 선원에 ‘야바’ 유통…완도해경, 9명 검거·8명 구속",
     "익산시, 외국인 계절근로자 556명 배치 '역대 최대'",
     "괴산군, 라오스 계절근로자 도입 협약 2년 연장… 농촌 인력난 대응",
     "라오스 외국인 계절 근로자 2년 연장",
@@ -2073,100 +2074,19 @@
     "당진시, 캄보디아 노동직업훈련부와 외국인 계절근로자 도입 개별협약 ...",
     "천안시, 캄보디아와 계절근로자 MOU…충남 시군 동참",
     "외국인 계절근로자 관리체계 이렇게 바뀐다",
-    "외국인 계절근로자 주거환경 개선 ‘첫발’"
+    "외국인 계절근로자 주거환경 개선 ‘첫발’",
+    "충남도, 캄보디아와 외국인 계절근로자 도입 협력…농촌 인력 수급 안정화 기대",
+    "충남, 캄보디아와 계절근로자 도입 협약…농촌 인력망 다변화",
+    "외국인 300만 시대, 한국 취업비자 발급·임금 기준 개편 추진",
+    "충남 외국인 계절근로자 '3년 새 3.3배'…캄보디아 인력 수혈한다",
+    "완도군, 인구정책 평가 우수상… 섬 생활거점·외국인 근로자 정책 성과",
+    "충남도, 캄보디아와 계절근로자 협력…농촌 인력 부족 대응 통합 업무협약",
+    "충남 농촌 인력망, 캄보디아까지…도·14개 시군 계절근로자 도입 업무협약",
+    "당진시, 캄보디아와 농촌 인력 수급 협력…외국인 계절근로자 안정적 확보 나선다."
   ],
-  "updated": "2026-12-24",
-  "last_run_kst": "2026-12-24 18:00",
+  "updated": "2026-12-25",
+  "last_run_kst": "2026-12-25 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1715
-      ],
-      "sent_at": "2026-12-14 11:30",
-      "items": [
-        {
-          "title": "횡성군, 외국인 계절근로자 1,732명 운영 마무리⋯농촌 인력난 해소",
-          "source": "kwnews.co.kr",
-          "date": "12.14",
-          "links": [
-            "https://n.news.naver.com/mnews/article/087/0001237657?sid=102",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyVGd5Uk5maUcyTHZSb1hacFVzdExpMFJvRXdMcUJUV1RuVW53eGZJbFpIT1ZEMmRhaW5LUXlJeFZ2ejdLVnNzSnIzVDJIZ1pMZ29wV2ZaekttdmfSAWBBVV95cUxNQ0NQWWF5MC1mTFJjbEtkWkJzanNQZG1Db1hkUHZrMlMtSUYzWXBJa3A4TFNkYXJFY1hKaVUyd1A5OWZOWU04aVJFSEtMN09GbnpOdmZyLWE3RlpIa2hTbTY?oc=5",
-            "https://n.news.naver.com/mnews/article/001/0016497172?sid=101",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hU21nT1Y1cExWa3AwUFRvUUpUeVE0cHY0MWpaeWY1Vm82Q21zYTN4SUZyRHAwREFWaEdaODI0RDFfVXEwOHNvY2E0ajRxbHpsMzgzNmFUVXhLaFNBRzk1QkN4SmhlX0NNMWptRGJDRG3SAXRBVV95cUxOQWFramFlbTJqV3pfcnFvb01kREE0NVV5anFxZnF6OTNpdEhhd0FoR04zR09aVFhtbVNQZWFfUlM5WXZhVG0yLXh0YXZVVTBkZ09ZYUQtY3pDdDNHX3R0eTBjUzlWS1BXdFAzZkozVktkNThYNQ?oc=5",
-            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503881",
-            "https://www.sentv.co.kr/article/view/sentv202612140054"
-          ]
-        },
-        {
-          "title": "곡성군-곡성농협, 계절근로자 활용 인력난 해소 잇단 성과",
-          "source": "greened.kr",
-          "date": "12.14",
-          "links": [
-            "https://www.greened.kr/news/articleView.html?idxno=357350",
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80OWo0MDlsS29yQVpVcmpnMU9LV1JjeENYQlJrbnFlT2plWEFYNjZqTEhIbVJ4b0JrbjQ5MnFSQkt6VnQ4aUhWYTlRMFBjVjJqa2RueVl1MFU0RUFzNWEwaVJYbFUtQXMx?oc=5"
-          ]
-        },
-        {
-          "title": "“농번기 인력 걱정 던다”…홍천군, 베트남과 계절근로자 협력 확대",
-          "source": "http://www.reporternside.com/",
-          "date": "12.14",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE16aFlJUDNwYmx5ZERLNVRkOHFwdHR4Yk80Tm9wVXFVN2VaOWpiMExVR29UOWdXdVg3Z1oxR1pkLTBVT3VoZU1GYkstNV9oSXdTa21mcDg0RGQ3dWYtc3UwZFBwc1ZLdzdGZUNrNXUyLWdGZw?oc=5"
-          ]
-        },
-        {
-          "title": "의성군, 공공형 계절근로센터 운영 농협 3곳, 의성쌀로 이웃사랑 실천",
-          "source": "내외일보",
-          "date": "12.14",
-          "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Cam56Rk5lR1lwUWx3aGdvT0pkOE12dDBGeHpXTE9vWmZaV3FBT3Q5WGFHQkg4bHR2OE1qeEdaaC1wUDJlRXl4aHdfT19fMmJZWk1jbnNvcDNCbGRqbTU5VkthTS1GVkFBVXhMYlY4bw?oc=5"
-          ]
-        },
-        {
-          "title": "신세계·신라면세점·코웨이·샘표·동서식품, '소비자중심경영' 내재화",
-          "source": "srtimes.kr",
-          "date": "12.14",
-          "links": [
-            "http://www.srtimes.kr/news/articleView.html?idxno=220219"
-          ]
-        },
-        {
-          "title": "홍천군, 베트남 동탑성과 계절근로자 직접 협약",
-          "source": "enewstoday.co.kr",
-          "date": "12.14",
-          "links": [
-            "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503882",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxRXg2dTlWSmlVNkZ0YlU1dGRVTDlMbkJ5alNBZFF2djhwX2JaaTdYcDZqZ2ZjTlVXZ1dlRU51cVdKSFY5R3FwdG5zMDFaYndxMDVtNUlFQl8tSDlqRUNPamZvdGNka0Z4QlNNYlJpNErSAXRBVV95cUxOOG1OdTRTREIwU1NEbVFYZE5CbFpNcHBONmloV3doay1QTTgzbTNiM2E5V2JUNkpNbUFNcVBWMkpERWNzbGROTEhsb0pqM3hlUHRhWXp4dm5IVTdHY3IxT0hmR2JoejBrMTdFYXdyZHJkbXRQMw?oc=5",
-            "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sc1BCZ3hhUjlkRVVsQWZhM1UwOXB6eE5Yc3QyR3lwbDl6bkZLZ2tXYVRVVUZGa0RzTGVmRGlyV0t0VWVCclRnd19BSC02VVV0YUpJQ0FLeFhtck9PVE9odFFyMkRVOHNwZmdtOFdOQi1wWGIw?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 어선원 36%가 베트남 출신… 수협, 인력 수급 협력 강화",
-          "source": "the-biz.co.kr",
-          "date": "12.14",
-          "links": [
-            "http://www.the-biz.co.kr/news/articleView.html?idxno=733369"
-          ]
-        },
-        {
-          "title": "청도군 외국인 계절근로자 선발에 군의회까지 동행?",
-          "source": "g-enews.com",
-          "date": "12.14",
-          "links": [
-            "https://www.g-enews.com/view.php?ud=2026121408371212997d9ce08d08_1",
-            "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVdmQkdnRHI5ZW1WMmh3LVV4VVhxQm5lLWhDMUR2dUN5SEx3dDM0a3FSVzJhQWxMVDlkdWRUaXRGbGJNWlpDQjlEUF9DQVVvV3VsM1p2MXRYa3loRU5qSVdSQXF5M1d5d09PdklrejU4ckN5eFI5b0RZZXJ2bGdULTU5V3g?oc=5"
-          ]
-        },
-        {
-          "title": "1,700명 투입 성과…횡성군, 외국인 계절근로로 농촌 인력난 숨통",
-          "source": "www.reporternside.com",
-          "date": "12.14",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE5aN2U4RW45X2FXbFV2SW9hZ3BYeXBPdkhzaVlkRHVwODBBeS1xODY4UlY5Slg2bVRpLUdORlM2NHIyTEk1Mmw5bXFHUU93MW1UMWVjTzhONmpBQUhGWHQwZTg5X0FHM0dFY0VJLXFZaHV3UQ?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1716
@@ -3930,6 +3850,79 @@
           "date": "12.24",
           "links": [
             "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yYUVGMVk3UlFkUmlkVzVmSTlycFlNd0VFamEzN0JCZnMzcGhnMnM1a05lVjlxNVlyNUFDd3RVQnczR2FXZXA5Vkc0aVdrQXFwVzdHbGgyQndsTjc0SENiaEg2UWZSQVUtd21j?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1751
+      ],
+      "sent_at": "2026-12-25 07:00",
+      "items": [
+        {
+          "title": "충남도, 캄보디아와 외국인 계절근로자 도입 협력…농촌 인력 수급 안정화 기대",
+          "source": "경충일보",
+          "date": "12.25",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vWUtVWkJDRVFGMzZWcEx6cEJZU3ZaeDRqRXpaTkZxd2piVHFydlVMdFZ1bk81SENLZFIySUpSLXNWQUxualpmZklwNmpGcUdxV0RHU21jUlE?oc=5"
+          ]
+        },
+        {
+          "title": "충남, 캄보디아와 계절근로자 도입 협약…농촌 인력망 다변화",
+          "source": "뉴스아이이에스",
+          "date": "12.25",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE95SnJEaUhsVnRWQl9sSmlFaVg3R0VfRmtxQWJITk5pMTN3SGlaWS1NLXFzeG9pTDRSNVRxT20xSVhEd0xoWXdhVk5xMlRPMzlVSVlGOXVaVHZ0dmk2U0hRSE8zQ2VFMUtmSHF5SVBB0gFyQVVfeXFMUFNPcnVwREpfYUYxSkE2NXJQT2wxN2FEeVQwY2xyZkcxeVktSFRiYW5RX0NzMWNVOGhzQWxTaHQwb1lHeGUya2twalVIc3NmSjBOZkVEMzMybEh0UFNIMU82cjVta0czcU1YQWJhaHRwczRB?oc=5"
+          ]
+        },
+        {
+          "title": "외국인 300만 시대, 한국 취업비자 발급·임금 기준 개편 추진",
+          "source": "인터내셔널포커스",
+          "date": "12.24",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YenZJZUt4NGhZSGZzWmxKazZYYWNGNTUzRS1CTFQ4WU04RzFjaFJsR2QyS2J5bEs2Z1JnZF9sY0l6QU5WMjZuUnJick9UaTRrZXpEZ2tR?oc=5"
+          ]
+        },
+        {
+          "title": "충남 외국인 계절근로자 '3년 새 3.3배'…캄보디아 인력 수혈한다",
+          "source": "greened.kr",
+          "date": "12.24",
+          "links": [
+            "https://www.greened.kr/news/articleView.html?idxno=358653",
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FMzNQVUpjc3hwb01DVFIydGxSMnBSdWRtWGcyckRqN0FWcXFZTEowX3hubjRicnR3RGpkSlZkemllX2ltSDlsMjBKWEdOQnJxYmNycGdtc19UR0FIOWwyakozSmtxdTlG?oc=5"
+          ]
+        },
+        {
+          "title": "완도군, 인구정책 평가 우수상… 섬 생활거점·외국인 근로자 정책 성과",
+          "source": "일등방송",
+          "date": "12.24",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiREFVX3lxTFB6LW4zT19rV2VZRmR2NlZJMFlDUVIyRjJBUmVWTElObnZYdVF2eGdKU05Mc0JzbXpXRzBxWnV5czFQXy1W?oc=5"
+          ]
+        },
+        {
+          "title": "충남도, 캄보디아와 계절근로자 협력…농촌 인력 부족 대응 통합 업무협약",
+          "source": "타파인",
+          "date": "12.24",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5welcyUGtpNjgyQWlic19CR21GVng5RW53S3dYbW5mY1VGbWRCd3lmdmlXSWpNTHQtNVRLekRSd2RYUVRrazdsWjBUWWRRNGQtSFdObjRlT0JoX0dXRVE?oc=5"
+          ]
+        },
+        {
+          "title": "충남 농촌 인력망, 캄보디아까지…도·14개 시군 계절근로자 도입 업무협약",
+          "source": "아시아뉴스통신",
+          "date": "12.24",
+          "links": [
+            "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OdjZZb3kwdWo4bTNyU3RYVy1KRTBZWjlLdEpwemRTc1ZCQ1dQZlVXTE9sQ0J6Q0taR1lpbnNWc1JLakVxdy1ZNS0tMjczMERPNE1VTVd3bGRXLW5FYVJUak5LWGg1UkhmcmFZTE5RTTZOS1p1?oc=5"
+          ]
+        },
+        {
+          "title": "당진시, 캄보디아와 농촌 인력 수급 협력…외국인 계절근로자 안정적 확보 나선다.",
+          "source": "현대경제",
+          "date": "12.24",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MNnBmLVYxcmJ3M0doWEZ1X0l0MmZBOWdwelFSRlFwXzdNSEpQNkZoN3BYSkZPazJ1bGdVR2VLTktseUZFTVA5cFd0UGpQTUVLRERJMlJMOFJNVTZwZ2s2dDNLRnZyMU1IRnVr?oc=5"
           ]
         }
       ]
