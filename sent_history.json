@@ -1680,11 +1680,11 @@
     "635b33e125f3979b3dac871df6ed2e46",
     "23dd686dbd2b8b0d9ba5e61613793f97",
     "f080531cb2eb13cab20a61be15591618",
-    "80a5786db0fed6d9e5a309f5c1bdaa43"
+    "80a5786db0fed6d9e5a309f5c1bdaa43",
+    "e31cc61c75f54e351cadaf20008ec82c",
+    "269ec7f99435c7fcd50cd7493d064706"
   ],
   "titles": [
-    "익산시, 외국인 계절근로자 556명 배치 '역대 최대'",
-    "괴산군, 라오스 계절근로자 도입 협약 2년 연장… 농촌 인력난 대응",
     "라오스 외국인 계절 근로자 2년 연장",
     "외국인 선원 임금서 숙식비 일괄 공제…노동계 개선 요구 : 사회",
     "선원노련 \"외국인 선원 숙식비 일률 공제 중단해야\"",
@@ -2082,53 +2082,13 @@
     "완도군, 인구정책 평가 우수상… 섬 생활거점·외국인 근로자 정책 성과",
     "충남도, 캄보디아와 계절근로자 협력…농촌 인력 부족 대응 통합 업무협약",
     "충남 농촌 인력망, 캄보디아까지…도·14개 시군 계절근로자 도입 업무협약",
-    "당진시, 캄보디아와 농촌 인력 수급 협력…외국인 계절근로자 안정적 확보 나선다."
+    "당진시, 캄보디아와 농촌 인력 수급 협력…외국인 계절근로자 안정적 확보 나선다.",
+    "충남 외국인 계절근로자 캄보디아까지 넓혀…1만3000명 넘어",
+    "천안시, 캄보디아와 외국인 계절근로자 업무협약 체결…농촌 인력 수급 다변화"
   ],
   "updated": "2026-12-25",
-  "last_run_kst": "2026-12-25 07:00",
+  "last_run_kst": "2026-12-25 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1716
-      ],
-      "sent_at": "2026-12-14 18:00",
-      "items": [
-        {
-          "title": "박형용 지적한 계절근로 운영비 1억5천, 전액 삭감",
-          "source": "옥천신문",
-          "date": "12.14",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTFBadjdoTDZSOHNNc1NwUVFvUFE5NXpfd0xrWmNnZTdIdk0yZmdFbVlpS0NkbXNMU3BPYlRHWExYcE41NEFrcEI5b0hSQW1JR3JEWWdNVUZvUFItdmRMdjJnOE1sUm9vMzVhLVE?oc=5"
-          ]
-        },
-        {
-          "title": "당진 대호지농협·석문농협, 몽골 현지서 내년도 공공형 계절근로자 31명...",
-          "source": "nongmin.com",
-          "date": "12.14",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000110663?sid=102",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbldfVUZ2cnIydld2azZSRkdwLU1GWTdkemQ1WWIxdFkwTmRWNEhmdXgtLVpHRk9zR0Zmd2o5QWZoOUoxZmtGNW5GTDdzR216WVFZYWNuQUZwQQ?oc=5"
-          ]
-        },
-        {
-          "title": "전북 완주군, 외국인 계절근로 운영 역량 전국 최고",
-          "source": "전업농신문",
-          "date": "12.14",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QTzUyVElScDV4LTlkdWUxYmhMMTRsQkE4YzlaU2d3dUM1VldyOF9DLWp5Si01a1EzV1RoLWRoNUEtUHZKa3JfTHFzd2hFdW9nYXhydnF3Y0syQnRxRTlqaEwxSS1sWTFBSnln?oc=5"
-          ]
-        },
-        {
-          "title": "제주 어업 현장에 AI 입힌다…선박 안전·외국인 선원 소통 기술 공개",
-          "source": "jejunews.com",
-          "date": "12.14",
-          "links": [
-            "http://www.jejunews.com/news/articleView.html?idxno=2229417",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tX3YzaHNrenNxTnloNlpsRXQycjN1MVhxWUg4MjdSa3ZyX3h5VFEyWjBMWDZNV3FfZ2drV3o5bjFrcS0xaWxWY1JxZ3VGekxKLTU1bFY3YmNqaHNkU083Q1ZQWUxiaEdXMl9jWA?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1717
@@ -3923,6 +3883,30 @@
           "date": "12.24",
           "links": [
             "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MNnBmLVYxcmJ3M0doWEZ1X0l0MmZBOWdwelFSRlFwXzdNSEpQNkZoN3BYSkZPazJ1bGdVR2VLTktseUZFTVA5cFd0UGpQTUVLRERJMlJMOFJNVTZwZ2s2dDNLRnZyMU1IRnVr?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1752
+      ],
+      "sent_at": "2026-12-25 11:30",
+      "items": [
+        {
+          "title": "충남 외국인 계절근로자 캄보디아까지 넓혀…1만3000명 넘어",
+          "source": "seoul.co.kr",
+          "date": "12.25",
+          "links": [
+            "https://n.news.naver.com/mnews/article/081/0003712322?sid=102"
+          ]
+        },
+        {
+          "title": "천안시, 캄보디아와 외국인 계절근로자 업무협약 체결…농촌 인력 수급 다변화",
+          "source": "CTN",
+          "date": "12.24",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05SW0zaVVFZ3o4OWF6WW85MEl5U01ZdjRsYTZ0dDQzeDR6ZGtyN0tWZ0U5Vl9za24wQVplLUN6VklkbFVlOXRCM0lkR0lRVWNrVmRv?oc=5"
           ]
         }
       ]
