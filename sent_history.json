@@ -1687,10 +1687,10 @@
     "90a9d7815be961cbe7a8e6c272ebfa05",
     "a3956d4e34d3b61cba02cd6725d04442",
     "fd107248474c2176665d03a1119d5a17",
-    "85c17f0d79a7a0617023a26fec18b2f5"
+    "85c17f0d79a7a0617023a26fec18b2f5",
+    "ed9095ce389830ec51a9c78d4b71c9c2"
   ],
   "titles": [
-    "[단독] 부산서 ‘외국인 선원 감금’ 31건 추가 확인…‘모텔 추락 생존자’는 보복 공포",
     "[단독] “한국인이 밖에서 문을…” 부산서 감금당한 외국인 선원 31명 ...",
     "시속 100㎞ 달리다… 하필 암행순찰차에 중국인 불법체류자 13명 딱 걸렸...",
     "외국인 근로자 '임금체불 제로화' 달성한 익산시…\"출국 전 전액 지급 완...",
@@ -2089,85 +2089,12 @@
     "천안시, 캄보디아와 외국인 계절근로자 업무협약 체결…농촌 인력 수급 다변화",
     "태안 침몰 '해광호' 실종 외국인 선원 시신, 신안서 발견",
     "외국인 계절근로자 관리체계를 한층 촘촘하게, 행정절차는 더 간편하게",
-    "법무부 등, 내년 외국인 계절근로자 117,064명 배정…수산 품목 전면 확대"
+    "법무부 등, 내년 외국인 계절근로자 117,064명 배정…수산 품목 전면 확대",
+    "연말을 맞아 계절 근로자를 절실히 찾고 있습니다."
   ],
   "updated": "2026-12-26",
-  "last_run_kst": "2026-12-26 11:30",
+  "last_run_kst": "2026-12-26 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1721
-      ],
-      "sent_at": "2026-12-15 18:00",
-      "items": [
-        {
-          "title": "법무부, 제주 불법체류·취업 집중단속…외국인·고용주 850명 적발",
-          "source": "shinailbo.co.kr",
-          "date": "12.15",
-          "links": [
-            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095485",
-            "http://www.breaknews.com/1260193",
-            "https://n.news.naver.com/mnews/article/119/0003166549?sid=102"
-          ]
-        },
-        {
-          "title": "“중국인이 대부분” 거의 못 잡는다…제주 찍고 스며든 무비자 불법체...",
-          "source": "서울경제",
-          "date": "12.15",
-          "links": [
-            "https://n.news.naver.com/mnews/article/011/0004692961?sid=102"
-          ]
-        },
-        {
-          "title": "창원특례시, 외국인 계절근로자·AI농업·사후관리까지 교육영역 확대",
-          "source": "newsgn.com",
-          "date": "12.15",
-          "links": [
-            "https://www.newsgn.com/news/articleView.html?idxno=592328"
-          ]
-        },
-        {
-          "title": "창원특례시, 농업교육 64회로 확대…외국인 근로자 숙련도 높인다",
-          "source": "breaknews.com",
-          "date": "12.15",
-          "links": [
-            "http://www.breaknews.com/1260289"
-          ]
-        },
-        {
-          "title": "[영월군의회 중계석] \"외국인 계절근로자 숙소 임차료 지원 적극 추진\"",
-          "source": "kado.net",
-          "date": "12.15",
-          "links": [
-            "https://n.news.naver.com/mnews/article/654/0000217168?sid=102"
-          ]
-        },
-        {
-          "title": "[거창군 소식] 북부농협 '계절근로자' 우수기관-농기계임대 농축산부장...",
-          "source": "kpinews.kr",
-          "date": "12.15",
-          "links": [
-            "https://www.kpinews.kr/newsView/1065588332865818"
-          ]
-        },
-        {
-          "title": "농촌 인력난 해법은 계절근로자 '현지 직구'",
-          "source": "오마이뉴스",
-          "date": "12.15",
-          "links": [
-            "https://n.news.naver.com/mnews/article/047/0002539582?sid=102"
-          ]
-        },
-        {
-          "title": "관광객 유치하려고 도입한 '무비자 제도'인데… 오늘(15일) 법무부가 공...",
-          "source": "wikitree.co.kr",
-          "date": "12.15",
-          "links": [
-            "https://www.wikitree.co.kr/articles/1183383"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1722
@@ -3772,6 +3699,22 @@
           "links": [
             "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XX2wwd2tZb25TbkJmR0tjQzlUMEc0dVpBY2NzV2VTZVN6eUpfaE5neGJIVWdLbllZUmg4ZnNlOEtUeXFPcm05MlpB?oc=5",
             "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnNHhPakxtY01IaGhtSmZyNFlDLUZ5VG5MX3h5Q0xLZnZ0b2VVLWdTTVQxN0ZOSGFjR3NKcThKakE1NGZOZ3lTWDhwV04?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1755
+      ],
+      "sent_at": "2026-12-26 18:00",
+      "items": [
+        {
+          "title": "연말을 맞아 계절 근로자를 절실히 찾고 있습니다.",
+          "source": "Vietnam.vn",
+          "date": "12.26",
+          "links": [
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iejg0cVFrQ25LdVQwbldWYXM0V1lVSWstVG5CUkFlWk9KQ3A1eER5cG81d25xNlluaEl4cllZbHdYSWY0bHdDZGh5YS1za1h0aG5fX3k3dWpTUHNXTnY0MWpYdEZkbzB2UHFCcF96WQ?oc=5"
           ]
         }
       ]
