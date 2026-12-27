@@ -1689,10 +1689,10 @@
     "fd107248474c2176665d03a1119d5a17",
     "85c17f0d79a7a0617023a26fec18b2f5",
     "ed9095ce389830ec51a9c78d4b71c9c2",
-    "056935dc216059ee0dda4db596771102"
+    "056935dc216059ee0dda4db596771102",
+    "b86eb123429e86a766874767ab76e447"
   ],
   "titles": [
-    "시속 100㎞ 달리다… 하필 암행순찰차에 중국인 불법체류자 13명 딱 걸렸...",
     "외국인 근로자 '임금체불 제로화' 달성한 익산시…\"출국 전 전액 지급 완...",
     "계절근로사업 기반 강화 힘쏟아",
     "[Lawyter] 美 비자 심사 '국익 기여' 입증해야",
@@ -2091,61 +2091,12 @@
     "외국인 계절근로자 관리체계를 한층 촘촘하게, 행정절차는 더 간편하게",
     "법무부 등, 내년 외국인 계절근로자 117,064명 배정…수산 품목 전면 확대",
     "연말을 맞아 계절 근로자를 절실히 찾고 있습니다.",
-    "농촌인력난 비자신설과 장년층 유입이 대안"
+    "농촌인력난 비자신설과 장년층 유입이 대안",
+    "\"계절근로자 데리러 간 공무원\"…캄보디아서 구속(종합)"
   ],
   "updated": "2026-12-27",
   "last_run_kst": "2026-12-27 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1723
-      ],
-      "sent_at": "2026-12-16 11:30",
-      "items": [
-        {
-          "title": "춘천시, 교통사고 캄보디아 계절근로자 귀국 지원",
-          "source": "shinailbo.co.kr",
-          "date": "12.16",
-          "links": [
-            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095694",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NQWVvdzBIZHFxZklPdW5GTk93M2NrelBpUkVGaE9fY2lVSlJUU2ZERzJYVDc4WDZMNGdLT2djcHZuVFR6TDVMMXB6Q0VoeVdPUjc1YjRBbWxjdw?oc=5"
-          ]
-        },
-        {
-          "title": "동오교역(주), 삼천포 지역 선주 대상 외국인 선원 인권교육",
-          "source": "busan.com",
-          "date": "12.16",
-          "links": [
-            "https://n.news.naver.com/mnews/article/082/0001412038?sid=102"
-          ]
-        },
-        {
-          "title": "육동한 시장 “외국인 계절근로자, 세심하게 살피겠다”",
-          "source": "sportsseoul.com",
-          "date": "12.16",
-          "links": [
-            "https://n.news.naver.com/mnews/article/468/0001288081?sid=102"
-          ]
-        },
-        {
-          "title": "\"역주차·결빙도로 정비, 계절근로자 빈집 숙소까지\"…영월군의회 예결...",
-          "source": "shinailbo.co.kr",
-          "date": "12.16",
-          "links": [
-            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095555"
-          ]
-        },
-        {
-          "title": "횡성군, 내년 외국인 근로자 송출국 넓힌다",
-          "source": "뉴시스",
-          "date": "12.14",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014381674?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HWmo4TG9JV1d6UjZ6dEdJbUtJVmdCREVUcGo0dnhVQzZBWFM0b3JxSVBLMW0yN1o0bWotOEFkVHp6MUxoWFdBLUR1TE5uMlozMTJxRkt4N0pwRUk2TFJ3RdIBeEFVX3lxTE5xc3BtSDdDWWlyaVNnTU5xNm15bEd2S3dVaURDWTlUMnJodWVtU2pfdDIwb2NKMmc1amF4b1JESGFxdkltQlhHZTVaWlREcC1IV0tvM1VFNnlpeXByaVdGTHVvcDUwVDRwWW91X1NjYk9xTTZMQzZfcA?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1728
@@ -3692,6 +3643,22 @@
           "date": "12.27",
           "links": [
             "https://n.news.naver.com/mnews/article/659/0000049905?sid=102"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1757
+      ],
+      "sent_at": "2026-12-27 17:43",
+      "items": [
+        {
+          "title": "\"계절근로자 데리러 간 공무원\"…캄보디아서 구속(종합)",
+          "source": "뉴시스",
+          "date": "12.27",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014408465?sid=102"
           ]
         }
       ]
