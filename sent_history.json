@@ -1688,10 +1688,10 @@
     "a3956d4e34d3b61cba02cd6725d04442",
     "fd107248474c2176665d03a1119d5a17",
     "85c17f0d79a7a0617023a26fec18b2f5",
-    "ed9095ce389830ec51a9c78d4b71c9c2"
+    "ed9095ce389830ec51a9c78d4b71c9c2",
+    "056935dc216059ee0dda4db596771102"
   ],
   "titles": [
-    "[단독] “한국인이 밖에서 문을…” 부산서 감금당한 외국인 선원 31명 ...",
     "시속 100㎞ 달리다… 하필 암행순찰차에 중국인 불법체류자 13명 딱 걸렸...",
     "외국인 근로자 '임금체불 제로화' 달성한 익산시…\"출국 전 전액 지급 완...",
     "계절근로사업 기반 강화 힘쏟아",
@@ -2090,51 +2090,12 @@
     "태안 침몰 '해광호' 실종 외국인 선원 시신, 신안서 발견",
     "외국인 계절근로자 관리체계를 한층 촘촘하게, 행정절차는 더 간편하게",
     "법무부 등, 내년 외국인 계절근로자 117,064명 배정…수산 품목 전면 확대",
-    "연말을 맞아 계절 근로자를 절실히 찾고 있습니다."
+    "연말을 맞아 계절 근로자를 절실히 찾고 있습니다.",
+    "농촌인력난 비자신설과 장년층 유입이 대안"
   ],
   "updated": "2026-12-27",
-  "last_run_kst": "2026-12-27 07:00",
+  "last_run_kst": "2026-12-27 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1722
-      ],
-      "sent_at": "2026-12-16 07:00",
-      "items": [
-        {
-          "title": "외국인력 없으면 지역경제 마비…불법체류·고용의 딜레마",
-          "source": "법치뉴스",
-          "date": "12.15",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiZ012M2l6RXpEektVRlZqMWl2VWx4cXg3ZXRSaHB4dnlydkVvX0Vpb1dGMDNQZzRIejcyVjllVkxKVldzQWVpdmRPVTJoVHl6WG9ITlE5aUNFQXNhWEVLMi02LUvSAWhBVV95cUxQN2hFX2RPdUtrSG9NNGlCRWZyUjdna2Fid1VfNUVwXy1tOG1hN0EzV3Yyc1FzMjRLbEpNekhRMXdtWV81T0FTUHNETWpoVVFHUV9UZHkzZjJMa21OVVJzLUE2SUdlZWVSSw?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 노동자 경제 파급력 1조 훌쩍…고용안정은 '제자리'",
-          "source": "kado.net",
-          "date": "12.16",
-          "links": [
-            "https://n.news.naver.com/mnews/article/654/0000217342?sid=102"
-          ]
-        },
-        {
-          "title": "외국인력 권익보호 해법은 통합지원·제도 개선…로드맵 길 찾는다:동아경제신문 & daenews.co.kr",
-          "source": "동아경제",
-          "date": "12.15",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nNE5nYVliRnBBTld1MGZUMXRZRVVmZHUxaFVfZFJYN0FEX0xQS3E2cWFTWEVGSHc1Yjg2Q2VCcUVNSng1QkHSAWJBVV95cUxNOGxTcnh5ODRBTTJYdG5wS2NSakhGTkpYeWtuREJlQ3RHQWF1WUJmU0dxRDB2eTFsS0pPTVc3eXo3dlpUM3ZxdnVJYzZtSm1tdUZ3MkZJalVVYkREcVJlekpEdw?oc=5"
-          ]
-        },
-        {
-          "title": "경제 이슈: 미국 11월 소비자물가는 전월보다 0.1% 내렸고, 12개월 상승률은 3.7%입니다",
-          "source": "네이버 프리미엄콘텐츠",
-          "date": "12.15",
-          "links": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUh5RHdLd0RhQUhCclNjOG5QLVdrVGlwcE1WQmpKSmhRbWZyR2JqOUg2Wm5DR0JJM0ZtSW0xRTl0eHRIMkJobk9kaDBWTHlibG9JWlVFMGpLOG1uQlN1MGlpQzQtWW1XQnEwU2x6bS0tbVE1SlJzMlhuMl80VzlnUVFKUzA2ZnY1SzhvLS1OMU9vZTZzdmYzV184RQ?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1723
@@ -3715,6 +3676,22 @@
           "date": "12.26",
           "links": [
             "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iejg0cVFrQ25LdVQwbldWYXM0V1lVSWstVG5CUkFlWk9KQ3A1eER5cG81d25xNlluaEl4cllZbHdYSWY0bHdDZGh5YS1za1h0aG5fX3k3dWpTUHNXTnY0MWpYdEZkbzB2UHFCcF96WQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1756
+      ],
+      "sent_at": "2026-12-27 11:30",
+      "items": [
+        {
+          "title": "농촌인력난 비자신설과 장년층 유입이 대안",
+          "source": "MBC",
+          "date": "12.27",
+          "links": [
+            "https://n.news.naver.com/mnews/article/659/0000049905?sid=102"
           ]
         }
       ]
