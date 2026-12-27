@@ -1690,13 +1690,31 @@
     "85c17f0d79a7a0617023a26fec18b2f5",
     "ed9095ce389830ec51a9c78d4b71c9c2",
     "056935dc216059ee0dda4db596771102",
-    "b86eb123429e86a766874767ab76e447"
+    "b86eb123429e86a766874767ab76e447",
+    "168654f6832d57bd720fbb58f17158c3",
+    "52b9e19ed4d6c22cbcd063f6274ec165",
+    "b9188967d7aca3abdb6ac00057c987af",
+    "c42eeefcf521bf8c7cc9abc51761bb36",
+    "6f6a632ab114b2c03852cf98295c600b",
+    "520cb99fe846653bf97b4d9efafff8d8",
+    "22468889fe4a8eb5493704cd257bf73b",
+    "b02290c6ae4da1d89bcd18aa2fb9f2d6",
+    "913a19683b2c29cfdf9aeb13a2009248",
+    "da82295d8dd48abb55741f2f22ae499a",
+    "cf9638c84a275adf7f7a3d980a291fb0",
+    "5494f7ec3827632d16c36e3c5a678d5e",
+    "f1feefe06bd8a7423e48d8bf383d5522",
+    "1c2afecc81d6c15e6b227e9d502abb47",
+    "70b2e3058e325bb4dbf9c446c4bc0810",
+    "f455bf246119815f0a67c41da1456a06",
+    "c4aafbf5cb1dd87f779c810484008a74",
+    "754fa6fc13c93328913f76f7215cad9e",
+    "4b097d26a64fe4453f7c85c894921cce",
+    "d1c00bd86447d340d57a9b0ee487106d",
+    "d745741791bc09b219119b1fa1a6b9b9",
+    "b880a719309f7b63a8c201e9701d2e60"
   ],
   "titles": [
-    "외국인 근로자 '임금체불 제로화' 달성한 익산시…\"출국 전 전액 지급 완...",
-    "계절근로사업 기반 강화 힘쏟아",
-    "[Lawyter] 美 비자 심사 '국익 기여' 입증해야",
-    "외국인 선원 숙식비 ‘8% 일률 공제’ 멈춰야… 합의 당사자 노조, 수협에 전면 재검토 요구",
     "완도해양경찰서, 도서지역 외국인 선원 마약 유통망 추적…9명 무더기 검거",
     "김덕현 연천군수, 관서 헌신한 외국인 계절근로자들에게 감사 인사·건강한 귀국 기원",
     "이천시의회 김하식 의원 5분 자유발언, “농촌 인력난 해소 위해 외국인 계절근로자 공공숙소 건립해야”",
@@ -2092,71 +2110,15 @@
     "법무부 등, 내년 외국인 계절근로자 117,064명 배정…수산 품목 전면 확대",
     "연말을 맞아 계절 근로자를 절실히 찾고 있습니다.",
     "농촌인력난 비자신설과 장년층 유입이 대안",
-    "\"계절근로자 데리러 간 공무원\"…캄보디아서 구속(종합)"
+    "\"계절근로자 데리러 간 공무원\"…캄보디아서 구속(종합)",
+    "경주시 공무원, 캄보디아서 인신매매 혐의 구금…계절근로자 21명 출국...",
+    "전남에 농·수산양식업 외국인 계절근로자 가장 많아",
+    "충남 계절근로자 캄보디아로 확대",
+    "전북 농어촌 인력난 심화…2042년 농림어업 인력 8만 명 부족"
   ],
   "updated": "2026-12-27",
-  "last_run_kst": "2026-12-27 11:30",
+  "last_run_kst": "2026-12-27 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1728
-      ],
-      "sent_at": "2026-12-16 18:00",
-      "items": [
-        {
-          "title": "비자 받고 일하는 외국인 노동자도… 43% “안전교육 받은 적 없다”",
-          "source": "kmib.co.kr",
-          "date": "12.16",
-          "links": [
-            "https://n.news.naver.com/mnews/article/005/0001891655?sid=102"
-          ]
-        },
-        {
-          "title": "외국인 근로자 순환 배치…화순군의회, 농촌 인력난 해법 모색",
-          "source": "view.asiae.co.kr",
-          "date": "12.16",
-          "links": [
-            "https://n.news.naver.com/mnews/article/277/0005857350?sid=102",
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yeWttVVRack1PUkJlSGN1Z0MwM0o2NmxPdl9mZG9iYWpmN3ZLTDhyM2VXekFCalpXNFpLdzZjNF9pRllIcjNSWldpTDRyUHI2Z1puMS1lOVlEdTlqSlRCQw?oc=5"
-          ]
-        },
-        {
-          "title": "화순군의회 공공형 계절근로硏, 화순형 모델 제시",
-          "source": "화순매일신문",
-          "date": "12.16",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YbDZIZklZS2VvMHBwZms3Q2Q3TXBxeXREQUlZWGM4RFI4dWQybE5uZGNXSWR2ZjhmeXRHV3g1UkI0dzlSRVE?oc=5"
-          ]
-        },
-        {
-          "title": "화순군의회, '공공형 계절근로·공동숙소 해법 제시'... 정책연구 최종...",
-          "source": "newsworker.co.kr",
-          "date": "12.16",
-          "links": [
-            "https://www.newsworker.co.kr/news/articleView.html?idxno=520097",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyY2ZCa2pqQWdpSmpiZlVray1laldVLWJDQmp6TGwyN1pWV0VoZXI3U0tvVHJrOXVBV3N3blVaQ1k5QnVsOXRlWHlRTVJEbDhpcE9DZGJUdHZfd2RXeXU0TjJncTM5d0RESHN0WVMyLVfSAXRBVV95cUxOY1RIR1VvV3dqUjJmWmJRTzVjaTlXbjI0VEtYMzJ1TmUyR2dlQ0R1MzRoR0twanU2dU9iNWU1VnJnRFFuT3ZDRUZGMm5lMzJYR2ktUkVYOWNsWHlFNjFsRDBEcE1WSDVGbUdfelY0Qk12ZzJpcQ?oc=5",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEOXpRYUN0SnRGTmtKVll2Q0xEX2tYWVRyZ3FydF9IWllrdmMyQjR3OFZzQWxwWTZKcUxrZkdtZGVWYmdQWTVtVFpNTmRTbVhDZFpZMjZiYWVzTDJYS1Nxb0FsZ3hCbUtoMDZKNGZLOHfSAXRBVV95cUxPdk91Sy1uWlNkdlR2YU5JWU1Od0JpVkhlMjZuWjRFT0hGLVJYQW5rTkEwZzNPY3NTamNQRDlUX1RrT1BLSmJhR0g2Q2FjN1RuZExIVVk4UVBHZUNiM3I0Um5TUlJEYkVRSERrN2Z5X2tCcGt5Sw?oc=5"
-          ]
-        },
-        {
-          "title": "서산시, 공공형 외국인 계절근로 사업… 농번기 ‘일손 지원 1만 8,300여 건’",
-          "source": "신아일보",
-          "date": "12.16",
-          "links": [
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fcGYyYWJBdzdfWGxEcTdGQVRWcnRZb0dPVzlxd3FOWlFGbzZJWFVuT1phQWFPZmhibEhzelhKNFdSZklQNkZlU080cUxKYWVSa05ReWJCZFlVTElwRHFFV1htNGNqM0M5bE8wYjRlTXQ?oc=5"
-          ]
-        },
-        {
-          "title": "서산시, '공공형 계절근로 농협 3개소 확대'... 농번기 인력난 해소 총력",
-          "source": "newsworker.co.kr",
-          "date": "12.16",
-          "links": [
-            "https://www.newsworker.co.kr/news/articleView.html?idxno=519990",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FX2ItUEMtSmV0OFpfaTdONWtFeVRZV1FCREV0NVFZaDFNelQ4UHZHQWZTLTRLOGNiblo4UUVRQTh0bWM3YmU5RDNoc0hkdDFDU1VCd1R1TDhvRU1QVnVtUVlKYnFSRzdXTElCMkNwZjbSAXRBVV95cUxNQWxNVTdHRVQxeXlwU0VNVEdmdGVHeHNCSWQ2MGRlT2p6YUo0TXJzMlVTNEJIRExPRTV0R0hKWllZemJEUHlmdEFwbWMzdlpoTmtjQUNfWldMTjFkdUcySTR0VERXY2U2VXpMY255ckhEdlhwaw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1729
@@ -3659,6 +3621,52 @@
           "date": "12.27",
           "links": [
             "https://n.news.naver.com/mnews/article/003/0014408465?sid=102"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1758
+      ],
+      "sent_at": "2026-12-27 18:00",
+      "items": [
+        {
+          "title": "경주시 공무원, 캄보디아서 인신매매 혐의 구금…계절근로자 21명 출국...",
+          "source": "jemin.com",
+          "date": "12.27",
+          "links": [
+            "https://www.jemin.com/news/articleView.html?idxno=855553",
+            "https://n.news.naver.com/mnews/article/056/0012320899?sid=102",
+            "https://www.mediafine.co.kr/news/articleView.html?idxno=97517",
+            "https://www.idaegu.com/news/articleView.html?idxno=667976",
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54c29UMFRramh2T21vWWJvMDJOYTVBemZaS2gyeDkwUXFHRTVjdFNSQ2NVRU1LRmlYUDlDa3lQVVNLVExDaGRsSFhOSll2d3hpSVM2MzA5WE5TWTBERWdnejczeHJjQ2Ji?oc=5",
+            "https://n.news.naver.com/mnews/article/469/0000973831?sid=102"
+          ]
+        },
+        {
+          "title": "전남에 농·수산양식업 외국인 계절근로자 가장 많아",
+          "source": "jndn.com",
+          "date": "12.27",
+          "links": [
+            "http://www.jndn.com/article.php?aid=1798358949445620001"
+          ]
+        },
+        {
+          "title": "충남 계절근로자 캄보디아로 확대",
+          "source": "ggilbo.com",
+          "date": "12.27",
+          "links": [
+            "https://www.ggilbo.com/news/articleView.html?idxno=1201765"
+          ]
+        },
+        {
+          "title": "전북 농어촌 인력난 심화…2042년 농림어업 인력 8만 명 부족",
+          "source": "jeollailbo.com",
+          "date": "12.27",
+          "links": [
+            "http://www.jeollailbo.com/news/articleView.html?idxno=820934",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EWDZxeXlPZ3RuVjFhYmVramN2QmVfMkJDTGYyX1pIXy15U20tcGZtQVFucHFZNnlkNDB1ZG5abU13UkY0S2hQLWlKd2d3WTZBNGZQeHdULVFpME8tLXB2dWhBTGduNUtHR1Yza9IBcEFVX3lxTE9lQmZjWXZNZUV3c2xSM0xxSkFfNGQ5dUtUd0k0SGxMaENia2lvLXN0Vjd2VmpxaE8yVHdXS3ZUOEFWSC1jYnI5d0ExanRHWm1MZDV6YVE3YWxpOUtLUk93Z2JKN3ZHVFZlZzl1XzcyRlo?oc=5"
           ]
         }
       ]
