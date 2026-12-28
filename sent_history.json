@@ -1782,16 +1782,18 @@
     "fb1a57b3a246d8376aa2718eb7bd8bce",
     "05589990bfd553da960accb39a7ba0f0",
     "84a56b5a9dfde50e3d6d38f24600bcec",
-    "5fe613e3069c3e35ee0168587b4c4235"
+    "5fe613e3069c3e35ee0168587b4c4235",
+    "0305fad95c83d36c3b95332ffb100c7c",
+    "241a2490b8b0ac9a839873c222628f3a",
+    "2a0832a20b3bb5244ccc0046975c2bd3",
+    "6dc9f0912e090a9902ac9f5e8f3d3c96",
+    "64f45c37389c59dcb5c68a40e865d3f3",
+    "2dfb7ecd6c17661c21c9bb4831f7b161",
+    "4026accfd439b8555d17dcae0bd740b2",
+    "14637b83b0a39cf8d1eca08beda89d1f",
+    "75d80f1dece09da0d78dc580493c96d7"
   ],
   "titles": [
-    "中企 94.5% \"내년 외국인력 올해 이상 필요\"…쿼터 2년 새 반토막",
-    "\"기업 94.5%, 외국인 근로자 현 수준 이상 필요해\"",
-    "외국인력 2년 새 반토막…기업 95% “내년 도입 규모 유지·확대”",
-    "농촌 일손 숨통 튼다…화천군, 캄보디아 계절근로자 공급망 확보",
-    "화천군, 캄보디아와 계절근로자 도입 협약…내년 579명 배치",
-    "계절 노동력 수출: 베트남 최남단 지역의 지속 가능한 빈곤 감소에 '촉진제' 역할을 한다.",
-    "\"내년 외국인력 도입 한도 최소한 올해 수준 유지를\"",
     "화천군-캄보디아, 계절 근로자 업무 협약",
     "한자연, 미래차 인력 확보 속도…외국인력 도입·전문인력 양성",
     "중소기업 95% \"내년에도 외국인 근로자 필요\"…인력난에 공급 확대·체류...",
@@ -2184,44 +2186,18 @@
     "함양군, 계절근로자 고용 농가에 근로계약과 임금 기준 교육",
     "경주시 계절근로자 3년 새 3배…누가 어떻게 데려왔나",
     "외국인 계절근로자 농촌 인력난 해소 ‘큰 성과’",
-    "금산군, 내년 3월부터 캄보디아 계절근로자 배치"
+    "금산군, 내년 3월부터 캄보디아 계절근로자 배치",
+    "10년새 76배 계절근로자… 인력 부족에 관리 ‘구멍’",
+    "계절근로자 데리러 갔다가…공무원 등 캄보디아 구금",
+    "구미시, 외국인 계절근로 사업 확대해 농촌 인력난 해소",
+    "경주시 ‘계절노동자 모집’ 민간에 일임…캄보디아선 ‘불법’",
+    "외국인 계절근로자 도입 문제 허점은 없나",
+    "풍랑주의보 속 2톤급 어선 조업 적발…군산해양경찰서, 선장·외국인 선원 위반 확인",
+    "[심층분석] 외국인 없으면 농사 못 짓는 경북…계절근로자 도입 실태와 허점"
   ],
-  "updated": "2026-12-28",
-  "last_run_kst": "2026-12-28 18:00",
+  "updated": "2026-12-29",
+  "last_run_kst": "2026-12-29 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1732
-      ],
-      "sent_at": "2026-12-18 07:00",
-      "items": [
-        {
-          "title": "경북 새의성농협, 공공형 계절근로사업 4년차 성료",
-          "source": "nongmin.com",
-          "date": "12.18",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000110954?sid=102",
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53ekJLclYyZWRWQ3JVSVJpWFhRaHRBV2QwS1BPY2kxQ3dNTGZoRVZRTE9fSFVKX3FaOHdYYVJ0VWFvcXVkZ2tlWVpaQThYUVBHM2VkZmZmTjYtZw?oc=5"
-          ]
-        },
-        {
-          "title": "몽골서 공공형 계절노동자 31명 선발",
-          "source": "nongmin.com",
-          "date": "12.18",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000110919?sid=102"
-          ]
-        },
-        {
-          "title": "전남광주 내년 계절근로자 1만 9987명 ‘전국 최다’",
-          "source": "kwangju.co.kr",
-          "date": "12.17",
-          "links": [
-            "http://www.kwangju.co.kr/article.php?aid=1797508500806480277"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1733
@@ -3847,6 +3823,72 @@
           "date": "12.28",
           "links": [
             "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hZGc1UUFsWElzWlB0ZW9iemZZZ1BESV9FMnVTUWhMeHEwU2VIRUs3NlNndEpWLVRmeS1zajl4ck9ibjN1dHhOQUxmNDdSR1BMV2RDSUFXMnluZ2gtRkx2ZHEwbkt4QVBqU1k3cdIBb0FVX3lxTE9QQWkxM3JvaFRDRno4UGQzYU9IY0dkelNrTEJNeWdWS1hIQ21OQUQzSkI2ZldVdjM0bWt2NFBJdFpZdV8yQlpOOFhMN1BOMW1vX0p1Z1QtOFFma1FxN0dNaUlpd1IwQ2t4SnRaRUtYcw?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1762
+      ],
+      "sent_at": "2026-12-29 07:00",
+      "items": [
+        {
+          "title": "10년새 76배 계절근로자… 인력 부족에 관리 ‘구멍’",
+          "source": "동아일보",
+          "date": "12.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/020/0003773023?sid=102"
+          ]
+        },
+        {
+          "title": "경주시 ‘계절노동자 모집’ 민간에 일임…캄보디아선 ‘불법’",
+          "source": "한겨레",
+          "date": "12.28",
+          "links": [
+            "https://n.news.naver.com/mnews/article/028/0002838905?sid=102"
+          ]
+        },
+        {
+          "title": "외국인 계절근로자 도입 문제 허점은 없나",
+          "source": "kbmaeil.com",
+          "date": "12.28",
+          "links": [
+            "https://www.kbmaeil.com/article/20261228500246",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jUTRGMm1ZM1Jmc1RNM0VscTFwaXQ4UDN4M0VtYTJtZ01VNC1TX3JwUnduY0EwTEJmaFdXRVRtR2Q5bl9BNlpCeUgzVk9XcGxWQjBLM29fTktkZw?oc=5"
+          ]
+        },
+        {
+          "title": "풍랑주의보 속 2톤급 어선 조업 적발…군산해양경찰서, 선장·외국인 선원 위반 확인",
+          "source": "타파인",
+          "date": "12.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GejR3WGFuRlBfQy00MW4tSzlZVHpUZzZCazhkanl5ZmlBU1BHSmdxeGlKVjlLRjFTMzhsWndRVjdRMkswbWxxb2hNNnBNVEdLclVhaDlVZ01sTWpWR1E?oc=5",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TMnZlVHpSa3J1WU5RUnRSRm9Jb0xVWWh5RkhMWXBvdDk5bklPSHlBNE1rNll3MENZUnRJN21VVkxSV21wX0xUb2NkOEtoNGRMd09BWXMtUkhEa09yaUZsMg?oc=5"
+          ]
+        },
+        {
+          "title": "[심층분석] 외국인 없으면 농사 못 짓는 경북…계절근로자 도입 실태와 허점",
+          "source": "콜뉴스24",
+          "date": "12.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rZXU2Y2t4VWg4NlBtN01CRjBLY0N0bGItWTE1Qks0ZWttY3JkNDEyUkhTQW00RVdzcDFleFpaN2lnUlVxeFctbXZwUHpjZmpBMVYwYUV4X2N1Y2FETk9YTlQ1NzdJRTFlMnVSYg?oc=5"
+          ]
+        },
+        {
+          "title": "계절근로자 데리러 갔다가…공무원 등 캄보디아 구금",
+          "source": "연합뉴스",
+          "date": "12.28",
+          "links": [
+            "https://n.news.naver.com/mnews/article/422/0000940572?sid=161"
+          ]
+        },
+        {
+          "title": "구미시, 외국인 계절근로 사업 확대해 농촌 인력난 해소",
+          "source": "국제i저널",
+          "date": "12.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vS09CVmxvRlJDMm1yMkJkQmVuSXYtQi1PbnpiS0RDc2xDbHFNT0ZKbi1ZOUhyM0ZGVUE0VUNRYlNZMWo2UjNLNnBfMXFWZ1BQejd6WTE0ZEd1bS1mLUhZTDEwc3dpRVE?oc=5"
           ]
         }
       ]
