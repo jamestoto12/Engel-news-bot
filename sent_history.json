@@ -1722,19 +1722,30 @@
     "54215f4bb48e61f08b6025a95b309392",
     "6339df5ceac87f62bca2f862aa8650d6",
     "4f19afe4379c02de62c58b1ada70d07d",
-    "d75f7e4a648c67f8dfbd11af2ac26fc5"
+    "d75f7e4a648c67f8dfbd11af2ac26fc5",
+    "4981cfc301e37182a4e9514ab01a25b4",
+    "cd2633aa8567497045bd6fd2abd867a0",
+    "189bb3c6d75ee13853ab47c272daf3a0",
+    "a895685f4679b6efa5f50c20af8e69ae",
+    "29d922d5cdf48506b9a71b4101acd39e",
+    "db79cdbfbb20e36f1478d477c2bdfbe4",
+    "4466e26cd6e85020a39bdc18731ce241",
+    "d4912ad2f5f033f40f81b44796bdee62",
+    "464bb168208c6f76b66f6e84b8b8ac5c",
+    "afe94e2d5420194da2f388e4b77aa81a",
+    "1ec7f6e0cd8377a2be158769b4c94a5a",
+    "5cd3bb4880e3b739c20b0b9ab5022308",
+    "00883d1bbe7685278ab8a28224ae8227",
+    "efdb8ecda52b70d471819a6203d77adb",
+    "2f70bcf83c021f8029d6185fb854890e",
+    "58f020e7c2e8760d71e5b0a56028ecef",
+    "4475eb03cd08759b17611b9a2a123d92",
+    "16bebfb8ed10674ee55b3f9b138386f0",
+    "a36be6fb27eb37db9107a344a23f8cb8",
+    "ffd7f7e411440f47160cc28c03894524",
+    "2cbd5fb4daaea19e53c9f514bf8b5db5"
   ],
   "titles": [
-    "한국의 계절 노동자들은 월 4500만~6000만 VND를 번다 | 인테리어와 사회",
-    "[기자수첩] 외국인 계절근로자, 데려오는 것만이 능사는 아니다",
-    "남원서 인월파출소, 외국인 계절근로자 범죄예방 홍보",
-    "\"한국인들 더 많이 오세요\"…중국이 2년 더 비자 면제한 이유 [차이나 워...",
-    "[뉴스팜리포트] 계절근로자 12만명 시대…인력만 늘리고 책임은 떠넘긴...",
-    "[속보] 11월 소비자물가 상승률 2.7%…넉달째 하락",
-    "까마우에서는 계절 노동이 집을 짓고 사업 자본을 마련하는 데 도움이 되는 수단이 되었습니다.",
-    "광주출입국외국인사무소, 보성 계절근로자 80명 대상 교통안전교육 실시",
-    "논산시, 외국인 계절근로자 결핵 조기검진...감염병 예방 강화",
-    "트럼프 '강경 이민 정책' 탓에... 美 인구 건국 이후 첫 감소 전망",
     "한국생활개선회 경주시연합회, 외국인 계절근로자에 방한 의류 200여 점...",
     "외국인 선원 관리, 새해부턴 정부가 직접 맡는다",
     "성주군, 라오스 계절근로자 전세기로 입국",
@@ -2124,52 +2135,21 @@
     "계절근로자 인솔하러 간 경주시 공무원, 캄보디아 현지서 '인신매매 혐의' 구금ㅣGyeongju City Official Detained in Cambodia on Human Trafficking Charges While Escorting Seasonal Workers",
     "[사설] 지갑 닫은 소비자들…연말 특수 사라진 식당가 한숨",
     "[직언직설] ‘인신매매 구금’ 부른 지자체 계절근로자 파행, 현장 전문성 갖춘 ‘농협·수협중앙회’로 이관해 일원화해야",
-    "캄보디아 구금된 경주시 팀장…계절근로자 출국 차질이 발단"
+    "캄보디아 구금된 경주시 팀장…계절근로자 출국 차질이 발단",
+    "함양군, ‘2027년 외국인 계절근로자 사업 설명회’ 개최",
+    "구미시, 계절근로 사업 확대…농촌 일손은 늘리고 인건비 부담은 줄이고",
+    "성탄절 연휴 해상 사고 잇따라…통영해경, 낚시객·외국인 선원 전원 구조",
+    "구미시, 공공형 외국인 계절근로 사업 2개소 80명으로 확대 운영",
+    "태안군, 캄보디아서도 외국인 계절근로자 유치…도입국 다변화",
+    "태백 숙박·목욕업계, 쓰러진 외국인 계절근로자 돕기 성금 300만원 기탁",
+    "양구군, 외국인 계절근로자 고용주 337명 대상 사전교육",
+    "'영농철 일손 공백 없다' 태안군, 충남도․캄보디아와 외국인 계절근로자 업무협약 체결",
+    "충남도, 외국인 계절 근로자 도입 국가 확대",
+    "봉화군, 외국인 계절근로자 대상 마약류 예방 홍보 캠페인 실시"
   ],
   "updated": "2026-12-28",
-  "last_run_kst": "2026-12-28 07:00",
+  "last_run_kst": "2026-12-28 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1730
-      ],
-      "sent_at": "2026-12-17 11:30",
-      "items": [
-        {
-          "title": "양주시, ‘무단이탈 0명’ 계절근로자 사업…라오스 차관도 찾았다",
-          "source": "아시아경제",
-          "date": "12.17",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVGpqNnhGZUJabHZpRTU4YWpOaXlQSTgtR0ZieFhxXzRLcS1YX3ZqdERvSUVaSmhNaWFaczVJZkdZbUJyNVA3WEFKbEJGdVZoMS1UTVFVZXRJZmtub29WNw?oc=5"
-          ]
-        },
-        {
-          "title": "금산군, 외국인 계절근로자 대상 조기 적응 프로그램 교육",
-          "source": "OTN뉴스",
-          "date": "12.17",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KazhvRVZvWW5aWGZKR2U0bm1ieDRTcXYxd1luV1had0gzV1ZpN1ZaUVpWcjdzQjdodGZUdFl3dEQ4QmJuTDJYZnRHMld2ZUNYX09sS0huTzhnaFhqeUhUUnlzbXc0SUMw?oc=5"
-          ]
-        },
-        {
-          "title": "\"전 농협 공공형 계절근로센터\"…최승준 정선군수, 농업발전혁신인상 수...",
-          "source": "shinailbo.co.kr",
-          "date": "12.17",
-          "links": [
-            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095712",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE54NldnZTFGSW5QSk5FTnhaSWFWc3pyQzcxVDRacVBFU2tyV3JaV25tWU5INFlvVVRMLUprVnpVSHlsTU5SRmdNdXp2b2tpRDNpQlRjN0pESERiaW9EVllNODM2dVNiTVBjX0J3ZURWWHI?oc=5"
-          ]
-        },
-        {
-          "title": "홍천군, ‘계절근로자’ 필리핀ㆍ캄보디아 이어 베트남까지",
-          "source": "참뉴스",
-          "date": "12.14",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE12WGJSS2dqUkZ6ZTh5d2VjYTdDT3Z0THlFaTJoYXgwT0tMNm4zMk91bGNaNzlEMEJvbFg1dDFfNlhPV3R4N2NvMVR0SUFyUUlUVVlwVG1ZNDJ0RW4xX09aVVdlTko5aVFKb1dr?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1731
@@ -3704,6 +3684,105 @@
           "date": "12.27",
           "links": [
             "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WMWk4eGRrWEh0RlhYRkoxRElycUVyZktoSTludjdnSDJrZHUySmtGM1h0bnNTWE5jRFpITTVUOEJGbDR5bTN4OGM2TQ?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1760
+      ],
+      "sent_at": "2026-12-28 11:30",
+      "items": [
+        {
+          "title": "성탄절 연휴 해상 사고 잇따라…통영해경, 낚시객·외국인 선원 전원 구조",
+          "source": "거제신문",
+          "date": "12.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hNGZLVGV6blMwSjN0RllLdElveHc0d0t6UjRXUzY5bDVTLXVjWFVOd2dwbHJLZk55c2pIcHduUVZSSnNWSlJYV2tDeDI4V1FRcmVGQS1CTTJDWDRMOHR4bDhKM1JQWlRIQ3lxbnpB?oc=5"
+          ]
+        },
+        {
+          "title": "봉화군, 외국인 계절근로자 대상 마약류 예방 홍보 캠페인 실시",
+          "source": "전국안전신문",
+          "date": "12.26",
+          "links": [
+            "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR1NsWDVnbTltU2VZYm9mZ2pCTHdKZVpSY1IxRGk4NDcwNzV3SzZQNDUtWkNONjhHelctdU9OSFRpWlNvZkZ3NHd0NVM5Yl9KRHNsYTgyR2xqRTlQU0JtbS14UDE2V2JUVU4xR1otMHkxNG9MZlNVQ0lXRXdmc3N4eGQ2MDl4d1FzeEF4ZnBuRWpxbnNjMnR5dTZiaVNMaHhpSzZyLS1HZXoyNEU5UmVUUnloVU5UYjBKb1FKNnFtV252LUNVU1Y5aVdqYTMydEhNc25BWlE2bzBFaDBFUzhN?oc=5"
+          ]
+        },
+        {
+          "title": "함양군, ‘2027년 외국인 계절근로자 사업 설명회’ 개최",
+          "source": "viva100.com",
+          "date": "12.28",
+          "links": [
+            "https://www.viva100.com/article/20261228500473",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xdWlURjZONjVqQmNrUGQtNWg5SUxjdVZqeDdaSjlaZXJwSEFhS0M3bHVPaTg3dUN2SXI0YmRWamExZl9Xajk3MDlHb252RmZBYlB4bVQ5dTlzV182ZjdUUdIBeEFVX3lxTFBJZmpVSG4xY2ZhTUdUd0JnRlZWMF92Z01zanBDcnpjbHVHN0NwUkxSTWszQ2VUbmtSeThpV2lobjJ4UjlreGtVLWhRLWQxQ1c0Uk1wclhwMFVDVEVubVRORGxhNXpGMEd5NUVJcXl6UDJCOGk5VjNvVg?oc=5",
+            "https://n.news.naver.com/mnews/article/003/0014409350?sid=102",
+            "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xYVlHZEN5U0wzYUNZNXRVanV2Q3hpUVVMZGM4Q09rZzM3ay02Q1JRY2Vjal9ITS1tT3VYb191Nlk0MWI3V0NuNnZ6U1U?oc=5"
+          ]
+        },
+        {
+          "title": "구미시, 계절근로 사업 확대…농촌 일손은 늘리고 인건비 부담은 줄이고",
+          "source": "다경뉴스",
+          "date": "12.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mUXliZkRFV3VnV3luRjRuMHVSRzNtWlZ5b2xTRzNHSGE3b0M3RWRlbGJHVTQ5WHFUYUd5QTI1cWR3UWV2?oc=5"
+          ]
+        },
+        {
+          "title": "구미시, 공공형 외국인 계절근로 사업 2개소 80명으로 확대 운영",
+          "source": "m-i.kr",
+          "date": "12.28",
+          "links": [
+            "https://www.m-i.kr/news/articleView.html?idxno=2035697",
+            "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tYTUxR1YwSmFuMnVtMWE0M1Y2d3pzN0FpT09nR0h3aDByS0h6Ti1PRkRCU204MkdocUlsVzl0OXV4QWFuOWVxTUphZnRCSWlPa0xBZ0NEVjgwaTRTNWJOYUZWaHo?oc=5",
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTE54bUIxLU5NakpEdV9rSEJyaFcyQy16XzAxTW1xX3ZQVWVDZXZ6RElFNWdRelQyUV9oX1gzcGhDRnRFQlhZbWh0MWJCRWJGM3M4czZrZTFTNzMwVGdOS19zMktGTkFxN21ndEpFa0ozWXYwMXZDd3AyWlhCMFM?oc=5"
+          ]
+        },
+        {
+          "title": "태안군, 캄보디아서도 외국인 계절근로자 유치…도입국 다변화",
+          "source": "ccnnews.co.kr",
+          "date": "12.28",
+          "links": [
+            "http://www.ccnnews.co.kr/news/articleView.html?idxno=420085",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IX1dJWDNVU0dsU0F0SkpaSVdHSThRUmRDb0FkWGxSeU02bHY5bkxYOTMzUkpqeFlsdGNaRENtS2FJSFdkVEdNUkJmRHNlTVVLcnk5amhSMjdKZVhOd0FTSXY5UVhYRjBsQ1RRMw?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3Q1hTd3gzV21yMFFuOVNmT3pZSmdnRUhKclVHQ205T3JKVHM3bGJhMlpOUDMyWm1EQTBVOXVXb09GYkk0cE1IT2Y3Y3RoYi04OTBxbzRYQzIxQnE0UWpFWlVmY1VCcVpodHc4?oc=5"
+          ]
+        },
+        {
+          "title": "태백 숙박·목욕업계, 쓰러진 외국인 계절근로자 돕기 성금 300만원 기탁",
+          "source": "kwnews.co.kr",
+          "date": "12.28",
+          "links": [
+            "https://n.news.naver.com/mnews/article/087/0001240844?sid=102",
+            "https://www.gukjenews.com/news/articleView.html?idxno=3793839"
+          ]
+        },
+        {
+          "title": "양구군, 외국인 계절근로자 고용주 337명 대상 사전교육",
+          "source": "shinailbo.co.kr",
+          "date": "12.28",
+          "links": [
+            "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099678",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tME9CX21GdlZnN2VhczFWbWJ0TE8zV1ZxcGQ4Y29KRzRkOXZCX2hEZTJCdU90NmdzeUNLQ2ZWd0o3V094WnpySUFZc04yWUsxZUtDWDBOUDBsUXBjTWU4dXZzd0gxOVFFRWhMNVNkUUU?oc=5",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcURON0xuWmROWUVSQnJoNXhzTTl0NmdvdG82U0VuLUFEeFVLbkJvOTRIWWhISFN6dzhEM0ZvUU8xcDJBOHRYMFdHc3QwOW10TUt6emQ1dUptdUhReEl3RS1NemI1bDlZYVFySmpsNGlaUQ?oc=5"
+          ]
+        },
+        {
+          "title": "'영농철 일손 공백 없다' 태안군, 충남도․캄보디아와 외국인 계절근로자 업무협약 체결",
+          "source": "타임뉴스",
+          "date": "12.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVDFvamx0WUFZNnRQczBMbmJoVDVDalJCZjNjTU1sOW1LSnoxU1NjQ0ZXVGg5V0hxaXRyNm14a2RiWS1Dak5hYzRwS2gxQkVfVXBHdw?oc=5"
+          ]
+        },
+        {
+          "title": "충남도, 외국인 계절 근로자 도입 국가 확대",
+          "source": "MBC",
+          "date": "12.28",
+          "links": [
+            "https://tjmbc.co.kr/NewsArticle/881176",
+            "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEaThvVjhUVUkxM1dlSUNwVXRyRXZUR2NDOWptYUY0eVVqSU12bTdBRFYyWDdpN1BBbVZYVlE3dDNHMVBuS0NiX1hjSFd6UVk?oc=5"
           ]
         }
       ]
