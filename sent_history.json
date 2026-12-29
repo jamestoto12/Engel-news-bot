@@ -1804,19 +1804,27 @@
     "81641aab996bfe53c3e6c046f0fc19b9",
     "3410eb4b15ecf73861f2b5a4d10d32cf",
     "167ffa896e693702e000897f27c18e2b",
-    "76856dead8a914cd45abe400ea67198e"
+    "76856dead8a914cd45abe400ea67198e",
+    "643ab819abf8773900e819d994a420ad",
+    "fb311a9509d34fe277af33a2043d4fa3",
+    "15bc72e78ab2688cf52ca1827c89ee5f",
+    "e2d2436e1da5783e010f078d34693ad1",
+    "35cee80a80c1ed97b039bae068f7e67c",
+    "d992e1b11cfdb583264ae82842f241a8",
+    "c6454227589d581e6014b732cb0c63db",
+    "592bee11ab5c666dee8705935217ebca",
+    "4f7755c6c3daeb0f7ffbb0d7ddc36b3b",
+    "eaf8b9446e4dbb0447e70076563a72e6",
+    "385d5110f6360ce87c118b51cc5ef3b1",
+    "59b8867ed1aabe401318fc9b38fea587",
+    "7d5429828c096747733bc338ad353a46",
+    "d96762ef3f7327a0f6b9a4c637df9907",
+    "92f066ea802506c833333e9cec8ef1a7",
+    "371e64424516698e95b5269687b15acb",
+    "e1965d976b7eb1918694c6be0865728a",
+    "ea08506bf9a703e2c7b42d9765744f97"
   ],
   "titles": [
-    "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승",
-    "\"외국인력 도입 올해 이상 원해\"…중기 94.5% '적정 체류 6.3년'",
-    "1시간 멈추지 않은 코피…군산해양경찰서, 외국인 선원 긴급 이송",
-    "외국인 근로자 모집 브로커 인권침해 대응…법무부 관계기관 협의체 첫...",
-    "남외항서 급유 작업 외국인 선원 '다리 부상'…해경 이송",
-    "부산해경, 남외항 선박서 다리 다친 외국인 선원 긴급 이송",
-    "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
-    "성주군, 참외 영농철 앞두고 라오스 계절근로자 180명 도입",
-    "유휴공간 ‘계절노동자 숙소’ 조성",
-    "미국 11월 소비자물가 10일 밤 발표…10월엔 전월 대비 0.4% 상승",
     "전국고용서비스협회, 방글라데시와 계절근로·직업훈련 협력 논의",
     "권익위 \"외국인 어선원, 사업주 착오로 불법체류…계속 일할 수 있게 해...",
     "휴어기 쉬었다고 불법체류? 외국인 어선원 구제한 권익위",
@@ -2206,27 +2214,21 @@
     "포항시·울진군, '계절근로자 도입' 서류 검토부터 출입국까지 감독 강...",
     "브로커 개입 금지된 계절노동제도에 협력업체? 경주시 철저 조사하라",
     "계절노동자 모집 경로와 수수료·대출 등 철저 조사하라",
-    "계절노동 인신매매 피해자 예방 및 보호 대책 마련하라"
+    "계절노동 인신매매 피해자 예방 및 보호 대책 마련하라",
+    "이주노동자 관련 조례 141건 중 '인권보호' 6건…계절근로 지원 편중",
+    "계절노동자 ‘이탈률 0%’ 이면···불법 알선 의혹에도 ‘우수 지자체...",
+    "계절노동자 유치한 업체에 고충 상담까지 맡긴 경주시···‘쪼개기 계...",
+    "캄보디아 공무원 구금·기소…계절근로자 유치 체계 도마",
+    "계절근로자 유치부터 출국까지···지자체에 쏠린 부담",
+    "편법이 부른 '구금 참사'…계절근로자 수급 빨간불",
+    "계절근로자 유치, 공공협약 전환 시급",
+    "E8 비자를 이용한 한국 계절 노동직 면접에 80명 이상이 참여했습니다.",
+    "계절근로자, 강원도는 철저히 공식루트..경주 문제 가능성 아예 없어",
+    "일손 확보에만 급급한 계절근로제… 안전망은 '뒷전'"
   ],
-  "updated": "2026-12-29",
-  "last_run_kst": "2026-12-29 18:00",
+  "updated": "2026-12-30",
+  "last_run_kst": "2026-12-30 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1737
-      ],
-      "sent_at": "2026-12-19 18:00",
-      "items": [
-        {
-          "title": "외국인 노동자 없이는 돌아가기 힘든 한국의 산업현장",
-          "source": "인터내셔널포커스",
-          "date": "12.19",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZkZITFFhVi04Q2sxX3NZV1hMQlEzOWZkZVhlSEpxTThEd0dZNUVPanpMVGVxZ0VrT1lMdHBhT2JHSUJORy12T1gyZ3lXOTRraVZSTFVn?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1738
@@ -3844,6 +3846,102 @@
           "date": "12.29",
           "links": [
             "https://n.news.naver.com/mnews/article/003/0014412245?sid=102"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1767
+      ],
+      "sent_at": "2026-12-30 07:00",
+      "items": [
+        {
+          "title": "캄보디아 공무원 구금·기소…계절근로자 유치 체계 도마",
+          "source": "연합뉴스",
+          "date": "12.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/422/0000940965?sid=161"
+          ]
+        },
+        {
+          "title": "계절근로자, 강원도는 철저히 공식루트..경주 문제 가능성 아예 없어",
+          "source": "헤럴드경제",
+          "date": "12.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/016/0002743042?sid=102",
+            "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYT2ZTaHprNzhaY0ZZcEVFS2MwRXAxWHQ4akNldEQ5VVU4bUtLSGl3TW5IVlh5SXBBWmRrRjMzc2hBOHV3MWRtamZqR3FUeEZ5WDBMS1R3?oc=5"
+          ]
+        },
+        {
+          "title": "이주노동자 관련 조례 141건 중 '인권보호' 6건…계절근로 지원 편중",
+          "source": "뉴시스",
+          "date": "12.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/003/0014413747?sid=102",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrZGhkVF90ZTBCdzdpUHJucDkxSHNRN2Zvd0c1UWtxY3dxMnV1aHM1b2o1OFhPZXpHUUdJTGNBa3h2bEJ3SWlwVV9jczlJRTRfR3pQMVA4Mk05SXlUSFVFNtIBeEFVX3lxTE5jWmpIdE9JN1pGT0RXd1pMVkJZNmpvdG1lSzF3eEhMaUlfTlRZV3hQeXhVOG5xYmpSSGhqeER2S1h6QU9zMEl1U2ZqNlpVb1c4RkVoV2RvWWdiR25sWWxvSS01TTlUbFhfcmZ5S0V4WlBfX0t6c2FSbA?oc=5"
+          ]
+        },
+        {
+          "title": "계절노동자 ‘이탈률 0%’ 이면···불법 알선 의혹에도 ‘우수 지자체...",
+          "source": "경향신문",
+          "date": "12.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/032/0003492079?sid=102",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qSGNrMjNkdFEtUHJfb0dINHdvMGFoMjd3bHlDRHZIWFVSN0N4NEhTY3NOdHFjS1RpanVmV1V2YXdhRnIxQWZZUjM1bkl3ZkUxQUZweXJWZ1JaZ9IBX0FVX3lxTE1odkxkdENlNVlDQXczWnprV0YtUEJCYVFJb2ZCQXl6NGE2dmx2RE92ekpwRkMtNXQ0bXNIMnF0MGVtWEMyWUdXV2tKcU0zZjI4bU03Qk5EYnducHl2RTZr?oc=5"
+          ]
+        },
+        {
+          "title": "계절노동자 유치한 업체에 고충 상담까지 맡긴 경주시···‘쪼개기 계...",
+          "source": "경향신문",
+          "date": "12.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/032/0003492076?sid=102",
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QLUg4X29JMm1JM29ZLUJMQVczSzZ6NkczVmhOOE1JdExyZE5QNHFkNXBFUUp0WlVSZ0hvaC1ZQ1puN000YTNxZHBPNmFBMDNwNjNpUHMyZ1NRZ9IBX0FVX3lxTE5QQ1FJTzBrekluZ3M3b1VTODVtZTd6WVQ0M0tHRGpzLU1NTWtZc3I5eF9VOWpzSXEtdjJJZVZaRkVxVWl6YUJ5OWxjaG9ST1FZSXNtOEJRc3B3SlNMVVVR?oc=5"
+          ]
+        },
+        {
+          "title": "계절근로자 유치부터 출국까지···지자체에 쏠린 부담",
+          "source": "mdilbo.com",
+          "date": "12.29",
+          "links": [
+            "http://www.mdilbo.com/detail/0kIA7d/761810",
+            "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlYlplUzBBUE5GRy1wbm04Tm5YcjdHWlFQTEdfX0xsdzJJV3JXN2JKM1dmV004NGhxUXQ4OVhsYTJVN04ybG0xeURIZzc?oc=5"
+          ]
+        },
+        {
+          "title": "편법이 부른 '구금 참사'…계절근로자 수급 빨간불",
+          "source": "kyongbuk.co.kr",
+          "date": "12.29",
+          "links": [
+            "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096005",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LUTJBbU9mX25yT2FrVGN2cy1Tc3FkY3hyZUZiSGhPRE92R285UkVnNU0tY1Z4WjM0bEZyZUJVMjhnS0xBdVQzNm16VzJhMkZXRDZoTEtsY2RfZFhnTlIwX1VOVVlYeTQ2ZjMwNlVabw?oc=5"
+          ]
+        },
+        {
+          "title": "계절근로자 유치, 공공협약 전환 시급",
+          "source": "hidomin.com",
+          "date": "12.29",
+          "links": [
+            "https://www.hidomin.com/news/articleView.html?idxno=735949",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4akFWZ1hnSThMd2J1OExhdEdsdTZkQUhkYWpfOHdQb2NBN3ZDQlk0UWhWSURJN1ZCSTVYcUZQX2hqb2tuUzdwNlBaaDhzbFdLaGx0b1FhMTFnQ1pFMnYyaUpqS2NfcmlWVmc?oc=5"
+          ]
+        },
+        {
+          "title": "E8 비자를 이용한 한국 계절 노동직 면접에 80명 이상이 참여했습니다.",
+          "source": "Vietnam.vn",
+          "date": "12.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWl3U3d1MHdnVlhnX1pvc0VGRmtMajRPRGMwX25uT3p5S2FCQWZZSHBWeG50V3ZwdWRraVRDQV81ZnZqWG52RmxJalkzZ053V1QyeVNTQllXZnhxczlKYkM0RHhpYWdXMGtwMExkcV9uV3g0d3NtOUJPOEpBeU5uclJ0Ukt2Sk1yRlhfTzVrWmlNX0xxZXhkVnp0WXNrQV90VjBXQkdR?oc=5"
+          ]
+        },
+        {
+          "title": "일손 확보에만 급급한 계절근로제… 안전망은 '뒷전'",
+          "source": "dkilbo.com",
+          "date": "12.29",
+          "links": [
+            "https://www.dkilbo.com/news/articleView.html?idxno=566247",
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfYlhXYk8xRFc4eFEtOTVud3ZmM3lNaERpVC1HcVRxVVpFSjZGNi1zVUlDQ3BNcmZ1b2hjUU81Q0YtckRqaGU1blpjZU8xSjFNZk1yTDY4bmRodXNYbDdzZHp1ZmRtdXRH?oc=5"
           ]
         }
       ]
