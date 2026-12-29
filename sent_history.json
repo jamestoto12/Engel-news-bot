@@ -1791,10 +1791,10 @@
     "2dfb7ecd6c17661c21c9bb4831f7b161",
     "4026accfd439b8555d17dcae0bd740b2",
     "14637b83b0a39cf8d1eca08beda89d1f",
-    "75d80f1dece09da0d78dc580493c96d7"
+    "75d80f1dece09da0d78dc580493c96d7",
+    "56a23eb34103b56d435d095cefa458f1"
   ],
   "titles": [
-    "화천군-캄보디아, 계절 근로자 업무 협약",
     "한자연, 미래차 인력 확보 속도…외국인력 도입·전문인력 양성",
     "중소기업 95% \"내년에도 외국인 근로자 필요\"…인력난에 공급 확대·체류...",
     "한자연 “車산업 인력난은 생존 문제”…부품사 외국인력 도입 정착 연...",
@@ -2193,28 +2193,12 @@
     "경주시 ‘계절노동자 모집’ 민간에 일임…캄보디아선 ‘불법’",
     "외국인 계절근로자 도입 문제 허점은 없나",
     "풍랑주의보 속 2톤급 어선 조업 적발…군산해양경찰서, 선장·외국인 선원 위반 확인",
-    "[심층분석] 외국인 없으면 농사 못 짓는 경북…계절근로자 도입 실태와 허점"
+    "[심층분석] 외국인 없으면 농사 못 짓는 경북…계절근로자 도입 실태와 허점",
+    "경주시 계절근로자 사업 허점 드러나…행정력 도마 위"
   ],
   "updated": "2026-12-29",
   "last_run_kst": "2026-12-29 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1733
-      ],
-      "sent_at": "2026-12-18 11:30",
-      "items": [
-        {
-          "title": "내년 외국인 계절근로자 11만7,064명 배정…농협 200곳이 하루 단위로 일손 보낸다!",
-          "source": "한국공공정책신문",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9CYUpiU0dNTDNlSS1kRkZscS00eXRnQll5SzQ5Ulk3dFc3Zjdtd3d3NTdGU25CVkNvc2t6WERiWlVrTnc?oc=5",
-            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13WEVEQWRzYl80YTdrQmlreVNIa2x2b0lDMFJEaGhYWkFfMExCcDhqNFdNX0ZQenlGWUFfQkEzSkQ2ZUdlajJkZHUwTWMzM0hCVDFZ?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1734
@@ -3889,6 +3873,22 @@
           "date": "12.28",
           "links": [
             "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vS09CVmxvRlJDMm1yMkJkQmVuSXYtQi1PbnpiS0RDc2xDbHFNT0ZKbi1ZOUhyM0ZGVUE0VUNRYlNZMWo2UjNLNnBfMXFWZ1BQejd6WTE0ZEd1bS1mLUhZTDEwc3dpRVE?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1763
+      ],
+      "sent_at": "2026-12-29 10:02",
+      "items": [
+        {
+          "title": "경주시 계절근로자 사업 허점 드러나…행정력 도마 위",
+          "source": "kbsm.net",
+          "date": "12.29",
+          "links": [
+            "https://www.kbsm.net/news/view.php?idx=547810"
           ]
         }
       ]
