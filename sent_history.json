@@ -1796,10 +1796,10 @@
     "af8ac9df97b422d3cb7385ccd65849e3",
     "1cb3c4cfa5f4f80d6a1f116cf4c81bf9",
     "c6d08670cb2a43c48b2aaba104ad71fe",
-    "01ea0d11c443fdf51a0f7e380bd5d78e"
+    "01ea0d11c443fdf51a0f7e380bd5d78e",
+    "a7d3a0a2b226334a439ee29886fc6044"
   ],
   "titles": [
-    "외국인 근로자 쓰는 중소기업 10곳 중 9곳 \"내년에도 올해만큼은 들여와...",
     "법무부, 외국인 근로자 착취 브로커에 범정부 공동 대응",
     "공연 일자리 미끼로 성매매 강요…정부, 외국인 근로자 착취 브로커 집...",
     "車산업 인력난 해소 나선 한자연…외국인력 확보·미래차 인재 육성",
@@ -2198,35 +2198,12 @@
     "캄보디아 사태로 드러난 허점…경주시, 외국인 계절근로자 제도 손질",
     "계절근로자 데려오려다 캄보디아서 구속된 경주시 공무원… 해외 행정 논란 확산",
     "경주시, 외국인 계절근로자 유치 방식 바꾼다",
-    "금산군, 캄보디아와 손잡고 계절근로자 공급망 넓힌다"
+    "금산군, 캄보디아와 손잡고 계절근로자 공급망 넓힌다",
+    "'결혼 가족' 위주 계절근로자 임의 선발 문제 된 듯"
   ],
   "updated": "2026-12-29",
   "last_run_kst": "2026-12-29 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1735
-      ],
-      "sent_at": "2026-12-19 07:00",
-      "items": [
-        {
-          "title": "법무부, 계절근로 우수사례 지자체 및 유공자 표창장 수여",
-          "source": "서울Pn",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY0xUTVFkSU1GRkpBMWw4Rm94Nkx1akFLT1RvOVlfZXRGMmtOSGlyeHhSZUVNSDk2cmFYdWZScTdzbk15eHZvUnJXTG44Vi1zN2hCQVp3ckIwWFI5WjI2RE9IczdlNDBScnZLZU5EQ1J5eVNFWGtwaGlwbzRwS1otUnNOZnMxMmZkd2JzUQ?oc=5"
-          ]
-        },
-        {
-          "title": "법무부, 2025년 하반기 외국인 계절근로자 22,731명 추가 배정",
-          "source": "서울Pn",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMXN0UlViMGlHaVdZNUNsS0FPbUpoLUhURnA3aFJTQmVkVHZlbG56NGNoaE5IdXVDS0xITmlJQ3I2VEFqSm1KU1VtcTVLRHp6ZzNzQktQa3ZRU0k1UG85ODYxUy1LYkxWa2ZBVGZnTVNZMnAxbWhUUm94UkdweG9aQTRQYkc?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1736
@@ -3812,6 +3789,22 @@
           "date": "12.28",
           "links": [
             "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYVFRpT01lcFo1ZjFrc3dkRW1xVUZFYXhSYXNORnpQVDBnb3ExV3JEVF92N3AyVWJMMS02a1ltVkk3S1hzVS1IenpIU0VGQmNJZFE?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1765
+      ],
+      "sent_at": "2026-12-29 17:14",
+      "items": [
+        {
+          "title": "'결혼 가족' 위주 계절근로자 임의 선발 문제 된 듯",
+          "source": "YTN",
+          "date": "12.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/052/0002453521?sid=100"
           ]
         }
       ]
