@@ -1792,13 +1792,13 @@
     "4026accfd439b8555d17dcae0bd740b2",
     "14637b83b0a39cf8d1eca08beda89d1f",
     "75d80f1dece09da0d78dc580493c96d7",
-    "56a23eb34103b56d435d095cefa458f1"
+    "56a23eb34103b56d435d095cefa458f1",
+    "af8ac9df97b422d3cb7385ccd65849e3",
+    "1cb3c4cfa5f4f80d6a1f116cf4c81bf9",
+    "c6d08670cb2a43c48b2aaba104ad71fe",
+    "01ea0d11c443fdf51a0f7e380bd5d78e"
   ],
   "titles": [
-    "한자연, 미래차 인력 확보 속도…외국인력 도입·전문인력 양성",
-    "중소기업 95% \"내년에도 외국인 근로자 필요\"…인력난에 공급 확대·체류...",
-    "한자연 “車산업 인력난은 생존 문제”…부품사 외국인력 도입 정착 연...",
-    "‘역설’에 빠진 한국 노동시장…청년은 취업난 VS 중소기업은 외국인력 도입",
     "외국인 근로자 쓰는 중소기업 10곳 중 9곳 \"내년에도 올해만큼은 들여와...",
     "법무부, 외국인 근로자 착취 브로커에 범정부 공동 대응",
     "공연 일자리 미끼로 성매매 강요…정부, 외국인 근로자 착취 브로커 집...",
@@ -2194,132 +2194,15 @@
     "외국인 계절근로자 도입 문제 허점은 없나",
     "풍랑주의보 속 2톤급 어선 조업 적발…군산해양경찰서, 선장·외국인 선원 위반 확인",
     "[심층분석] 외국인 없으면 농사 못 짓는 경북…계절근로자 도입 실태와 허점",
-    "경주시 계절근로자 사업 허점 드러나…행정력 도마 위"
+    "경주시 계절근로자 사업 허점 드러나…행정력 도마 위",
+    "캄보디아 사태로 드러난 허점…경주시, 외국인 계절근로자 제도 손질",
+    "계절근로자 데려오려다 캄보디아서 구속된 경주시 공무원… 해외 행정 논란 확산",
+    "경주시, 외국인 계절근로자 유치 방식 바꾼다",
+    "금산군, 캄보디아와 손잡고 계절근로자 공급망 넓힌다"
   ],
   "updated": "2026-12-29",
-  "last_run_kst": "2026-12-29 07:00",
+  "last_run_kst": "2026-12-29 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1734
-      ],
-      "sent_at": "2026-12-18 18:00",
-      "items": [
-        {
-          "title": "외국인 계절근로 내년 배정 11만7064명, 올해와 사실상 동결…숙소 위반...",
-          "source": "dailyt.co.kr",
-          "date": "12.18",
-          "links": [
-            "https://www.dailyt.co.kr/article/view/dlt202612180020"
-          ]
-        },
-        {
-          "title": "농어촌 인력난 심화 전망...\"농업 숙련기능인력 비자 신설해야\"",
-          "source": "agrinet.co.kr",
-          "date": "12.18",
-          "links": [
-            "https://www.agrinet.co.kr/news/articleView.html?idxno=409834"
-          ]
-        },
-        {
-          "title": "나주시, 농촌 왕진버스·계절근로자 지원으로 농정평가 우수상",
-          "source": "newsmaker.or.kr",
-          "date": "12.18",
-          "links": [
-            "http://www.newsmaker.or.kr/news/articleView.html?idxno=187882"
-          ]
-        },
-        {
-          "title": "외국인 근로자 핵심 인력 자리잡아…어업 특성 맞는 제도 개선에 '한 몫...",
-          "source": "aflnews.co.kr",
-          "date": "12.18",
-          "links": [
-            "https://www.aflnews.co.kr/news/articleView.html?idxno=334045",
-            "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XaG5CNlBuOEdhdFh5SllMRERwdExpZmRfZ0drc2FpVXdMeE9iS1hkSllMbUo5WVBya0JodEJWLU1iMTRGWHhZQzZOWkp0amROZDBHQ0pXSzQ5YXN0NnhaazdaX0xhaVVhQ0xvVw?oc=5"
-          ]
-        },
-        {
-          "title": "내년 외국인 계절근로자 11만 7,000여 명 확정",
-          "source": "영농자재신문",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dldqeEpDcGtPMXcwalMyYlBpSTM5U01pU0hEUEJiNGtteHV4MElZb0JLV29VNl9EMHBGaVFIR3Z1bHQ3d1E4SVM1SC1MUkRBT1MxN1ljWUQweGVj?oc=5"
-          ]
-        },
-        {
-          "title": "충북대병원, 연말 맞아 외국인 계절근로자에 따뜻한 나눔 실천",
-          "source": "병원신문",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YLVpfeXpwYnktWjhzWmI5Z29GYWhCTEhfX3JqQmRvS1phTXdzVV9XR2d5T1hBWmxhTG5vZFMzTTMzUEJHM0hJX0V3UzJIZ09GYUp4OUJqMGJwcVlVa2FqOGdGblhKT2E5bEE?oc=5"
-          ]
-        },
-        {
-          "title": "외국인 근로자 11만7000명 온다…농어촌 인력난 해소될까",
-          "source": "식약일보",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Nb2JvTG1aRWRKZnR4cXVpcnp4SjF4UTBGZWRFajB0T0FKd3ZUajFrazhyN3hicWVMTHZZ?oc=5"
-          ]
-        },
-        {
-          "title": "제주, 내년 외국인 계절근로자 1,185명 배정…농촌 인력난 해소 기대",
-          "source": "제주뉴스",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vUVp4QU9zVzFEYmJzTk9KbVFJZ3I3Q3NIUXRVZDZ5S3NXX3kxTWJ4cEZiaGFZUktfMHhpTnVSeS0tRnkzNnZscGRURUtkWGJtNGlTa2JjMmRua2drY3hGM1FPUEZMS1kzVDZJ0gFuQVVfeXFMT1dxOGRQUkhYSDE0YU5XN3NQV3htOGxJZGFvVlNkSkN3VTY5S29PSXhQN091NnF4TjQ5Qy00MzRKVEdEZHFuRWdCcDI2R2NlNFFYMXlUdEVDZmxKMkpVY1pkbHpnS0MwTDNOWlludlE?oc=5"
-          ]
-        },
-        {
-          "title": "[윤영은의 직필] '인력'으로 데려와 '인재'로 키우려면… 외국인 근로자에게도 '성장의 사다리' 놔줘야",
-          "source": "https://www.newscenterkorea.com/",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE5mamNUclBKYnZXMkQzSVNoRFB3bnJVUzBtOE0tdFRaS2lHc0J1azFJaEgzN3RyUlgwSHhyUmdCSVVyS0o2STVEN2xVVVBLcmJyNUxRZDZaLVYtY3NZNUxjNElXVzBfN0lsejlFbVFEQlZfQQ?oc=5"
-          ]
-        },
-        {
-          "title": "한국에서 계절 근로자를 모집합니다. 하루 150만 VND를 벌 수 있습니다.",
-          "source": "Vietnam.vn",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzV5dG1mMnh5TTRJR0M4TGVILUl4Uno1d0dfSmpqYzd1TXoyUzNFcUw0azUxY3hQX0RCZnNYTmtfcENoQ2Y4OXUwNFB2b1BOdjVVSlVJMVI4RERtRTRvaF9LOFFEMHVZRHdvOThnbk5kNEI3bHRfOXBqcl95Q3hVU2wzVGpGWTFqSTIzeE85eXVzaGVjOTY0?oc=5"
-          ]
-        },
-        {
-          "title": "몽골 이어 베트남 도축원 17명 첫 입국…E-7-3 비자 도입국 다변화 본궤...",
-          "source": "farminsight.net",
-          "date": "12.18",
-          "links": [
-            "https://www.farminsight.net/news/articleView.html?idxno=17400"
-          ]
-        },
-        {
-          "title": "중국 하이난 무비자 입국 확대…내년부터 광저우 경유 가능",
-          "source": "인터내셔널포커스",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zVVVQM3B4X1kwcm43dV81eVBDb3lvb3ZDWEo1WEQtaFVzdW1EczItanV6RGVKTU1XYkE5WFhsUzlVdXVQNkdQNEtLU2drN1hxQjFNT3N3?oc=5"
-          ]
-        },
-        {
-          "title": "정부, 외국인 계절근로자 관리 강화…2028년부터 지방정부 관리 역량 따라 배정",
-          "source": "아시아통신",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZVTdZdlhTaTdOV3ZraFcxcERBWFo1alo1YzFxT3JNRDFHSmozb3FybVVqcExhU29JazNkV2RiZDlNODVaNGxwUlhycnZ0cVhUYzNRQWFGNEl2VGc?oc=5"
-          ]
-        },
-        {
-          "title": "산림청, 외국인근로자 고용허가제(E-9) 본격 시행…임업분야 고용안정 및 인력난 해소",
-          "source": "서울Pn",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fd1VTcTN5ejNMbWl2TnhhUDJtMkE3V1NCOFJHZ1Q0SDIwRFU1eXJHbXFqSmFfejJVTU8yUm9fLWRmaS1fMS1RbjBILXFwRHBkUS1ybU5obmxTalZPandQNE0yVDBPSlh1S0xnY0lTTl95WURLNWRXZWdkUQ?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1735
@@ -3889,6 +3772,46 @@
           "date": "12.29",
           "links": [
             "https://www.kbsm.net/news/view.php?idx=547810"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1764
+      ],
+      "sent_at": "2026-12-29 11:30",
+      "items": [
+        {
+          "title": "캄보디아 사태로 드러난 허점…경주시, 외국인 계절근로자 제도 손질",
+          "source": "kmib.co.kr",
+          "date": "12.29",
+          "links": [
+            "https://n.news.naver.com/mnews/article/005/0001894021?sid=102"
+          ]
+        },
+        {
+          "title": "계절근로자 데려오려다 캄보디아서 구속된 경주시 공무원… 해외 행정 논란 확산",
+          "source": "현대경제",
+          "date": "12.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kLUhsb2tXaXJ4VUtyZVI4amVVTFhJY3ljRHhBcG0xZmVrd2VZQTl6ZXo4Yko0SVJieUVQNDhJOS1Wc2JNcU1iWDZfajVDeUpCUS10T3luUjFSNUc3V0xqRTVuWFRRM09EV3Fj?oc=5"
+          ]
+        },
+        {
+          "title": "경주시, 외국인 계절근로자 유치 방식 바꾼다",
+          "source": "naeil.com",
+          "date": "12.29",
+          "links": [
+            "https://www.naeil.com/news/read/613909?ref=naver"
+          ]
+        },
+        {
+          "title": "금산군, 캄보디아와 손잡고 계절근로자 공급망 넓힌다",
+          "source": "뉴스파고",
+          "date": "12.28",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYVFRpT01lcFo1ZjFrc3dkRW1xVUZFYXhSYXNORnpQVDBnb3ExV3JEVF92N3AyVWJMMS02a1ltVkk3S1hzVS1IenpIU0VGQmNJZFE?oc=5"
           ]
         }
       ]
