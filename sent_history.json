@@ -1863,12 +1863,15 @@
     "14f08a0fdb733ef3e66537b9b57d85cc",
     "ca80f46d4546fb1933ddc7280732bddb",
     "b28935f71b5807ff5f3e7c0fc094a7b6",
-    "bdd201b76861c240335d415cbc018d28"
+    "bdd201b76861c240335d415cbc018d28",
+    "932dd086630f7aeaab46b1be6e8466d6",
+    "fc456e1bb34c3b1526e694864d778bcd",
+    "3474afb7349e429de4f17fa330213863",
+    "3ce19e6bac4c4a7e12f3c4da40739e6d",
+    "cf0d04f8df47f4e74bf4dbc3ee9bd802",
+    "4cb4e2a759fb7da06814163d83c3f24b"
   ],
   "titles": [
-    "홍성군, 외국인 계절근로자 고용주 대상 교육 및 특별점검 실시",
-    "취업비자·영주권 신청 샅샅이 뒤진다",
-    "[‘경남형 외국인력’ 도입 1년] 현지서 실력 검증 후 신속 배치… 근로...",
     "반도건설, 외국인 근로자 소통 강화…협력사 안전교육 실시",
     "전건협, 제2차 고용정책위원회·제3차 외국인력정책자문단 연석회의",
     "농촌 일손 가뭄 씻어낸 단비… 영주시, 외국인 계절근로자 사업 성료",
@@ -2265,48 +2268,14 @@
     "경주시, 계절근로자 송출 규제에도 부실 대응",
     "원칙 지킨 계절근로자 정책, 빛나는 완주군",
     "광업계 외국인력 고용 지원을 위한 산업부-고용부 업무협약 체결",
-    "경주 외국인 계절근로자 유치 과정에서 불법 드러나"
+    "경주 외국인 계절근로자 유치 과정에서 불법 드러나",
+    "외국인력 정착에 사활 건 日·獨·캐나다…韓 비자정책 전환 시급 [유치...",
+    "비전문 외국인력, 내년 19.2만명 도입",
+    "가족 초청 방식에 민간 업체 개입...발목 잡힌 계절근로자"
   ],
-  "updated": "2026-12-30",
-  "last_run_kst": "2026-12-30 18:00",
+  "updated": "2026-12-31",
+  "last_run_kst": "2026-12-31 07:00",
   "lists": [
-    {
-      "message_ids": [
-        1741
-      ],
-      "sent_at": "2026-12-21 11:30",
-      "items": [
-        {
-          "title": "양구군, 내년 외국인 계절근로자 필리핀 인원 선발 완료",
-          "source": "jeonmae.co.kr",
-          "date": "12.21",
-          "links": [
-            "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324537",
-            "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmWmNreTFMX2dYd1ZMZ3FTX1p0ZUdObzJJby1jR0Y4LTJ4NlRpNFdnWlFLbzBDNFpRYXhIWUo0NXRqdEQwWHU0b1pkOXoyZmZUbUhwdjVMbzlVYk5abHd6TGhDSQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UOWYwNlZZQXlqQzRlbHZweWsteGRVSURGNGQzeUpna1ZVS0xBU0VCQ096MjFqSXhITnNUZVBfS0FBaFpNTzdWRjBTNWJQVV8yVUtHU3JTdkhFSG81WUhxWW1yNHBwTXliZHc?oc=5",
-            "https://n.news.naver.com/mnews/article/468/0001288992?sid=102",
-            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wUTg5bDZCTXlNOUdtRVVkZjN3b0pONUkwSFRlN1JDekRkeVZ6dkhJREk3RnRuNEphc2VoTzlWX3lCR1kzS1lSbVdvV0JxanY5ZGx2WGFQNm8?oc=5"
-          ]
-        },
-        {
-          "title": "나주시, 계절근로자 3년 만에 3배 증가…농촌인력난 해소 '단비'",
-          "source": "pressian.com",
-          "date": "12.21",
-          "links": [
-            "https://n.news.naver.com/mnews/article/002/0002471344?sid=102",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nbW92TE9HTGRnZUd5NHJGQ1Zwak1SckJqV2htRDU1eVRsOWZ1Z1BabUlpT1BqdnZ2U29OTE10VGtYNEYzNlRmbG9lcDc3MVlRWXVKOExDVmdkbWNOZUtCLXJEVUJSMDY3SGxv?oc=5"
-          ]
-        },
-        {
-          "title": "농촌 일손 부족에 필리핀 현지 선발… 양구군, 2027년 계절근로자 확보 나서",
-          "source": "http://www.reporternside.com/",
-          "date": "12.21",
-          "links": [
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE1VTEtDbXYzaEZmVS02c2RVTlByel9zaXVSd1YwZFJWOTU3cGIxVUREbWRyQ0VfMDJXNGhUSE1CUFNUMHZQZEFXNWthUWFtR0JTdFhRTmJoSkI3YlZTQi1kNkRxXzczcldfR3hJcmNxdm54Zw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1742
@@ -4055,6 +4024,41 @@
           "date": "12.30",
           "links": [
             "https://n.news.naver.com/mnews/article/088/0001048748?sid=102"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1773
+      ],
+      "sent_at": "2026-12-31 07:00",
+      "items": [
+        {
+          "title": "외국인력 정착에 사활 건 日·獨·캐나다…韓 비자정책 전환 시급 [유치...",
+          "source": "etoday.co.kr",
+          "date": "12.31",
+          "links": [
+            "https://www.etoday.co.kr/news/view/2666866"
+          ]
+        },
+        {
+          "title": "비전문 외국인력, 내년 19.2만명 도입",
+          "source": "한국경제",
+          "date": "12.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/015/0005371642?sid=102",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9URlUweVNTYW1BSGpxMzVHb25TdGhGZU9velVXbVdhSm9TWU1wTFdFdnhqbnRhQWNkNmVwMkVRLWVpck5IN1haV2ZZTmZ4R3B0elU3N2JGbzhWVHM5SkVNeHpUaEdGU0Q5MXc?oc=5",
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sWlFvTmZISjNaOWhHV1AzdkFYY0oxWXJkLUlOMmF6TnpSMkFwakpkQ3FzVmhTUG5GcnAwdEU5RmpfaUNBZ0RyMWRZNmZfZVdnMUZuM2pzUXhzcml5R0tYV3JrSVdYQkpmT2c?oc=5"
+          ]
+        },
+        {
+          "title": "가족 초청 방식에 민간 업체 개입...발목 잡힌 계절근로자",
+          "source": "YTN",
+          "date": "12.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/052/0002454087?sid=102",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VaUczRlJJTmt4MGRGZHZ4NDBuZjFNaUFINmpTVXBtMTVlVkltVUVNRjN4eV9EZ1d5eXpwVkZKeHI1MURRa2FuUEFGSnE5aFZIWjhHZjBOWWt2SkhKSU1FSFlBdW4yUC1Na0sxcmc0QQ?oc=5"
           ]
         }
       ]
