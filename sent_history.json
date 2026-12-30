@@ -1862,10 +1862,10 @@
     "ed43d1662e285cf4e6c78ed4a48f9fbb",
     "14f08a0fdb733ef3e66537b9b57d85cc",
     "ca80f46d4546fb1933ddc7280732bddb",
-    "b28935f71b5807ff5f3e7c0fc094a7b6"
+    "b28935f71b5807ff5f3e7c0fc094a7b6",
+    "bdd201b76861c240335d415cbc018d28"
   ],
   "titles": [
-    "해양산업 종사자 마약 단속 7년새 4배↑…외국인 선원 급증 관련",
     "홍성군, 외국인 계절근로자 고용주 대상 교육 및 특별점검 실시",
     "취업비자·영주권 신청 샅샅이 뒤진다",
     "[‘경남형 외국인력’ 도입 1년] 현지서 실력 검증 후 신속 배치… 근로...",
@@ -2264,52 +2264,12 @@
     "영주시, 외국인 계절근로 확대 준비…80억 원 투입 전용 기숙사 건립",
     "경주시, 계절근로자 송출 규제에도 부실 대응",
     "원칙 지킨 계절근로자 정책, 빛나는 완주군",
-    "광업계 외국인력 고용 지원을 위한 산업부-고용부 업무협약 체결"
+    "광업계 외국인력 고용 지원을 위한 산업부-고용부 업무협약 체결",
+    "경주 외국인 계절근로자 유치 과정에서 불법 드러나"
   ],
   "updated": "2026-12-30",
   "last_run_kst": "2026-12-30 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1740
-      ],
-      "sent_at": "2026-12-21 07:00",
-      "items": [
-        {
-          "title": "내년 강원 외국인 계절근로자 1만844명⋯관리인력 부족에 농촌 일손 확...",
-          "source": "kwnews.co.kr",
-          "date": "12.21",
-          "links": [
-            "https://n.news.naver.com/mnews/article/087/0001239329?sid=102",
-            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16YTVRUHV0WlE2c2JLakNvMnVjYkZmSFY5MHBVVExoWHJ2S1N2YVdFZm53M0daSlc2bnV0TXFzZnBtMms3U1hFY2h2aVpxQnlBVzhPZUZ2TDlGUkE?oc=5"
-          ]
-        },
-        {
-          "title": "조업 중 골절상 입은 외국인 선원 해경에 구조",
-          "source": "MBC",
-          "date": "12.20",
-          "links": [
-            "https://busanmbc.co.kr/01_new/new01_view.asp?idx=292146"
-          ]
-        },
-        {
-          "title": "여권 빼앗고 임금 떼먹고…외국인 노동자들의 수난사",
-          "source": "인터내셔널포커스",
-          "date": "12.20",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RVXFSWTgxY2t1OWpWRUkwR29LYk1nclROMUtUelJzRmJKM1lYV2d2WHVNbzdqN1hjNnA4cWxnYkNHU0NtQ3JjUkpVbERScXJ0d3pKVFF3?oc=5"
-          ]
-        },
-        {
-          "title": "\"완주산단 노동자들이 꼽은 공동복지 1순위는 '통근 지원'\"...\"전북 계절근로자 1만명 넘어, 인권침해 신고 창구 설치 시급\"",
-          "source": "전북의소리",
-          "date": "12.19",
-          "links": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54M0hDZjItek5HbWtpbkVnM0h0d1BaSU9mS25JSTYwcjFiUlhtSEQ4WHk0SUcwcktsRUFONlRjaVNrSUhPVlFZdjhxN3pEaWktb1VhVXVlMVRkdEhWXzQxSWF5WUVJSUU?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1741
@@ -4079,6 +4039,22 @@
           "date": "12.29",
           "links": [
             "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xdEZxbG1sYXBJcWhsRjJLV25rcnpfVHRjZXFESm9IWVVCWGUwTE9nSFVtWXk5dmFjUlFIR3BjUmw5OEEzVDkwSURQeGIwNFVPZGktVEYyZ0RJX2dNaGVKdzFxeEFGS1p2R3A0NUJyQTJwaklWUFQ1eGdvNA?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1770
+      ],
+      "sent_at": "2026-12-30 19:36",
+      "items": [
+        {
+          "title": "경주 외국인 계절근로자 유치 과정에서 불법 드러나",
+          "source": "imaeil.com",
+          "date": "12.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/088/0001048748?sid=102"
           ]
         }
       ]
