@@ -1822,12 +1822,13 @@
     "92f066ea802506c833333e9cec8ef1a7",
     "371e64424516698e95b5269687b15acb",
     "e1965d976b7eb1918694c6be0865728a",
-    "ea08506bf9a703e2c7b42d9765744f97"
+    "ea08506bf9a703e2c7b42d9765744f97",
+    "459832b82b083ca769c7934399e68b06",
+    "0b848e6aef459408b2443ecb5a5e8125",
+    "09f64dac669ac95be2d7b3f2117dd412",
+    "9b4fc690c7bfe629e32194f5282b8a63"
   ],
   "titles": [
-    "전국고용서비스협회, 방글라데시와 계절근로·직업훈련 협력 논의",
-    "권익위 \"외국인 어선원, 사업주 착오로 불법체류…계속 일할 수 있게 해...",
-    "휴어기 쉬었다고 불법체류? 외국인 어선원 구제한 권익위",
     "사고 책임 피하려 '서류상 퇴사'…권익위, 외국인 어선원 체류기간 되돌...",
     "국민권익위, 휴어기 착오로 퇴사 처리된 외국인 어선원 체류권 회복",
     "중소기업 현장의 외국인력 의존 구조, 공급 축소가 현실화되면 무슨 일이 벌어지나",
@@ -2224,59 +2225,14 @@
     "계절근로자 유치, 공공협약 전환 시급",
     "E8 비자를 이용한 한국 계절 노동직 면접에 80명 이상이 참여했습니다.",
     "계절근로자, 강원도는 철저히 공식루트..경주 문제 가능성 아예 없어",
-    "일손 확보에만 급급한 계절근로제… 안전망은 '뒷전'"
+    "일손 확보에만 급급한 계절근로제… 안전망은 '뒷전'",
+    "진보당 경주시위원회 “캄보디아 구금 시민 조속한 귀환·계절근로자 모집 구조 전면 재검토” 촉구",
+    "계절노동자 담당 공무원 캄보디아서 구속, 도대체 무슨 일이?",
+    "경북 농어촌 외국인 계절 근로자 인력 1만5307명 확보 비상"
   ],
   "updated": "2026-12-30",
-  "last_run_kst": "2026-12-30 07:00",
+  "last_run_kst": "2026-12-30 11:30",
   "lists": [
-    {
-      "message_ids": [
-        1738
-      ],
-      "sent_at": "2026-12-20 07:00",
-      "items": [
-        {
-          "title": "내년 전북 계절근로자 11,306명.. 지난해보다 소폭 감소",
-          "source": "MBC",
-          "date": "12.20",
-          "links": [
-            "https://n.news.naver.com/mnews/article/659/0000049707?sid=102"
-          ]
-        },
-        {
-          "title": "내년 외국인 계절근로자 11만 7천 명 배정… 2028년부터 지자체 전담인력 따라 상한 정한다",
-          "source": "더 타임즈 진도",
-          "date": "12.20",
-          "links": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxVERlcXlhTFc0WmUyVEZ4a29oaTRGVDRySDQtV0c3Zmhoem5BQ0ZhbXljRTluT1RZalBBenU3WFNMbnFhSXVjOUsxZ2ZlNVR0dW1IRlJueklRSnh4VDZjeWs2R1V4LXFEejhDU3dvMA?oc=5"
-          ]
-        },
-        {
-          "title": "베트남 도축 전문인력 17명 입국…신설된 ‘전용 비자’로 들어온 이유...",
-          "source": "nongmin.com",
-          "date": "12.19",
-          "links": [
-            "https://n.news.naver.com/mnews/article/662/0000111049?sid=101"
-          ]
-        },
-        {
-          "title": "조선업 외국인력 도입애로 해소방안 발표",
-          "source": "서울Pn",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VUy1zSktPdHZPa0l0MnhYcWpabGVCRlducHpkR3VlWVExUFNmQklockNyWFFLU0tGbThscGRyLTVXUlB1QXVDVy1rczRuMG5FNl92a2g2M18wMkJtbmNyM3BzTUgwbi1yOEF5RElFdjhLUGdTV0hKbU5HVQ?oc=5"
-          ]
-        },
-        {
-          "title": "\"외국인 계절근로자도 알게 쉽게\" 농작업 일정 안내서 다국어 제작",
-          "source": "서울Pn",
-          "date": "12.18",
-          "links": [
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zV0E1UUsyRFk0dDM2SFBwTFE3dVZtUzhXWHZzZnJqMmN4OFczbmN1MkwzN3pJQkRqT3lNMGtxQ2dSTnBJdzdLbzZtZmRTczR4dERkVU1YbXZ6d2E3bjdHcmRWZ2UwVmN6ZEVxaW5OZlVSOUNsdzlqUTkzZw?oc=5"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1739
@@ -3942,6 +3898,39 @@
           "links": [
             "https://www.dkilbo.com/news/articleView.html?idxno=566247",
             "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfYlhXYk8xRFc4eFEtOTVud3ZmM3lNaERpVC1HcVRxVVpFSjZGNi1zVUlDQ3BNcmZ1b2hjUU81Q0YtckRqaGU1blpjZU8xSjFNZk1yTDY4bmRodXNYbDdzZHp1ZmRtdXRH?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1768
+      ],
+      "sent_at": "2026-12-30 11:30",
+      "items": [
+        {
+          "title": "계절노동자 담당 공무원 캄보디아서 구속, 도대체 무슨 일이?",
+          "source": "pressian.com",
+          "date": "12.30",
+          "links": [
+            "https://n.news.naver.com/mnews/article/002/0002472601?sid=102",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3b1FGSXBfZktPR3NTak5uZkR1UlNMc2RTNTVGRjlhUXAyeEwtMzZLdndXNGJjb1F0RTVVQjJGQUdVaTJpQnZCVmc2YURuZEZtQzIwMjhKWlo5M0xuTWdidkJ1ejNFaEVadEhF?oc=5"
+          ]
+        },
+        {
+          "title": "진보당 경주시위원회 “캄보디아 구금 시민 조속한 귀환·계절근로자 모집 구조 전면 재검토” 촉구",
+          "source": "경주포커스",
+          "date": "12.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YUdYaTI1OVZDbUFneFZnYkc3c2pmaTl0NG04U0hPeDBKS2VvYWtIVndTbWNtRGNuR3ZmdWZZS0lKcmpHRXlSM2VDUE83Q1hYbjNpb1NtV3VRZ195T0pFMTBzU2R0SGxJNDU0?oc=5"
+          ]
+        },
+        {
+          "title": "경북 농어촌 외국인 계절 근로자 인력 1만5307명 확보 비상",
+          "source": "영남경제",
+          "date": "12.29",
+          "links": [
+            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVYXRXQWNKcHRFa0lJSjRSY18wMkFDS3hLQ3hqcURvTG1QbUJxdEIycVdpbVNCalhrdzNmQkE2aHpjTVNQamY3WnY5V3B4aUFMR3ZmVk95QWFYTm4xUG5TNkhZSnFvbkU?oc=5"
           ]
         }
       ]
