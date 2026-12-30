@@ -42,4 +42,10 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run telegram_listener.yml --ref main -R ${{ github.repository }} || true
+        # 2027-01-01 00:00 KST 이후에는 이어 달리기를 멈춤 (사무관 해수부 복귀)
+        run: |
+          if [ "$(date +%s)" -lt 1798729200 ]; then
+            gh workflow run telegram_listener.yml --ref main -R ${{ github.repository }} || true
+          else
+            echo "운영 종료 → 다음 실행을 걸지 않음"
+          fi

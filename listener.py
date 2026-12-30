@@ -95,12 +95,18 @@ def handle(sender: TelegramSender, gemini_key: str, msg: dict):
                 print(f"  [초안 실패] {n}번: {e}")
 
 
+STOP_AT_EPOCH = 1798729200  # 2027-01-01 00:00 KST. 이후에는 대기하지 않음 (사무관 해수부 복귀)
+
+
 def main():
+    if time.time() >= STOP_AT_EPOCH:
+        print("운영 종료(2027-01-01 00:00 KST 이후) → 대기하지 않음")
+        return
     token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
     chat_id = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     gemini_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     sender = TelegramSender(token, chat_id)
-    deadline = time.time() + LISTEN_SECONDS
+    deadline = min(time.time() + LISTEN_SECONDS, STOP_AT_EPOCH)
     offset = None
     print(f"텔레그램 명령 대기 시작 ({LISTEN_SECONDS // 60}분)")
     while time.time() < deadline:

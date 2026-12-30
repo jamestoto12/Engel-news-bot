@@ -351,10 +351,17 @@ def run_urgent(now, history, collector, sender, formatter):
     print(f"\n긴급 전송 완료: {len(groups)}건")
 
 
+# 사무관 해수부 복귀(2027.1.1.)로 이 시각 이후에는 아무것도 보내지 않음. 새 업무로 바꿀 때 지우거나 고칠 것
+STOP_AT = datetime(2027, 1, 1, 0, 0, tzinfo=timezone(timedelta(hours=9)))
+
+
 def main():
     print(f"\n{'='*60}")
     now = now_kst()
     mode = os.environ.get("MODE", "").strip() or "briefing"
+    if now >= STOP_AT:
+        print(f"운영 종료({STOP_AT:%Y-%m-%d %H:%M} KST 이후) → 전송하지 않음")
+        return
     print(f"뉴스봇 실행({mode}): {now.strftime('%Y-%m-%d %H:%M:%S')} KST")
     print(f"{'='*60}\n")
 
