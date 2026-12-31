@@ -1878,15 +1878,19 @@
     "897eb18596f8a0100268e0446a28b937",
     "249bc0614d9bd4a43b8948ebace8d346",
     "2fca0f2923f50438bb843d97a26e013e",
-    "5533a77a80b6b0ce41d7ca377e2b5ab6"
+    "5533a77a80b6b0ce41d7ca377e2b5ab6",
+    "eaac19f7c2cc040a784184a6270d9f33",
+    "a75937f796a502973ff556bfdf6fed26",
+    "4915923e9f4054e54002c83eb3c17b67",
+    "4a94da4f09e6f42e9744b09d0c64e33b",
+    "dbe436914f5fac3cb684d98c9f90cd00",
+    "96cc8072475a8af32a99ed9b10ac7ff7",
+    "d31a816d0a2074ce6d8f3e748ee84a08",
+    "667448b9f08f9fe66f30e774e5e52a44",
+    "262c40bbd45040fa3571e596bfbd20d0",
+    "5f75d8542fb476a4058d32c970e72def"
   ],
   "titles": [
-    "부안군, 라오스서 계절근로자 200여 명 선발",
-    "여주시, 계절근로자 해외 협약 지자체와 '협업 교류' 활발",
-    "홍천군, 외국인 계절근로자와 함께한 2026년 상생의 농촌을 만들다",
-    "신영재 홍천군수 “어서와~ 한국은 처음이지?..고맙다 인연 잊지말고” 계절근로자와 상생 행보[함영훈의 멋·맛·쉼]",
-    "여주시·라오스, 계절근로자 확대 앞두고 안전관리 협의",
-    "홍천군, 계절근로자 1645명 도입…입국부터 출국까지 지원",
     "군산시, 외국인 계절근로자 우수기관 선정",
     "강원 외국인 계절근로자, 금융 편의 확대",
     "통장 만들기 어려웠던 외국인 근로자들…강원도, 원스톱 금융지원 나선다",
@@ -2280,77 +2284,17 @@
     "내년 E-9 외국인력 쿼터 7만5천명으로 또 축소…농축산업 1만명은 유지",
     "2027년 외국인력 쿼터 7만 5천 명, 제조사 변수는 사업장별 고용한도 재조정",
     "정부, 2027년 비전문 외국인력 19만2,000명 도입…고용허가제 5,000명 축소",
-    "고용노동부, '27년 고용허가제 외국인력 7.5만명 도입"
+    "고용노동부, '27년 고용허가제 외국인력 7.5만명 도입",
+    "2027년 E-9 외국인력 7만 5,000명 확정…'양적 확대'에서 '정밀 수급·인...",
+    "횡성경찰, 외국인 계절근로자 고용 농가 240명 예방교육",
+    "코리아넷뉴스 - 2027년 고용허가제 외국인력 7만 5천명···수급 체계화, 인권보호 강화",
+    "경주, 계절근로자 금품수수 의혹",
+    "도소매·숙박·음식점업 외국인 취업자 22만명 돌파…청년층 빠지고 고령·외국인력 확대",
+    "화성특례시의회, 일손 달리는 농촌 해법 괴산서 찾는다…공공형 계절근로 현장 점검"
   ],
   "updated": "2026-12-31",
-  "last_run_kst": "2026-12-31 11:30",
+  "last_run_kst": "2026-12-31 18:00",
   "lists": [
-    {
-      "message_ids": [
-        1743
-      ],
-      "sent_at": "2026-12-22 11:30",
-      "items": [
-        {
-          "title": "횡성군, 내년 외국인 계절근로자 도입 준비…참여농가 교육 본격화",
-          "source": "sentv.co.kr",
-          "date": "12.22",
-          "links": [
-            "https://www.sentv.co.kr/article/view/sentv202612220085"
-          ]
-        },
-        {
-          "title": "영주시, 베트남 계절근로자 유치 협력…내년 1000명 도입 추진",
-          "source": "daily.hankooki.com",
-          "date": "12.22",
-          "links": [
-            "https://daily.hankooki.com/news/articleView.html?idxno=1437915",
-            "https://www.etoday.co.kr/news/view/2663904"
-          ]
-        },
-        {
-          "title": "중해심, 외국인 선원 맞춤형 다국어 안전교육 자료 배포",
-          "source": "dailian.co.kr",
-          "date": "12.22",
-          "links": [
-            "https://n.news.naver.com/mnews/article/119/0003169172?sid=102"
-          ]
-        },
-        {
-          "title": "중앙해양안전심판원, 외국인 선원 안전교육 3개국 언어 지원",
-          "source": "뉴시스",
-          "date": "12.22",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014398932?sid=101",
-            "https://n.news.naver.com/mnews/article/001/0016513591?sid=102"
-          ]
-        },
-        {
-          "title": "같은 일터서도 비자 따라 가족 초청 갈린다… 제주서 이주노동자 권리 ...",
-          "source": "파이낸셜뉴스",
-          "date": "12.22",
-          "links": [
-            "https://n.news.naver.com/mnews/article/014/0005622838?sid=102"
-          ]
-        },
-        {
-          "title": "영주시, 베트남 2개 지방정부와 '계절근로자' 협력",
-          "source": "뉴시스",
-          "date": "12.22",
-          "links": [
-            "https://n.news.naver.com/mnews/article/003/0014398504?sid=102"
-          ]
-        },
-        {
-          "title": "당진시, 외국인 계절근로자 45명에 모국어로 적응 교육",
-          "source": "idjnews.kr",
-          "date": "12.22",
-          "links": [
-            "https://www.idjnews.kr/news/articleView.html?idxno=304786"
-          ]
-        }
-      ]
-    },
     {
       "message_ids": [
         1744
@@ -4063,6 +4007,66 @@
           "date": "12.30",
           "links": [
             "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84ZE42blM5aHNNWmhvcDFoSGFJSTM4ZmNPbjVjV2VPYnJLdmtWZXB2OG8xQzlMUmJEcmVqRFpxZHRyYnlMXzVwdi03NFRiN3NTdjlRY2ZGVkVIdXl3Mzh6bUxwbmxiNHNo?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "message_ids": [
+        1775
+      ],
+      "sent_at": "2026-12-31 18:00",
+      "items": [
+        {
+          "title": "경주, 계절근로자 금품수수 의혹",
+          "source": "naeil.com",
+          "date": "12.31",
+          "links": [
+            "https://www.naeil.com/news/read/614242?ref=naver"
+          ]
+        },
+        {
+          "title": "2027년 E-9 외국인력 7만 5,000명 확정…'양적 확대'에서 '정밀 수급·인...",
+          "source": "dailysportshankook.co.kr",
+          "date": "12.31",
+          "links": [
+            "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437358"
+          ]
+        },
+        {
+          "title": "횡성경찰, 외국인 계절근로자 고용 농가 240명 예방교육",
+          "source": "연합뉴스",
+          "date": "12.31",
+          "links": [
+            "https://n.news.naver.com/mnews/article/001/0016530062?sid=101",
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yV19FYmxjX3A4LVdTMmg5M0l2UHU5VVhhd0NnQlZJb0p5ZXBuelFtZGo0Q2hKbUdJT1ZXOTA1R1ByeUJDaGd0U3F6QWtOR3NqLWtPTzBvLXpMVjFSNG9tS21jX0hyRXZSYTdBN1Nn?oc=5",
+            "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzLXNCZmZnMDhFa0VMbWRfWERVcUVyN243RXpoZWFZRVlvOHVqLUQxRXQzbTljRDNrVTFhaG9GM2s1NGw3enVKanFadS1IRGZHVXc?oc=5",
+            "https://n.news.naver.com/mnews/article/087/0001241871?sid=102",
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93YjI1NU5GMGFDWS1WM0dBS1FwdzdIWURkRVYzUU43dWRBQmJkcFhTQzFkOXdRSW1jSDVkQWlXSTNmOUNFMklybVdPVGc4cHRDZ21JVGxKS0dVYjQ?oc=5"
+          ]
+        },
+        {
+          "title": "코리아넷뉴스 - 2027년 고용허가제 외국인력 7만 5천명···수급 체계화, 인권보호 강화",
+          "source": "문화체육관광부 한국문화원",
+          "date": "12.31",
+          "links": [
+            "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa05XNmFkemw2NTNmN21neUM4eExHYUVneVUzMFg5WlZubC04dzBWZUxmODl5VVlvYlVUaEJWRl9EUjg5cEZOWHJnMjh0ODNWUG1MWk55ZEdyOVNHbi1PaWNXZC1kOXktcnMzT0l2c3puRGV0QktJLS1kejVJUXhwNy1KdmNnSDFlUm8zS2YxcVNoR0Y0dE5PUWZxRmZtVzZUSWF0UUJwZnZZVVF2UGJINUwxQThIeEJaSHItRi1Ya3pjVVJOVm5IeVhCZzNSNE1HdFd3c25zbVk3R0RnY2huckRPVDJaczN6Q0JYSXdYRUhDd1gyNkE?oc=5"
+          ]
+        },
+        {
+          "title": "도소매·숙박·음식점업 외국인 취업자 22만명 돌파…청년층 빠지고 고령·외국인력 확대",
+          "source": "서울뉴스통신",
+          "date": "12.31",
+          "links": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0TWY0SmYwckw1aE9sOU5fVm5MaEpOaXF1UHh4SFV1MW55cUNQMjVWY1pLQ3IzbkFuTWRYSXVmTTYzRy1zeDNmUi1GZENGeTJBVHp2WGNOTWNiWTJBbUV3LVpUcEk2TnZBd3Zz?oc=5"
+          ]
+        },
+        {
+          "title": "화성특례시의회, 일손 달리는 농촌 해법 괴산서 찾는다…공공형 계절근로 현장 점검",
+          "source": "경기타임스 e",
+          "date": "12.30",
+          "links": [
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzRUJKdTJYcFltdEwxZmtESU53aG9DbmRRT0ZEOWxtVUZMd241TE9VN1ltWDBKenE1SlZJYjZXa0Q5aGQ5c1NLRkRIOTgwRjdGMldVN3VlSVQtRmdTSHZ6NWJmZkZacDZXdF85aA?oc=5"
           ]
         }
       ]
